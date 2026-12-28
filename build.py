@@ -47,6 +47,8 @@ OUT_DIR = ROOT / "docs"
 
 DEFAULT_BASE_URL = "https://blog.atomyfabl.com"
 DEFAULT_CNAME = "blog.atomyfabl.com"
+GOOGLE_SITE_VERIFICATION = "pXF4BMY9BMAyszlHmHOIACXwTd10WQUaED848-9hEM4"
+GOOGLE_VERIFY_META = f'<meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}">' 
 SITE_NAME = "Fabl Leadership Academy"
 DEFAULT_LANG = "ko"
 CHARS_PER_MINUTE = 500
@@ -1019,6 +1021,7 @@ def render_shell(
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc_title}</title>
 <meta name="description" content="{esc_desc}">
+{GOOGLE_VERIFY_META}
 <link rel="canonical" href="{canonical_esc}">
 <meta name="theme-color" content="#16243d">
 <meta property="og:site_name" content="{SITE_NAME}">
@@ -1513,6 +1516,7 @@ def build_root_redirect(base_url: str, default_og: str | None) -> str:
 <title>{SITE_NAME} — 리더십과 네트워크 마케팅 다국어 블로그</title>
 <meta name="description" content="Fabl Leadership Academy — 리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 다국어 블로그 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча)">
 <link rel="canonical" href="{html.escape(canonical, quote=True)}">
+{GOOGLE_VERIFY_META}
 <meta http-equiv="refresh" content="0; url=ko/">
 <meta name="robots" content="noindex">
 <meta property="og:site_name" content="{SITE_NAME}">
@@ -1545,6 +1549,7 @@ def build_404(base_url: str) -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>페이지를 찾을 수 없습니다 — {SITE_NAME}</title>
+{GOOGLE_VERIFY_META}
 <meta name="robots" content="noindex">
 <link rel="icon" href="{path_prefix}/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" sizes="180x180" href="{path_prefix}/assets/apple-touch-icon.png">
@@ -1690,7 +1695,10 @@ def build(base_url: str, cname: str = DEFAULT_CNAME) -> None:
     (OUT_DIR / "assets").mkdir(exist_ok=True)
     for static_file in sorted(STATIC_DIR.iterdir()):
         if static_file.is_file():
-            if static_file.name in ("manifest.webmanifest", "OneSignalSDKWorker.js"):
+            if (
+                static_file.name in ("manifest.webmanifest", "OneSignalSDKWorker.js")
+                or (static_file.name.startswith("google") and static_file.suffix == ".html")
+            ):
                 shutil.copy2(static_file, OUT_DIR / static_file.name)
             else:
                 shutil.copy2(static_file, OUT_DIR / "assets" / static_file.name)
