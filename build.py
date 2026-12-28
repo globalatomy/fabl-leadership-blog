@@ -49,6 +49,22 @@ DEFAULT_BASE_URL = "https://blog.atomyfabl.com"
 DEFAULT_CNAME = "blog.atomyfabl.com"
 GOOGLE_SITE_VERIFICATION = "pXF4BMY9BMAyszlHmHOIACXwTd10WQUaED848-9hEM4"
 GOOGLE_VERIFY_META = f'<meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}">' 
+GA4_MEASUREMENT_ID = "G-MKGH91NMG3"
+
+
+def render_ga4_head() -> str:
+    """Google tag (gtag.js) — GA4, injected into <head> of every generated page."""
+    gid = GA4_MEASUREMENT_ID
+    return (
+        "<!-- Google tag (gtag.js) -->\n"
+        f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>\n'
+        "<script>\n"
+        "  window.dataLayer = window.dataLayer || [];\n"
+        "  function gtag(){dataLayer.push(arguments);}\n"
+        "  gtag('js', new Date());\n"
+        f"  gtag('config', '{gid}');\n"
+        "</script>\n"
+    )
 SITE_NAME = "Fabl Leadership Academy"
 DEFAULT_LANG = "ko"
 CHARS_PER_MINUTE = 500
@@ -1022,7 +1038,7 @@ def render_shell(
 <title>{esc_title}</title>
 <meta name="description" content="{esc_desc}">
 {GOOGLE_VERIFY_META}
-<link rel="canonical" href="{canonical_esc}">
+{render_ga4_head()}<link rel="canonical" href="{canonical_esc}">
 <meta name="theme-color" content="#16243d">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:type" content="{og_type}">
@@ -1517,7 +1533,7 @@ def build_root_redirect(base_url: str, default_og: str | None) -> str:
 <meta name="description" content="Fabl Leadership Academy — 리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 다국어 블로그 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча)">
 <link rel="canonical" href="{html.escape(canonical, quote=True)}">
 {GOOGLE_VERIFY_META}
-<meta http-equiv="refresh" content="0; url=ko/">
+{render_ga4_head()}<meta http-equiv="refresh" content="0; url=ko/">
 <meta name="robots" content="noindex">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:title" content="{SITE_NAME}">
@@ -1550,7 +1566,7 @@ def build_404(base_url: str) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>페이지를 찾을 수 없습니다 — {SITE_NAME}</title>
 {GOOGLE_VERIFY_META}
-<meta name="robots" content="noindex">
+{render_ga4_head()}<meta name="robots" content="noindex">
 <link rel="icon" href="{path_prefix}/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" sizes="180x180" href="{path_prefix}/assets/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
