@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://globalatomy.github.io/fabl-leadership-blog/sitemap.xml
+Sitemap: https://blog.atomyfabl.com/sitemap.xml
