@@ -41,7 +41,7 @@ OneSignalDeferred.push(async function(OneSignal) {
     OneSignal.User.addTag('lang', "th");
     var sync = function () {
       var sub = OneSignal.User && OneSignal.User.PushSubscription;
-      if (sub && (sub.optedIn || sub.optIn)) { OneSignal.User.addTag('lang', window.FABL_PUSH_LANG); }
+      if (sub && sub.optedIn === true) { OneSignal.User.addTag('lang', window.FABL_PUSH_LANG); }
     };
     try { OneSignal.User.PushSubscription.addEventListener('change', sync); } catch (e) {}
     sync();
@@ -100,7 +100,7 @@ OneSignalDeferred.push(async function(OneSignal) {
 <h2>5. ขอแบบเบา ๆ ว่า "ลองดูสักครั้ง"</h2>
 <p>เพื่อนที่ลังเล แมตต์ มอร์ริสแนะนำให้ขอแบบนี้ "ไม่ได้บอกให้ซื้อ แค่ลองดูสักครั้ง" มาร์ก ยานูเชฟสกีก็บอกว่า เวลาอีกฝ่ายถามว่า "อะไรเหรอ?" อย่าเทคำอธิบายลงไป แต่ตอบด้วยตัวเลือกเบา ๆ อย่าง "ขอแค่หนึ่งนาทีได้ไหม?" "แบบไหนสะดวกกว่า?" ถ้าภายในหนึ่งนาทีได้คำว่า 'ได้' เบา ๆ ราวสี่ครั้ง ก็แยกได้ว่าคนนั้นสนใจจริงหรือเปล่า สำหรับคนรู้จัก สร้างความอยากรู้ด้วย "อยากฟังเรื่องหนึ่งไหม?" แล้วให้เขาเลือกเอง แบบนี้ทั้งสองฝ่ายก็ตัดสินใจได้อย่างสบายใจโดยไม่รู้สึกว่า "กำลังจะถูกขายของ" แค่ลองดูสักครั้ง</p>
 <h2>6. คนรู้จักกับคนไม่รู้จัก ต้องทำต่างกัน</h2>
-<p>ริชาร์ด บลิส บรูกบอกว่า กับคนรู้จักให้พูดตรง ๆ ว่ามีเรื่องอะไร ส่วนคนไม่รู้จักให้สนใจและทำความรู้จักก่อน จอห์น เมล्टันแนะนำลำดับ สบายดีไหม → เหตุผลที่ติดต่อ → เหตุผลที่เราเริ่ม จากนั้นค่อยถามเบา ๆ ว่าสนใจไหม</p>
+<p>ริชาร์ด บลิส บรูกบอกว่า กับคนรู้จักให้พูดตรง ๆ ว่ามีเรื่องอะไร ส่วนคนไม่รู้จักให้สนใจและทำความรู้จักก่อน จอห์น เมลตันแนะนำลำดับ สบายดีไหม → เหตุผลที่ติดต่อ → เหตุผลที่เราเริ่ม จากนั้นค่อยถามเบา ๆ ว่าสนใจไหม</p>
 <p>เอริก วอร์เรบอกว่าพลังของการเปิดตัวเรียงตามนี้ งานอีเวนต์ &gt; เจอกันตัวจริง &gt; เครื่องมือ ลองเชิญไปงานอีเวนต์ก่อน ถ้าไม่ได้ก็ลดระดับลงมาใช้คลิปและเอกสารแล้วเชิญอีกครั้ง การเชิญชวนที่แข็งแรงที่สุดคือคำพูดที่พูดพร้อมรอยยิ้มเห็นหน้ากัน แต่ถ้ายาก ก็ลดแรงกดดันด้วยคลิปและเอกสารแล้วยื่นให้ใหม่</p>
 <figure><img src="../../assets/004-mastering-the-invitation/img-3.webp" alt="ภาพวาดลายเส้นของสองคนบนโซฟาที่ดูวิดีโอ 1 นาทีด้วยกันบนโน้ตบุ๊ก" loading="lazy"></figure>
 <h2>✅ 3 สิ่งที่ลองทำได้เลยวันนี้</h2>
@@ -175,14 +175,14 @@ OneSignalDeferred.push(async function(OneSignal) {
       OS.User.addTag("lang", lang);
       await OS.Notifications.requestPermission();
       var sub = OS.User && OS.User.PushSubscription;
-      if (sub && (sub.optedIn || sub.optIn)) { OS.User.addTag("lang", lang); setState(true); }
+      if (sub && sub.optedIn === true) { OS.User.addTag("lang", lang); setState(true); }
     } catch (e) {}
   });
   window.OneSignalDeferred = window.OneSignalDeferred || [];
   window.OneSignalDeferred.push(function (OneSignal) {
     function sync() {
       var sub = OneSignal.User && OneSignal.User.PushSubscription;
-      setState(!!(sub && (sub.optedIn || sub.optIn)));
+      setState(!!(sub && sub.optedIn === true));
     }
     try { OneSignal.User.PushSubscription.addEventListener("change", sync); } catch (e) {}
     sync();

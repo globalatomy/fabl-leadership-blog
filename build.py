@@ -277,11 +277,11 @@ LANGS = [
         "ui": {
             "home_title_plain": "القيادة والتسويق الشبكي — مقال واحد كل يوم",
             "home_title_html": 'القيادة والتسويق الشبكي —<br><span class="accent">مقال واحد كل يوم</span>',
-            "home_sub": "نجمع دروس قادة التسويق الشبكي حول العالم في مقال واحد كل يوم. نصدر بسبع لغات: الكورية والتركية والبلغارية والروسية والألمانية والعربية والتايلاندية.",
+            "home_sub": "نجمع دروس قادة التسويق الشبكي حول العالم في مقال واحد كل يوم. نصدر بتسع لغات: الكورية والتركية والبلغارية والروسية والألمانية والعربية والتايلاندية والفارسية والقرغيزية.",
             "all_posts": "جميع المقالات",
             "latest": "أحدث المقالات",
             "read": "اقرأ المقال",
-            "min_read": "قراءة {n} دقيقة",
+            "min_read": "{n} دقائق قراءة",
             "prev": "المقال السابق",
             "next": "المقال التالي",
             "back_all": "العودة إلى جميع المقالات",
@@ -1081,7 +1081,7 @@ def render_push_head(page_lang: str) -> str:
         f"    OneSignal.User.addTag('lang', {lang_js});\n"
         "    var sync = function () {\n"
         "      var sub = OneSignal.User && OneSignal.User.PushSubscription;\n"
-        "      if (sub && (sub.optedIn || sub.optIn)) { OneSignal.User.addTag('lang', window.FABL_PUSH_LANG); }\n"
+        "      if (sub && sub.optedIn === true) { OneSignal.User.addTag('lang', window.FABL_PUSH_LANG); }\n"
         "    };\n"
         "    try { OneSignal.User.PushSubscription.addEventListener('change', sync); } catch (e) {}\n"
         "    sync();\n"
@@ -1149,14 +1149,14 @@ def render_push_body(lang_code: str) -> str:
       OS.User.addTag("lang", lang);
       await OS.Notifications.requestPermission();
       var sub = OS.User && OS.User.PushSubscription;
-      if (sub && (sub.optedIn || sub.optIn)) {{ OS.User.addTag("lang", lang); setState(true); }}
+      if (sub && sub.optedIn === true) {{ OS.User.addTag("lang", lang); setState(true); }}
     }} catch (e) {{}}
   }});
   window.OneSignalDeferred = window.OneSignalDeferred || [];
   window.OneSignalDeferred.push(function (OneSignal) {{
     function sync() {{
       var sub = OneSignal.User && OneSignal.User.PushSubscription;
-      setState(!!(sub && (sub.optedIn || sub.optIn)));
+      setState(!!(sub && sub.optedIn === true));
     }}
     try {{ OneSignal.User.PushSubscription.addEventListener("change", sync); }} catch (e) {{}}
     sync();

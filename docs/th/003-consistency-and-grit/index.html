@@ -41,7 +41,7 @@ OneSignalDeferred.push(async function(OneSignal) {
     OneSignal.User.addTag('lang', "th");
     var sync = function () {
       var sub = OneSignal.User && OneSignal.User.PushSubscription;
-      if (sub && (sub.optedIn || sub.optIn)) { OneSignal.User.addTag('lang', window.FABL_PUSH_LANG); }
+      if (sub && sub.optedIn === true) { OneSignal.User.addTag('lang', window.FABL_PUSH_LANG); }
     };
     try { OneSignal.User.PushSubscription.addEventListener('change', sync); } catch (e) {}
     sync();
@@ -176,14 +176,14 @@ OneSignalDeferred.push(async function(OneSignal) {
       OS.User.addTag("lang", lang);
       await OS.Notifications.requestPermission();
       var sub = OS.User && OS.User.PushSubscription;
-      if (sub && (sub.optedIn || sub.optIn)) { OS.User.addTag("lang", lang); setState(true); }
+      if (sub && sub.optedIn === true) { OS.User.addTag("lang", lang); setState(true); }
     } catch (e) {}
   });
   window.OneSignalDeferred = window.OneSignalDeferred || [];
   window.OneSignalDeferred.push(function (OneSignal) {
     function sync() {
       var sub = OneSignal.User && OneSignal.User.PushSubscription;
-      setState(!!(sub && (sub.optedIn || sub.optIn)));
+      setState(!!(sub && sub.optedIn === true));
     }
     try { OneSignal.User.PushSubscription.addEventListener("change", sync); } catch (e) {}
     sync();
