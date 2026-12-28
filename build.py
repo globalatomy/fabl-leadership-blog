@@ -50,7 +50,62 @@ DEFAULT_CNAME = "blog.atomyfabl.com"
 SITE_NAME = "Fabl Leadership Academy"
 DEFAULT_LANG = "ko"
 CHARS_PER_MINUTE = 500
-LANGS_ALL_ORDER = ["ko", "tr", "bg", "ru"]
+CHARS_PER_MINUTE_BY_LANG = {
+    "ko": 500, "tr": 1000, "de": 1000, "bg": 950, "ru": 950, "ky": 950,
+    "ar": 900, "fa": 900, "th": 900,
+}
+LANGS_ALL_ORDER = ["ko", "tr", "bg", "ru", "de", "ar", "th", "fa", "ky"]
+GOOGLE_FONTS_URL = (
+    "https://fonts.googleapis.com/css2?"
+    "family=Noto+Sans+KR:wght@400;500;700;900&"
+    "family=Noto+Sans+Arabic:wght@400;500;700;900&"
+    "family=Noto+Sans+Thai:wght@400;500;700;900&"
+    "family=Noto+Sans:wght@400;500;700;900&"
+    "family=Vazirmatn:wght@400;500;700;900&"
+    "display=swap"
+)
+
+# --------------------------------------------------------------------------
+# Push notifications (PWA) — placeholder, disabled by default.
+# Nothing is rendered while enabled is False (no fake "알림 켜기" button).
+# When the user connects a OneSignal App ID, set enabled=True and fill in
+# onesignal_app_id below; build.py then injects the OneSignal Web SDK into
+# every page's <head>. The PWA manifest and icons are already served.
+# --------------------------------------------------------------------------
+PUSH_CONFIG = {
+    "enabled": True,
+    "onesignal_app_id": "73522bc6-e5a1-4612-a5b6-67835d6e8145",
+    "safari_web_id": "web.onesignal.auto.5c44608d-852e-4e28-9501-302895454737",
+    "site_name": "Fabl Leadership Academy",
+    "default_title": "Fabl Leadership Academy",
+    "default_body": "새 글이 올라오면 알려 드릴게요.",
+}
+
+# Localized labels for the custom push pill + iOS "add to Home Screen" helper.
+PUSH_I18N = {
+    "ko": {"off": "알림 받기", "on": "알림 켜짐", "hint": "공유(□↑) → 홈 화면에 추가 후 앱으로 열어 알림을 허용하세요"},
+    "tr": {"off": "Bildirimleri Aç", "on": "Bildirimler açık", "hint": "Paylaş (□↑) → Ana Ekrana Ekle, sonra uygulama olarak açıp bildirimlere izin verin"},
+    "bg": {"off": "Известия", "on": "Известията са включени", "hint": "Сподели (□↑) → Добави към началния екран, после отворете като приложение и разрешете известията"},
+    "ru": {"off": "Уведомления", "on": "Уведомления включены", "hint": "Поделиться (□↑) → На экран «Домой», затем откройте как приложение и разрешите уведомления"},
+    "de": {"off": "Benachrichtigungen", "on": "Benachrichtigungen aktiv", "hint": "Teilen (□↑) → Zum Home-Bildschirm, dann als App öffnen und Benachrichtigungen erlauben"},
+    "ar": {"off": "تفعيل الإشعارات", "on": "الإشعارات مفعّلة", "hint": "مشاركة (□↑) → إضافة إلى الشاشة الرئيسية، ثم افتحه كتطبيق واسمح بالإشعارات"},
+    "th": {"off": "รับการแจ้งเตือน", "on": "เปิดการแจ้งเตือนแล้ว", "hint": "แชร์ (□↑) → เพิ่มไปที่หน้าจอโฮม แล้วเปิดผ่านแอปและอนุญาตการแจ้งเตือน"},
+    "fa": {"off": "فعال‌سازی اعلان", "on": "اعلان‌ها فعال است", "hint": "اشتراک‌گذاری (□↑) → افزودن به صفحهٔ اصلی، سپس از طریق برنامه باز کنید و اعلان‌ها را مجاز کنید"},
+    "ky": {"off": "Билдирмелер", "on": "Билдирмелер күйгүзүлдү", "hint": "Бөлүшүү (□↑) → Башкы экранга кошуу, андан соң колдонмо катары ачып, билдирмелерге уруксат бериңиз"},
+}
+
+BELL_SVG = (
+    '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
+    '<path d="M12 3.5a1.2 1.2 0 0 1 1.2 1.2v.7a5.6 5.6 0 0 1 4.4 5.5v3.1l1.4 2.1a.8.8 0 0 1-.7 1.2H5.7a.8.8 0 0 1-.7-1.2l1.4-2.1v-3.1a5.6 5.6 0 0 1 4.4-5.5v-.7A1.2 1.2 0 0 1 12 3.5z" '
+    'fill="currentColor"/>'
+    '<path d="M10 19.2a2.2 2.2 0 0 0 4 0z" fill="currentColor"/>'
+    "</svg>"
+)
+
+UI_LCL = {
+    "ko": "ko-KR", "tr": "tr-TR", "bg": "bg-BG", "ru": "ru-RU", "de": "de-DE",
+    "ar": "ar", "th": "th-TH", "fa": "fa-IR", "ky": "ky-KG",
+}
 
 BRAND_SVG = (
     '<svg viewBox="0 0 40 40" aria-hidden="true" focusable="false">'
@@ -72,11 +127,12 @@ LANGS = [
         "code": "ko",
         "label": "한국어",
         "html_lang": "ko",
+        "dir": "ltr",
         "og_locale": "ko_KR",
         "ui": {
             "home_title_plain": "리더십과 네트워크 마케팅, 매일 한 편의 글",
             "home_title_html": '리더십과 네트워크 마케팅,<br><span class="accent">매일 한 편의 글</span>',
-            "home_sub": "20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리합니다. 한국어를 시작으로 터키어, 불가리아어, 러시아어로 이어집니다.",
+            "home_sub": "20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리합니다. 한국어, 터키어, 불가리아어, 러시아어, 독일어, 아랍어, 태국어, 페르시아어, 키르기스어 9개 언어로 이어집니다.",
             "all_posts": "모든 글",
             "latest": "최신 글",
             "read": "글 읽기",
@@ -100,11 +156,12 @@ LANGS = [
         "code": "tr",
         "label": "Türkçe",
         "html_lang": "tr",
+        "dir": "ltr",
         "og_locale": "tr_TR",
         "ui": {
             "home_title_plain": "Liderlik ve ağ pazarlama üzerine her gün bir yazı",
             "home_title_html": 'Liderlik ve ağ pazarlama üzerine<br><span class="accent">her gün bir yazı</span>',
-            "home_sub": "Küresel ağ pazarlama liderlerinin öğretilerini her gün bir yazıyla derliyoruz. Korece ile başladık; Türkçe, Bulgarca ve Rusça ile devam ediyoruz.",
+            "home_sub": "Küresel ağ pazarlama liderlerinin öğretilerini her gün bir yazıyla derliyoruz. Korece, Türkçe, Bulgarca, Rusça, Almanca, Arapça, Tayca, Farsça ve Kırgızca olmak üzere 9 dilde yayındayız.",
             "all_posts": "Tüm yazılar",
             "latest": "En son yazılar",
             "read": "Yazıyı oku",
@@ -128,11 +185,12 @@ LANGS = [
         "code": "bg",
         "label": "Български",
         "html_lang": "bg",
+        "dir": "ltr",
         "og_locale": "bg_BG",
         "ui": {
             "home_title_plain": "Лидерство и мрежов маркетинг — по една статия всеки ден",
             "home_title_html": 'Лидерство и мрежов маркетинг —<br><span class="accent">по една статия всеки ден</span>',
-            "home_sub": "Събираме уроците на глобалните лидери в мрежовия маркетинг в една статия на ден. Започнахме на корейски; продължаваме на турски, български и руски.",
+            "home_sub": "Събираме уроците на глобалните лидери в мрежовия маркетинг в една статия на ден. Издаваме на 9 езика: корейски, турски, български, руски, немски, арабски, тайландски, персийски и киргизки.",
             "all_posts": "Всички статии",
             "latest": "Последни статии",
             "read": "Прочетете статията",
@@ -156,11 +214,12 @@ LANGS = [
         "code": "ru",
         "label": "Русский",
         "html_lang": "ru",
+        "dir": "ltr",
         "og_locale": "ru_RU",
         "ui": {
             "home_title_plain": "Лидерство и сетевой маркетинг — по одной статье каждый день",
             "home_title_html": 'Лидерство и сетевой маркетинг —<br><span class="accent">по одной статье каждый день</span>',
-            "home_sub": "Собираем уроки мировых лидеров сетевого маркетинга в одну статью в день. Начали с корейского; продолжаем на турецком, болгарском и русском.",
+            "home_sub": "Собираем уроки мировых лидеров сетевого маркетинга в одну статью в день. Выходим на 9 языках: корейском, турецком, болгарском, русском, немецком, арабском, тайском, персидском и киргизском.",
             "all_posts": "Все статьи",
             "latest": "Последние статьи",
             "read": "Читать статью",
@@ -178,6 +237,151 @@ LANGS = [
             "coming_back": "Открыть корейский блог",
             "footer_note": "Лидерство и сетевой маркетинг — по одной статье в день.",
             "home": "Главная",
+        },
+    },
+    {
+        "code": "de",
+        "label": "Deutsch",
+        "html_lang": "de",
+        "dir": "ltr",
+        "og_locale": "de_DE",
+        "ui": {
+            "home_title_plain": "Führung und Network Marketing – jeden Tag ein Beitrag",
+            "home_title_html": 'Führung und Network Marketing –<br><span class="accent">jeden Tag ein Beitrag</span>',
+            "home_sub": "Wir fassen die Lehren globaler Network-Marketing-Leader jeden Tag in einem Beitrag zusammen. Wir schreiben auf 9 Sprachen: Koreanisch, Türkisch, Bulgarisch, Russisch, Deutsch, Arabisch, Thailändisch, Persisch und Kirgisisch.",
+            "all_posts": "Alle Beiträge",
+            "latest": "Neueste Beiträge",
+            "read": "Beitrag lesen",
+            "min_read": "{n} Min. Lesezeit",
+            "prev": "Älterer Beitrag",
+            "next": "Neuerer Beitrag",
+            "back_all": "Zurück zu allen Beiträgen",
+            "shorts_title": "Derselbe Inhalt in 1 Minute als Video",
+            "shorts_cta": "Auf YouTube Shorts ansehen",
+            "posts_count": "{n} Beiträge",
+            "topic": "Thema",
+            "coming_tag": "Bald verfügbar",
+            "coming_title": "Der deutsche Blog kommt bald",
+            "coming_body": "Hier erscheinen bald Beiträge über Führung und Network Marketing auf Deutsch. Sobald sie hinzugefügt werden, aktualisiert sich diese Seite automatisch.",
+            "coming_back": "Zum koreanischen Blog",
+            "footer_note": "Führung und Network Marketing – jeden Tag ein Beitrag.",
+            "home": "Startseite",
+        },
+    },
+    {
+        "code": "ar",
+        "label": "العربية",
+        "html_lang": "ar",
+        "dir": "rtl",
+        "og_locale": "ar_AR",
+        "ui": {
+            "home_title_plain": "القيادة والتسويق الشبكي — مقال واحد كل يوم",
+            "home_title_html": 'القيادة والتسويق الشبكي —<br><span class="accent">مقال واحد كل يوم</span>',
+            "home_sub": "نجمع دروس قادة التسويق الشبكي حول العالم في مقال واحد كل يوم. نصدر بسبع لغات: الكورية والتركية والبلغارية والروسية والألمانية والعربية والتايلاندية.",
+            "all_posts": "جميع المقالات",
+            "latest": "أحدث المقالات",
+            "read": "اقرأ المقال",
+            "min_read": "قراءة {n} دقيقة",
+            "prev": "المقال السابق",
+            "next": "المقال التالي",
+            "back_all": "العودة إلى جميع المقالات",
+            "shorts_title": "نفس المحتوى في فيديو مدته دقيقة واحدة",
+            "shorts_cta": "المشاهدة على YouTube Shorts",
+            "posts_count": "{n} مقالات",
+            "topic": "الموضوع",
+            "coming_tag": "قريبًا",
+            "coming_title": "المدونة العربية قادمة قريبًا",
+            "coming_body": "ستظهر هنا قريبًا مقالات عن القيادة والتسويق الشبكي باللغة العربية. وسيتم تحديث هذه الصفحة تلقائيًا عند إضافتها.",
+            "coming_back": "إلى المدونة الكورية",
+            "footer_note": "القيادة والتسويق الشبكي — مقال واحد كل يوم.",
+            "home": "الرئيسية",
+        },
+    },
+    {
+        "code": "th",
+        "label": "ไทย",
+        "html_lang": "th",
+        "dir": "ltr",
+        "og_locale": "th_TH",
+        "ui": {
+            "home_title_plain": "ภาวะผู้นำและการตลาดเครือข่าย — บทความวันละเรื่อง",
+            "home_title_html": 'ภาวะผู้นำและการตลาดเครือข่าย —<br><span class="accent">บทความวันละเรื่อง</span>',
+            "home_sub": "เรารวบรวมบทเรียนจากผู้นำการตลาดเครือข่ายระดับโลกไว้ในบทความวันละเรื่อง เผยแพร่ใน 9 ภาษา: เกาหลี ตุรกี บัลแกเรีย รัสเซีย เยอรมัน อาหรับ ไทย เปอร์เซีย และคีร์กีซ",
+            "all_posts": "บทความทั้งหมด",
+            "latest": "บทความล่าสุด",
+            "read": "อ่านบทความ",
+            "min_read": "อ่าน {n} นาที",
+            "prev": "บทความก่อนหน้า",
+            "next": "บทความถัดไป",
+            "back_all": "กลับไปที่บทความทั้งหมด",
+            "shorts_title": "เนื้อหาเดียวกันในวิดีโอ 1 นาที",
+            "shorts_cta": "ดูบน YouTube Shorts",
+            "posts_count": "{n} บทความ",
+            "topic": "หัวข้อ",
+            "coming_tag": "เร็วๆ นี้",
+            "coming_title": "บล็อกภาษาไทยกำลังจะมาเร็วๆ นี้",
+            "coming_body": "เร็วๆ นี้จะมีบทความเกี่ยวกับภาวะผู้นำและการตลาดเครือข่ายเป็นภาษาไทยที่นี่ เมื่อเพิ่มบทความแล้ว หน้านี้จะอัปเดตโดยอัตโนมัติ",
+            "coming_back": "ไปที่บล็อกภาษาเกาหลี",
+            "footer_note": "ภาวะผู้นำและการตลาดเครือข่าย — บทความวันละเรื่อง",
+            "home": "หน้าแรก",
+        },
+    },
+    {
+        "code": "fa",
+        "label": "فارسی",
+        "html_lang": "fa",
+        "dir": "rtl",
+        "og_locale": "fa_IR",
+        "ui": {
+            "home_title_plain": "رهبری و بازاریابی شبکه‌ای — هر روز یک مقاله",
+            "home_title_html": 'رهبری و بازاریابی شبکه‌ای —<br><span class="accent">هر روز یک مقاله</span>',
+            "home_sub": "آموزه‌های رهبران جهانی بازاریابی شبکه‌ای را هر روز در یک مقاله گردآوری می‌کنیم. به ۹ زبان منتشر می‌شویم: کره‌ای، ترکی، بلغاری، روسی، آلمانی، عربی، تایلندی، فارسی و قرقیزی.",
+            "all_posts": "همهٔ مقالات",
+            "latest": "تازه‌ترین مقالات",
+            "read": "خواندن مقاله",
+            "min_read": "مطالعهٔ {n} دقیقه",
+            "prev": "مقالهٔ قبلی",
+            "next": "مقالهٔ بعدی",
+            "back_all": "بازگشت به همهٔ مقالات",
+            "shorts_title": "همین محتوا در ویدیوی یک‌دقیقه‌ای",
+            "shorts_cta": "تماشا در YouTube Shorts",
+            "posts_count": "{n} مقاله",
+            "topic": "موضوع",
+            "coming_tag": "به‌زودی",
+            "coming_title": "وبلاگ فارسی به‌زودی راه‌اندازی می‌شود",
+            "coming_body": "به‌زودی مقالاتی دربارهٔ رهبری و بازاریابی شبکه‌ای به زبان فارسی اینجا منتشر می‌شود. با افزوده شدن مقالات، این صفحه به‌طور خودکار به‌روز می‌شود.",
+            "coming_back": "رفتن به وبلاگ کره‌ای",
+            "footer_note": "رهبری و بازاریابی شبکه‌ای — هر روز یک مقاله.",
+            "home": "صفحهٔ اصلی",
+        },
+    },
+    {
+        "code": "ky",
+        "label": "Кыргызча",
+        "html_lang": "ky",
+        "dir": "ltr",
+        "og_locale": "ky_KG",
+        "ui": {
+            "home_title_plain": "Лидерлик жана тармактык маркетинг — күн сайын бир макала",
+            "home_title_html": 'Лидерлик жана тармактык маркетинг —<br><span class="accent">күн сайын бир макала</span>',
+            "home_sub": "Дүйнөлүк тармактык маркетинг лидерлеринин сабактарын күн сайын бир макалага топтойбуз. 9 тилде чыгарылабыз: корей, түрк, болгар, орус, немис, араб, тай, фарсы жана кыргыз.",
+            "all_posts": "Бардык макалалар",
+            "latest": "Акыркы макалалар",
+            "read": "Макала окуу",
+            "min_read": "{n} мүн окуу",
+            "prev": "Мурунку макала",
+            "next": "Кийинки макала",
+            "back_all": "Бардык макалаларга кайтуу",
+            "shorts_title": "Ошол эле мазмун 1 мүнөттүк видеодо",
+            "shorts_cta": "YouTube Shorts'то көрүү",
+            "posts_count": "{n} макала",
+            "topic": "Тема",
+            "coming_tag": "Жакында",
+            "coming_title": "Кыргызча блог жакында ачылат",
+            "coming_body": "Жакында бул жерде лидерлик жана тармактык маркетинг тууралуу кыргыз тилиндеги макалалар пайда болот. Макалалар кошулганда, бул барак автоматтык түрдө жаңыланат.",
+            "coming_back": "Корей блогуна өтүү",
+            "footer_note": "Лидерлик жана тармактык маркетинг — күн сайын бир макала.",
+            "home": "Башкы бет",
         },
     },
 ]
@@ -551,6 +755,18 @@ def render_markdown(md: str, ctx: dict) -> str:
 # --------------------------------------------------------------------------
 # Helpers
 # --------------------------------------------------------------------------
+MONTHS = {
+    "tr": ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"],
+    "bg": ["януари", "февруари", "март", "април", "май", "юни", "юли", "август", "септември", "октомври", "ноември", "декември"],
+    "ru": ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"],
+    "de": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
+    "ar": ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"],
+    "th": ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"],
+    "fa": ["ژانویه", "فوریه", "مارس", "آوریل", "مه", "ژوئن", "ژوئیه", "اوت", "سپتامبر", "اکتبر", "نوامبر", "دسامبر"],
+    "ky": ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"],
+}
+
+
 def format_date(date_str: str, lang: str, long: bool = False) -> str:
     try:
         y, m, d = (int(x) for x in date_str.split("-"))
@@ -558,17 +774,38 @@ def format_date(date_str: str, lang: str, long: bool = False) -> str:
         return date_str
     if lang == "ko":
         return f"{y}년 {m}월 {d}일" if long else f"{y}. {m}. {d}."
+    if lang == "th":
+        by = y + 543
+        if long:
+            return f"{d} {MONTHS['th'][m - 1]} {by}"
+        return f"{d:02d}/{m:02d}/{by}"
+    if lang in ("ar", "fa"):
+        if long:
+            return f"{d} {MONTHS[lang][m - 1]} {y}"
+        return f"{d:02d}/{m:02d}/{y}"
+    if long and lang in MONTHS:
+        name = MONTHS[lang][m - 1]
+        if lang == "bg":
+            return f"{d} {name} {y} г."
+        if lang == "ru":
+            return f"{d} {name} {y} г."
+        if lang == "ky":
+            return f"{d} {name} {y}-ж."
+        if lang == "de":
+            return f"{d}. {name} {y}"
+        return f"{d} {name} {y}"
     return f"{d:02d}.{m:02d}.{y}"
 
 
-def compute_reading_minutes(body: str) -> int:
+def compute_reading_minutes(body: str, lang: str = "ko") -> int:
     text = re.sub(r"```.*?```", "", body, flags=re.S)
     text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)
     text = re.sub(r"\[IMG:[^\]]*\]", "", text)
     text = re.sub(r"https?://\S+", "", text)
     text = re.sub(r"[#>*`|\-\[\]()]", " ", text)
     chars = len(re.sub(r"\s+", "", text))
-    return max(1, int(round(chars / CHARS_PER_MINUTE)))
+    cpm = CHARS_PER_MINUTE_BY_LANG.get(lang, CHARS_PER_MINUTE)
+    return max(1, int(round(chars / cpm)))
 
 
 def extract_video_id(url: str) -> str | None:
@@ -590,6 +827,26 @@ def strip_first_h1(body: str) -> str:
             return "\n".join(lines[idx + 1 :]).lstrip("\n")
         break
     return body
+
+
+def render_hreflang_alternates(base_url: str, posts_by_lang: dict, slug: str | None = None) -> str:
+    """<link rel="alternate" hreflang=...> for every language that has this page."""
+    links = []
+    for cfg in LANGS:
+        code = cfg["code"]
+        if slug is not None:
+            if not any(p["slug"] == slug for p in posts_by_lang.get(code, [])):
+                continue
+            href = f"{base_url}/{code}/{slug}/"
+        else:
+            href = f"{base_url}/{code}/"
+        links.append(f'<link rel="alternate" hreflang="{code}" href="{html.escape(href, quote=True)}">')
+    if slug is not None:
+        x_default = f"{base_url}/{DEFAULT_LANG}/{slug}/"
+    else:
+        x_default = f"{base_url}/{DEFAULT_LANG}/"
+    links.append(f'<link rel="alternate" hreflang="x-default" href="{html.escape(x_default, quote=True)}">')
+    return "\n".join(links) + "\n"
 
 
 def pick_thumbnail(slug: str) -> str | None:
@@ -651,7 +908,7 @@ def load_posts() -> tuple[dict[str, list[dict]], list[str]]:
                 "youtube_shorts_url": shorts_url,
                 "video_id": extract_video_id(shorts_url),
                 "body": body.strip() + "\n",
-                "minutes": compute_reading_minutes(body),
+                "minutes": compute_reading_minutes(body, code),
                 "thumb": pick_thumbnail(slug),
                 "source": path.name,
             }
@@ -756,7 +1013,7 @@ def render_shell(
         )
     canonical_esc = html.escape(canonical, quote=True)
     return f"""<!doctype html>
-<html lang="{cfg["html_lang"]}">
+<html lang="{cfg["html_lang"]}" dir="{cfg.get("dir", "ltr")}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -774,15 +1031,23 @@ def render_shell(
 <meta name="twitter:title" content="{esc_title}">
 <meta name="twitter:description" content="{esc_desc}">
 <link rel="icon" href="{root}/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="{root}/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Fabl Blog">
+<link rel="alternate" type="application/rss+xml" title="{html.escape(SITE_NAME)} — {cfg["label"]}" href="{root}/{lang_code}/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="{GOOGLE_FONTS_URL}" rel="stylesheet">
 <link rel="stylesheet" href="{root}/assets/style.css">
-{extra_head}</head>
+{render_push_head(cfg["html_lang"])}{extra_head}</head>
 <body>
 {render_header(lang_code, root, posts_by_lang, slug=current_slug)}
 {body_html}
 {render_footer(lang_code, root, posts_by_lang)}
+{render_push_body(lang_code)}
 </body>
 </html>
 """
@@ -791,6 +1056,185 @@ def render_shell(
 def json_ld_script(data: dict) -> str:
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     return f'<script type="application/ld+json">{payload}</script>\n'
+
+
+def render_push_head(page_lang: str) -> str:
+    """OneSignal v16 SDK + init with language tagging. Empty when disabled."""
+    if not PUSH_CONFIG.get("enabled") or not PUSH_CONFIG.get("onesignal_app_id"):
+        return ""
+    app_id = html.escape(str(PUSH_CONFIG["onesignal_app_id"]), quote=True)
+    safari = html.escape(str(PUSH_CONFIG.get("safari_web_id") or ""), quote=True)
+    lang_js = json.dumps(page_lang)
+    init_opts = f'{{ appId: "{app_id}", notifyButton: {{ enable: false }}, welcomeNotification: {{ disable: true }}'
+    if safari:
+        init_opts += f', safari_web_id: "{safari}"'
+    init_opts += " }"
+    return (
+        '<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>\n'
+        "<script>\n"
+        "window.OneSignalDeferred = window.OneSignalDeferred || [];\n"
+        f"window.FABL_PUSH_LANG = {lang_js};\n"
+        "OneSignalDeferred.push(async function(OneSignal) {\n"
+        "  window.__fablOneSignal = OneSignal;\n"
+        "  try {\n"
+        f"    await OneSignal.init({init_opts});\n"
+        f"    OneSignal.User.addTag('lang', {lang_js});\n"
+        "    var sync = function () {\n"
+        "      var sub = OneSignal.User && OneSignal.User.PushSubscription;\n"
+        "      if (sub && (sub.optedIn || sub.optIn)) { OneSignal.User.addTag('lang', window.FABL_PUSH_LANG); }\n"
+        "    };\n"
+        "    try { OneSignal.User.PushSubscription.addEventListener('change', sync); } catch (e) {}\n"
+        "    sync();\n"
+        "  } catch (e) {}\n"
+        "});\n"
+        "</script>\n"
+    )
+
+
+def render_push_body(lang_code: str) -> str:
+    """Fixed corner push pill + iOS helper toast + subscription script."""
+    if not PUSH_CONFIG.get("enabled") or not PUSH_CONFIG.get("onesignal_app_id"):
+        return ""
+    i18n = PUSH_I18N.get(lang_code, PUSH_I18N["ko"])
+    off = html.escape(i18n["off"], quote=True)
+    on = html.escape(i18n["on"], quote=True)
+    hint = html.escape(i18n["hint"], quote=True)
+    return f"""<button type="button" class="push-pill" id="pushToggle" data-lang="{html.escape(lang_code, quote=True)}" data-label-off="{off}" data-label-on="{on}" data-ios-hint="{hint}" aria-pressed="false">
+  <span class="push-bell">{BELL_SVG}</span>
+  <span class="push-label">{html.escape(i18n["off"])}</span>
+</button>
+<div class="push-toast" id="pushToast" role="status" aria-live="polite" hidden></div>
+<script>
+(function () {{
+  var btn = document.getElementById("pushToggle");
+  var toast = document.getElementById("pushToast");
+  if (!btn) return;
+  var lang = btn.getAttribute("data-lang") || "ko";
+  var labelOff = btn.getAttribute("data-label-off");
+  var labelOn = btn.getAttribute("data-label-on");
+  var hint = btn.getAttribute("data-ios-hint");
+  var isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var standalone = window.navigator.standalone === true || (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+  var hideTimer = null;
+  function setState(on) {{
+    btn.classList.toggle("is-on", !!on);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    var lbl = btn.querySelector(".push-label");
+    if (lbl) lbl.textContent = on ? labelOn : labelOff;
+  }}
+  function showToast(msg) {{
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.hidden = false;
+    toast.classList.add("is-visible");
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(function () {{ toast.classList.remove("is-visible"); toast.hidden = true; }}, 7000);
+  }}
+  function waitForOneSignal() {{
+    return new Promise(function (resolve) {{
+      var tries = 0;
+      (function check() {{
+        if (window.__fablOneSignal) return resolve(window.__fablOneSignal);
+        if (tries++ > 80) return resolve(null);
+        setTimeout(check, 100);
+      }})();
+    }});
+  }}
+  btn.addEventListener("click", async function () {{
+    if (btn.classList.contains("is-on")) return;
+    if (isIOS && !standalone) {{ showToast(hint); return; }}
+    try {{
+      var OS = await waitForOneSignal();
+      if (!OS) {{ showToast(hint); return; }}
+      OS.User.addTag("lang", lang);
+      await OS.Notifications.requestPermission();
+      var sub = OS.User && OS.User.PushSubscription;
+      if (sub && (sub.optedIn || sub.optIn)) {{ OS.User.addTag("lang", lang); setState(true); }}
+    }} catch (e) {{}}
+  }});
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  window.OneSignalDeferred.push(function (OneSignal) {{
+    function sync() {{
+      var sub = OneSignal.User && OneSignal.User.PushSubscription;
+      setState(!!(sub && (sub.optedIn || sub.optIn)));
+    }}
+    try {{ OneSignal.User.PushSubscription.addEventListener("change", sync); }} catch (e) {{}}
+    sync();
+  }});
+}})();
+</script>"""
+
+
+def rfc822_date(date_str: str) -> str:
+    from datetime import datetime
+    days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+    months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    y, m, d = (int(x) for x in date_str.split("-"))
+    wd = datetime(y, m, d).weekday()
+    return f"{days[wd]}, {d:02d} {months[m - 1]} {y} 00:00:00 +0000"
+
+
+def build_feed(posts: list[dict], base_url: str, *, title: str, description: str, link: str, language: str | None) -> str:
+    """RSS 2.0 feed for one language (or the aggregated root feed)."""
+    self_link = f"{base_url}/{'' if language is None else language + '/'}feed.xml"
+    items = []
+    for p in posts:
+        post_link = f"{base_url}/{p['lang']}/{p['slug']}/"
+        cats = "".join(f"<category>{html.escape(t)}</category>" for t in p["tags"])
+        enc = ""
+        if p["thumb"]:
+            enc = f'<enclosure url="{html.escape(base_url + "/" + p["thumb"], quote=True)}" type="image/webp" length="0"/>'
+        items.append(
+            "    <item>\n"
+            f"      <title>{html.escape(p['title'])}</title>\n"
+            f"      <link>{html.escape(post_link)}</link>\n"
+            f"      <guid isPermaLink=\"true\">{html.escape(post_link)}</guid>\n"
+            f"      <pubDate>{rfc822_date(p['date'])}</pubDate>\n"
+            f"      <description>{html.escape(p['summary'])}</description>\n"
+            f"      <language>{UI_LCL.get(p['lang'], p['lang'])}</language>\n"
+            f"      {cats}{enc}\n"
+            "    </item>"
+        )
+    lang_tag = f"    <language>{html.escape(language)}</language>\n" if language else ""
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        f"    <title>{html.escape(title)}</title>\n"
+        f"    <link>{html.escape(link)}</link>\n"
+        f"    <description>{html.escape(description)}</description>\n"
+        f"{lang_tag}"
+        f'    <atom:link href="{html.escape(self_link, quote=True)}" rel="self" type="application/rss+xml"/>\n'
+        f"    <lastBuildDate>{rfc822_date(posts[0]['date']) if posts else rfc822_date(_date.today().isoformat())}</lastBuildDate>\n"
+        + "\n".join(items)
+        + "\n  </channel>\n</rss>\n"
+    )
+
+
+def build_all_feeds(posts_by_lang: dict[str, list[dict]], base_url: str) -> None:
+    for cfg in LANGS:
+        code = cfg["code"]
+        posts = posts_by_lang.get(code, [])
+        feed = build_feed(
+            posts,
+            base_url,
+            title=f"{SITE_NAME} — {cfg['label']}",
+            description=cfg["ui"]["home_sub"],
+            link=f"{base_url}/{code}/",
+            language=UI_LCL.get(code, code),
+        )
+        (OUT_DIR / code / "feed.xml").write_text(feed, encoding="utf-8")
+    all_posts = [p for code in LANGS_ALL_ORDER for p in posts_by_lang.get(code, [])]
+    all_posts.sort(key=lambda p: (p["date"], p["lang"], p["slug"]), reverse=True)
+    root_feed = build_feed(
+        all_posts,
+        base_url,
+        title=f"{SITE_NAME} — All languages",
+        description="Leadership & Network Marketing — one article every day, in 9 languages.",
+        link=f"{base_url}/",
+        language=None,
+    )
+    (OUT_DIR / "feed.xml").write_text(root_feed, encoding="utf-8")
 
 
 # --------------------------------------------------------------------------
@@ -845,7 +1289,7 @@ def build_lang_home(cfg: dict, posts: list[dict], posts_by_lang: dict, base_url:
       <span class="chip-soon">{html.escape(ui["coming_tag"])}</span>
       <h1 class="coming-title">{html.escape(ui["coming_title"])}</h1>
       <p class="coming-body">{html.escape(ui["coming_body"])}</p>
-      <a class="btn-primary" href="{root}/{DEFAULT_LANG}/"><span aria-hidden="true">←</span>&nbsp;{html.escape(ui["coming_back"])}</a>
+      <a class="btn-primary" href="{root}/{DEFAULT_LANG}/"><span class="dir-arrow" aria-hidden="true">←</span>&nbsp;{html.escape(ui["coming_back"])}</a>
     </div>
   </section>
 </main>"""
@@ -856,7 +1300,7 @@ def build_lang_home(cfg: dict, posts: list[dict], posts_by_lang: dict, base_url:
             "url": canonical,
             "inLanguage": code,
         }
-        extra = json_ld_script(ld)
+        extra = render_hreflang_alternates(base_url, posts_by_lang) + json_ld_script(ld)
         title = f'{ui["coming_title"]} — {SITE_NAME}'
         return render_shell(
             lang_code=code,
@@ -913,7 +1357,7 @@ def build_lang_home(cfg: dict, posts: list[dict], posts_by_lang: dict, base_url:
             for p in posts
         ],
     }
-    extra = json_ld_script(ld)
+    extra = render_hreflang_alternates(base_url, posts_by_lang) + json_ld_script(ld)
     if latest_date:
         extra = f'<meta name="last-modified" content="{latest_date}">\n' + extra
     title = f'{SITE_NAME} — {ui["home_title_plain"]}'
@@ -955,7 +1399,8 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
         if not target:
             return '<span class="nav-placeholder" aria-hidden="true"></span>'
         arrow = "←" if cls == "nav-prev" else "→"
-        label_html = f'{arrow} {html.escape(label)}' if cls == "nav-prev" else f'{html.escape(label)} {arrow}'
+        arrow_span = f'<span class="dir-arrow" aria-hidden="true">{arrow}</span>'
+        label_html = f'{arrow_span} {html.escape(label)}' if cls == "nav-prev" else f'{html.escape(label)} {arrow_span}'
         return (
             f'<a class="nav-card {cls}" href="{root}/{code}/{target["slug"]}/">'
             f'<span class="nav-label">{label_html}</span>'
@@ -991,7 +1436,7 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
     body = f"""<main id="content">
   <div class="post-wrap">
     <nav class="crumbs" aria-label="Breadcrumb">
-      <a href="{root}/{code}/"><span aria-hidden="true">←</span>&nbsp;{html.escape(ui["all_posts"])}</a>
+      <a href="{root}/{code}/"><span class="dir-arrow" aria-hidden="true">←</span>&nbsp;{html.escape(ui["all_posts"])}</a>
     </nav>
     <article class="post">
       <header class="post-header">
@@ -1011,7 +1456,7 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
     </article>
     {post_nav}
     <div class="back-row">
-      <a class="btn-ghost" href="{root}/{code}/"><span aria-hidden="true">←</span>&nbsp;{html.escape(ui["back_all"])}</a>
+      <a class="btn-ghost" href="{root}/{code}/"><span class="dir-arrow" aria-hidden="true">←</span>&nbsp;{html.escape(ui["back_all"])}</a>
     </div>
   </div>
 </main>"""
@@ -1038,7 +1483,7 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
     if og_image:
         ld["image"] = [og_image]
 
-    extra = json_ld_script(ld)
+    extra = render_hreflang_alternates(base_url, posts_by_lang, slug=post["slug"]) + json_ld_script(ld)
     if post["youtube_shorts_url"]:
         extra += f'<link rel="related" href="{html.escape(post["youtube_shorts_url"], quote=True)}">\n'
     title = f'{post["title"]} — {SITE_NAME}'
@@ -1066,7 +1511,7 @@ def build_root_redirect(base_url: str, default_og: str | None) -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{SITE_NAME} — 리더십과 네트워크 마케팅 다국어 블로그</title>
-<meta name="description" content="Fabl Leadership Academy — 리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 다국어 블로그 (한국어 · Türkçe · Български · Русский)">
+<meta name="description" content="Fabl Leadership Academy — 리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 다국어 블로그 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча)">
 <link rel="canonical" href="{html.escape(canonical, quote=True)}">
 <meta http-equiv="refresh" content="0; url=ko/">
 <meta name="robots" content="noindex">
@@ -1075,13 +1520,16 @@ def build_root_redirect(base_url: str, default_og: str | None) -> str:
 <meta property="og:description" content="리더십과 네트워크 마케팅, 매일 한 편의 글">
 {og_image}
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="{SITE_NAME} — All languages" href="feed.xml">
 <link rel="stylesheet" href="assets/style.css">
-</head>
+{render_push_head('ko')}</head>
 <body>
 <main class="redirect-page">
   <p class="redirect-brand">{SITE_NAME}</p>
   <p class="redirect-note">한국어 블로그로 이동합니다…</p>
-  <p><a class="btn-primary" href="ko/">한국어 블로그 보기 <span aria-hidden="true">→</span></a></p>
+  <p><a class="btn-primary" href="ko/">한국어 블로그 보기 <span class="dir-arrow" aria-hidden="true">→</span></a></p>
 </main>
 </body>
 </html>
@@ -1099,11 +1547,14 @@ def build_404(base_url: str) -> str:
 <title>페이지를 찾을 수 없습니다 — {SITE_NAME}</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="{path_prefix}/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="{path_prefix}/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="{SITE_NAME} — All languages" href="{path_prefix}/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="{GOOGLE_FONTS_URL}" rel="stylesheet">
 <link rel="stylesheet" href="{path_prefix}/assets/style.css">
-</head>
+{render_push_head('ko')}</head>
 <body>
 <main id="content">
   <section class="coming-soon">
@@ -1239,7 +1690,10 @@ def build(base_url: str, cname: str = DEFAULT_CNAME) -> None:
     (OUT_DIR / "assets").mkdir(exist_ok=True)
     for static_file in sorted(STATIC_DIR.iterdir()):
         if static_file.is_file():
-            shutil.copy2(static_file, OUT_DIR / "assets" / static_file.name)
+            if static_file.name in ("manifest.webmanifest", "OneSignalSDKWorker.js"):
+                shutil.copy2(static_file, OUT_DIR / static_file.name)
+            else:
+                shutil.copy2(static_file, OUT_DIR / "assets" / static_file.name)
 
     # default social image = first post image of the default language
     default_og = None
@@ -1270,6 +1724,7 @@ def build(base_url: str, cname: str = DEFAULT_CNAME) -> None:
     (OUT_DIR / "sitemap.xml").write_text(build_sitemap(posts_by_lang, base_url), encoding="utf-8")
     (OUT_DIR / "robots.txt").write_text(build_robots(base_url), encoding="utf-8")
     (OUT_DIR / "posts.json").write_text(build_posts_json(posts_by_lang, base_url), encoding="utf-8")
+    build_all_feeds(posts_by_lang, base_url)
     # GitHub Pages custom domain (Cloudflare CNAME blog -> globalatomy.github.io)
     if cname:
         (OUT_DIR / "CNAME").write_text(cname + "\n", encoding="utf-8")

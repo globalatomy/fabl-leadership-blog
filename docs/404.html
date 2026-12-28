@@ -6,10 +6,31 @@
 <title>페이지를 찾을 수 없습니다 — Fabl Leadership Academy</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Fabl Leadership Academy — All languages" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+Arabic:wght@400;500;700;900&family=Noto+Sans+Thai:wght@400;500;700;900&family=Noto+Sans:wght@400;500;700;900&family=Vazirmatn:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+window.OneSignalDeferred = window.OneSignalDeferred || [];
+window.FABL_PUSH_LANG = "ko";
+OneSignalDeferred.push(async function(OneSignal) {
+  window.__fablOneSignal = OneSignal;
+  try {
+    await OneSignal.init({ appId: "73522bc6-e5a1-4612-a5b6-67835d6e8145", notifyButton: { enable: false }, welcomeNotification: { disable: true }, safari_web_id: "web.onesignal.auto.5c44608d-852e-4e28-9501-302895454737" });
+    OneSignal.User.addTag('lang', "ko");
+    var sync = function () {
+      var sub = OneSignal.User && OneSignal.User.PushSubscription;
+      if (sub && (sub.optedIn || sub.optIn)) { OneSignal.User.addTag('lang', window.FABL_PUSH_LANG); }
+    };
+    try { OneSignal.User.PushSubscription.addEventListener('change', sync); } catch (e) {}
+    sync();
+  } catch (e) {}
+});
+</script>
 </head>
 <body>
 <main id="content">

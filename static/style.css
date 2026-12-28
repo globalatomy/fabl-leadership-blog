@@ -147,11 +147,21 @@ main {
   display: flex;
   align-items: center;
   gap: 0.2rem;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.lang-nav::-webkit-scrollbar {
+  display: none;
 }
 
 .lang-link {
   position: relative;
+  flex: none;
   display: inline-flex;
   align-items: center;
   padding: 0.34rem 0.68rem;
@@ -1201,6 +1211,188 @@ main {
   .shorts-title {
     font-size: 0.95rem;
   }
+}
+
+/* ------------------------------------------------------------ push pill */
+.push-pill {
+  position: fixed;
+  right: 1rem;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  max-width: calc(100vw - 2rem);
+  padding: 0.6rem 1rem 0.6rem 0.85rem;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #faf8f4;
+  background: linear-gradient(135deg, #16243d 0%, #22375d 100%);
+  border: 1px solid rgba(201, 162, 98, 0.6);
+  border-radius: 999px;
+  box-shadow: 0 10px 26px rgba(22, 36, 61, 0.28);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.push-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(22, 36, 61, 0.34);
+}
+
+.push-pill:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.push-pill .push-bell {
+  display: inline-flex;
+  flex: none;
+  color: #d5b070;
+}
+
+.push-pill svg {
+  display: block;
+  width: 17px;
+  height: 17px;
+}
+
+.push-pill .push-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.push-pill.is-on {
+  color: #16243d;
+  background: linear-gradient(135deg, #d5b070, #e4c58a);
+  border-color: transparent;
+}
+
+.push-pill.is-on .push-bell {
+  color: #16243d;
+}
+
+.push-toast {
+  position: fixed;
+  right: 1rem;
+  bottom: calc(4.4rem + env(safe-area-inset-bottom, 0px));
+  z-index: 61;
+  max-width: min(22rem, calc(100vw - 2rem));
+  padding: 0.7rem 0.95rem;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: #faf8f4;
+  background: rgba(22, 36, 61, 0.96);
+  border: 1px solid rgba(201, 162, 98, 0.5);
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(22, 36, 61, 0.3);
+}
+
+.push-toast[hidden] {
+  display: none;
+}
+
+html[dir="rtl"] .push-pill {
+  right: auto;
+  left: 1rem;
+}
+
+html[dir="rtl"] .push-toast {
+  right: auto;
+  left: 1rem;
+}
+
+@media (max-width: 480px) {
+  .push-pill {
+    padding: 0.5rem 0.8rem 0.5rem 0.7rem;
+    font-size: 0.78rem;
+  }
+}
+
+/* ------------------------------------------------- scripts (Arabic, Persian, Thai, Kyrgyz) */
+html[lang="ar"] body {
+  font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+  line-height: 1.85;
+  word-break: normal;
+}
+
+html[lang="fa"] body {
+  font-family: "Vazirmatn", "Noto Sans Arabic", Tahoma, system-ui, sans-serif;
+  line-height: 1.9;
+  word-break: normal;
+}
+
+html[lang="th"] body {
+  font-family: "Noto Sans Thai", "Leelawadee UI", "Thonburi", system-ui, sans-serif;
+  line-height: 1.85;
+  word-break: normal;
+}
+
+html[lang="ky"] body {
+  font-family: "Noto Sans", "Noto Sans KR", "Segoe UI", system-ui, sans-serif;
+}
+
+html[lang="ar"] *,
+html[lang="fa"] *,
+html[lang="th"] * {
+  letter-spacing: 0 !important;
+}
+
+/* ------------------------------------------------------------------ RTL */
+html[dir="rtl"] .post-header .chip-topic {
+  text-align: right;
+}
+
+html[dir="rtl"] .crumbs a {
+  padding: 0.3rem 0.2rem 0.3rem 0.7rem;
+}
+
+html[dir="rtl"] .prose blockquote {
+  border-left: 0;
+  border-right: 3px solid var(--gold);
+  border-radius: 14px 0 0 14px;
+}
+
+html[dir="rtl"] .prose ul,
+html[dir="rtl"] .prose ol {
+  padding-left: 0;
+  padding-right: 1.35rem;
+}
+
+html[dir="rtl"] .prose li {
+  padding-left: 0;
+  padding-right: 0.25rem;
+}
+
+html[dir="rtl"] .prose thead th {
+  text-align: right;
+}
+
+html[dir="rtl"] .shorts-link {
+  padding: 0.95rem 0.95rem 0.95rem 1.25rem;
+}
+
+html[dir="rtl"] .shorts-link::after {
+  right: auto;
+  left: -40px;
+}
+
+html[dir="rtl"] .dir-arrow,
+html[dir="rtl"] .card-read .arrow {
+  display: inline-block;
+  transform: scaleX(-1);
+}
+
+html[dir="rtl"] .post-card:hover .card-read .arrow {
+  transform: translateX(-3px) scaleX(-1);
+}
+
+html[dir="rtl"] .nav-next {
+  align-items: flex-start;
+  text-align: left;
 }
 
 @media (prefers-reduced-motion: reduce) {
