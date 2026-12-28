@@ -9,6 +9,9 @@ cd "$(dirname "$0")"
 
 MSG="${1:-deploy: update site}"
 
+# 0) start from the latest main (code and pages may have been changed elsewhere)
+git pull -q --rebase --autostash origin main
+
 python3 build.py
 
 # 1) main branch

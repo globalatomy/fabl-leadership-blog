@@ -37,7 +37,7 @@ import shutil
 import sys
 from datetime import date as _date
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, quote
 
 ROOT = Path(__file__).resolve().parent
 CONTENT_DIR = ROOT / "content"
@@ -404,6 +404,25 @@ LANGS = [
     },
 ]
 LANG_BY_CODE = {cfg["code"]: cfg for cfg in LANGS}
+
+# About / contact page text (all languages) + WhatsApp number
+ABOUT = json.loads((CONTENT_DIR / "about.json").read_text(encoding="utf-8"))
+ABOUT_SLUG = "about"
+
+# Trailing "### ✍️ other title ideas" section of a post: shown as a summary box at the top instead
+ALT_TITLES_RE = re.compile(r"\n(?:---\s*\n+)?#{2,4}\s*✍️[^\n]*\n+((?:\s*[-*]\s+[^\n]+\n*)+)\s*$")
+
+
+def split_alt_titles(body: str) -> tuple[str, list[str]]:
+    m = ALT_TITLES_RE.search(body)
+    if not m:
+        return body, []
+    items = [re.sub(r"^\s*[-*]\s+", "", ln).replace("**", "").strip() for ln in m.group(1).splitlines() if ln.strip()]
+    return body[: m.start()].rstrip() + "\n", items
+
+
+def whatsapp_url(code: str) -> str:
+    return f"https://wa.me/{ABOUT['whatsapp']}?text={quote(ABOUT[code]['msg'])}"
 
 
 # --------------------------------------------------------------------------
@@ -853,7 +872,7 @@ def render_hreflang_alternates(base_url: str, posts_by_lang: dict, slug: str | N
     for cfg in LANGS:
         code = cfg["code"]
         if slug is not None:
-            if not any(p["slug"] == slug for p in posts_by_lang.get(code, [])):
+            if slug != ABOUT_SLUG and not any(p["slug"] == slug for p in posts_by_lang.get(code, [])):
                 continue
             href = f"{base_url}/{code}/{slug}/"
         else:
@@ -914,6 +933,9 @@ def load_posts() -> tuple[dict[str, list[dict]], list[str]]:
                 tags = [t.strip() for t in tags.split(",") if t.strip()]
             tags = [str(t).lstrip("#") for t in tags]
             shorts_url = str(meta.get("youtube_shorts_url") or "").strip()
+            body, alt_titles = split_alt_titles(body.rstrip() + "\n")
+            if "✍️" in body:
+                warnings.append(f"{code}/{path.name}: '✍️' title-ideas section was not recognised and stays visible.")
             post = {
                 "lang": code,
                 "slug": slug,
@@ -926,6 +948,7 @@ def load_posts() -> tuple[dict[str, list[dict]], list[str]]:
                 "youtube_shorts_url": shorts_url,
                 "video_id": extract_video_id(shorts_url),
                 "body": body.strip() + "\n",
+                "alt_titles": alt_titles,
                 "minutes": compute_reading_minutes(body, code),
                 "thumb": pick_thumbnail(slug),
                 "source": path.name,
@@ -948,7 +971,7 @@ def render_lang_nav(posts_by_lang: dict[str, list[dict]], current_code: str, roo
         code = cfg["code"]
         langs_posts = posts_by_lang.get(code, [])
         empty = len(langs_posts) == 0
-        if slug and any(p["slug"] == slug for p in langs_posts):
+        if slug and (slug == ABOUT_SLUG or any(p["slug"] == slug for p in langs_posts)):
             href = f"{root}/{code}/{slug}/"
         else:
             href = f"{root}/{code}/"
@@ -999,6 +1022,7 @@ def render_footer(lang_code: str, root: str, posts_by_lang: dict) -> str:
         '<div class="footer-inner">'
         f'<div class="footer-brand">{SITE_NAME}</div>'
         f'<p class="footer-note">{html.escape(ui["footer_note"])}</p>'
+        f'<p class="footer-about"><a href="{root}/{lang_code}/{ABOUT_SLUG}/">{html.escape(ABOUT[lang_code]["nav"])}</a></p>'
         f'<nav class="footer-langs" aria-label="Language">{"".join(links)}</nav>'
         f'<p class="footer-copy">© {year} {SITE_NAME}</p>'
         "</div>"
@@ -1346,6 +1370,7 @@ def build_lang_home(cfg: dict, posts: list[dict], posts_by_lang: dict, base_url:
       <div class="hero-meta">
         <span class="hero-pill">{html.escape(cfg["label"])}</span>
         <span>{html.escape(count_text)}</span>
+        <a class="hero-about" href="{root}/{code}/{ABOUT_SLUG}/">{html.escape(ABOUT[code]["nav"])}</a>
       </div>
     </div>
   </section>
@@ -1452,6 +1477,12 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
   </a>
 </aside>"""
 
+    about = ABOUT[code]
+    summary_html = ""
+    if post["alt_titles"]:
+        items = "".join(f"<li>{html.escape(t)}</li>" for t in post["alt_titles"])
+        summary_html = f'<aside class="post-points"><p class="post-points-title">{html.escape(about["box"])}</p><ul>{items}</ul></aside>'
+
     body = f"""<main id="content">
   <div class="post-wrap">
     <nav class="crumbs" aria-label="Breadcrumb">
@@ -1468,10 +1499,12 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
         </div>
         <div class="post-ornament" aria-hidden="true"><span></span></div>
       </header>
+      {summary_html}
       <div class="post-body prose">
 {md_html}
       </div>
       {shorts_html}
+      {render_contact_card(code, root, with_more=True)}
     </article>
     {post_nav}
     <div class="back-row">
@@ -1518,6 +1551,63 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
         og_image=og_image,
         body_html=body,
         extra_head=extra,
+    )
+
+
+def render_contact_card(code: str, root: str, with_more: bool = False) -> str:
+    a = ABOUT[code]
+    more = f'<a class="contact-more" href="{root}/{code}/{ABOUT_SLUG}/">{html.escape(a["more"])}</a>' if with_more else ""
+    return f"""<section class="contact-card">
+  <h2>{html.escape(a["contact_title"])}</h2>
+  <p>{html.escape(a["contact_body"])}</p>
+  <div class="contact-actions"><a class="btn-primary" href="{html.escape(whatsapp_url(code), quote=True)}" target="_blank" rel="noopener noreferrer">{html.escape(a["cta"])}</a>{more}</div>
+</section>"""
+
+
+def build_about_page(cfg: dict, posts_by_lang: dict, base_url: str, default_og: str | None) -> str:
+    code, a, root = cfg["code"], ABOUT[cfg["code"]], "../.."
+    canonical = f"{base_url}/{code}/{ABOUT_SLUG}/"
+    sections = "\n".join(f"<h2>{html.escape(h)}</h2>\n<p>{html.escape(t)}</p>" for h, t in a["sections"])
+    body = f"""<main id="content">
+  <div class="post-wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="{root}/{code}/"><span class="dir-arrow" aria-hidden="true">←</span>&nbsp;{html.escape(cfg["ui"]["all_posts"])}</a>
+    </nav>
+    <article class="post">
+      <header class="post-header">
+        <h1 class="post-title">{html.escape(a["title"])}</h1>
+        <p class="about-lead">{html.escape(a["lead"])}</p>
+        <div class="post-ornament" aria-hidden="true"><span></span></div>
+      </header>
+      <div class="post-body prose">
+{sections}
+      </div>
+      {render_contact_card(code, root)}
+      <p class="about-note">{html.escape(a["note"])}</p>
+    </article>
+  </div>
+</main>"""
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "name": a["title"],
+        "description": a["lead"],
+        "url": canonical,
+        "inLanguage": code,
+        "publisher": {"@type": "Organization", "name": SITE_NAME, "founder": {"@type": "Person", "name": "Semih LEE"}},
+    }
+    return render_shell(
+        lang_code=code,
+        root=root,
+        posts_by_lang=posts_by_lang,
+        current_slug=ABOUT_SLUG,
+        title=f'{a["title"]} — {SITE_NAME}',
+        description=a["lead"],
+        canonical=canonical,
+        og_type="website",
+        og_image=default_og,
+        body_html=body,
+        extra_head=render_hreflang_alternates(base_url, posts_by_lang, slug=ABOUT_SLUG) + json_ld_script(ld),
     )
 
 
@@ -1600,6 +1690,7 @@ def build_sitemap(posts_by_lang: dict[str, list[dict]], base_url: str) -> str:
         posts = posts_by_lang.get(code, [])
         latest = posts[0]["date"] if posts else None
         rows.append((f"{base_url}/{code}/", latest, "daily" if posts else "monthly", "0.9" if posts else "0.3"))
+        rows.append((f"{base_url}/{code}/{ABOUT_SLUG}/", None, "monthly", "0.6"))
         for p in posts:
             rows.append((f"{base_url}/{code}/{p['slug']}/", p["date"], "monthly", "0.8"))
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -1735,6 +1826,10 @@ def build(base_url: str, cname: str = DEFAULT_CNAME) -> None:
         lang_dir.mkdir(parents=True, exist_ok=True)
         (lang_dir / "index.html").write_text(
             build_lang_home(cfg, posts, posts_by_lang, base_url, default_og), encoding="utf-8"
+        )
+        (lang_dir / ABOUT_SLUG).mkdir(exist_ok=True)
+        (lang_dir / ABOUT_SLUG / "index.html").write_text(
+            build_about_page(cfg, posts_by_lang, base_url, default_og), encoding="utf-8"
         )
         for post in posts:
             post_dir = lang_dir / post["slug"]
