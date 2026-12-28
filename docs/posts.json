@@ -1,6 +1,6 @@
 {
   "site": "Fabl Leadership Academy",
-  "base_url": "https://globalatomy.github.io/fabl-leadership-blog",
+  "base_url": "https://blog.atomyfabl.com",
   "generated": "2026-12-28",
   "count": 4,
   "posts": [
@@ -11,7 +11,7 @@
       "topic_id": "5-2",
       "topic_title": "초대",
       "slug": "004-mastering-the-invitation",
-      "url": "https://globalatomy.github.io/fabl-leadership-blog/ko/004-mastering-the-invitation/",
+      "url": "https://blog.atomyfabl.com/ko/004-mastering-the-invitation/",
       "summary": "초대는 사냥이 아니라 선물이고, 설명이 아니라 예고편입니다. 맷 모리스, 사이먼 찬, 토드 팔콘, 브라이언 캐러더스 등 11명의 리더가 가르친 초대의 기술을 정리했습니다.",
       "tags": [
         "네트워크마케팅",
@@ -26,7 +26,7 @@
         "ATOMYfabl",
         "리더십"
       ],
-      "image": "https://globalatomy.github.io/fabl-leadership-blog/assets/004-mastering-the-invitation/img-1.webp",
+      "image": "https://blog.atomyfabl.com/assets/004-mastering-the-invitation/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/AbElos1lGOs",
       "reading_minutes": 4
     },
@@ -37,7 +37,7 @@
       "topic_id": "2-5",
       "topic_title": "꾸준함과 끈기",
       "slug": "003-consistency-and-grit",
-      "url": "https://globalatomy.github.io/fabl-leadership-blog/ko/003-consistency-and-grit/",
+      "url": "https://blog.atomyfabl.com/ko/003-consistency-and-grit/",
       "summary": "꾸준함은 의지력이 아니라 '믿음의 정렬'에서 옵니다. 레이 히그던, 프레이저 브룩스, 사이먼 찬, 롭 스페리 등 12명의 리더가 가르친 꾸준함의 일곱 요소와 대나무 성장의 비밀을 정리했습니다.",
       "tags": [
         "네트워크마케팅",
@@ -53,7 +53,7 @@
         "ATOMYfabl",
         "리더십"
       ],
-      "image": "https://globalatomy.github.io/fabl-leadership-blog/assets/003-consistency-and-grit/img-1.webp",
+      "image": "https://blog.atomyfabl.com/assets/003-consistency-and-grit/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/AWE2cXI4S7Y",
       "reading_minutes": 5
     },
@@ -64,7 +64,7 @@
       "topic_id": "2-4",
       "topic_title": "포스처: 매달리지 않는 자세",
       "slug": "002-posture-no-chasing",
-      "url": "https://globalatomy.github.io/fabl-leadership-blog/ko/002-posture-no-chasing/",
+      "url": "https://blog.atomyfabl.com/ko/002-posture-no-chasing/",
       "summary": "쫓을수록 왜 멀어질까요? 브라이언 캐러더스, 레이 히그던, 토드 팔콘, 존 멜튼 등 8명의 리더가 가르친 '포스처(Posture)' — 매달리지 않는 당당한 자세와 질문의 기술을 정리했습니다.",
       "tags": [
         "네트워크마케팅",
@@ -80,7 +80,7 @@
         "ATOMYfabl",
         "리더십"
       ],
-      "image": "https://globalatomy.github.io/fabl-leadership-blog/assets/002-posture-no-chasing/img-1.webp",
+      "image": "https://blog.atomyfabl.com/assets/002-posture-no-chasing/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/ZCAeb0Kslfk",
       "reading_minutes": 5
     },
@@ -91,7 +91,7 @@
       "topic_id": "2-3",
       "topic_title": "두려움과 남의 시선",
       "slug": "001-fear-and-others-opinions",
-      "url": "https://globalatomy.github.io/fabl-leadership-blog/ko/001-fear-and-others-opinions/",
+      "url": "https://blog.atomyfabl.com/ko/001-fear-and-others-opinions/",
       "summary": "그만두는 진짜 이유는 게으름이 아니라 남의 시선에 대한 두려움입니다. 토드 팔콘, 레이 히그던, 제시 리 워드, 사라 로빈스 등 15명의 리더가 가르친 두려움의 정체와, '아니오'를 목표로 뒤집는 방법을 정리했습니다.",
       "tags": [
         "네트워크마케팅",
@@ -107,7 +107,7 @@
         "ATOMYfabl",
         "리더십"
       ],
-      "image": "https://globalatomy.github.io/fabl-leadership-blog/assets/001-fear-and-others-opinions/img-1.webp",
+      "image": "https://blog.atomyfabl.com/assets/001-fear-and-others-opinions/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/SXcDREbk36M",
       "reading_minutes": 6
     }

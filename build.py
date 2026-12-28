@@ -45,7 +45,8 @@ ASSETS_DIR = ROOT / "assets"
 STATIC_DIR = ROOT / "static"
 OUT_DIR = ROOT / "docs"
 
-DEFAULT_BASE_URL = "https://globalatomy.github.io/fabl-leadership-blog"
+DEFAULT_BASE_URL = "https://blog.atomyfabl.com"
+DEFAULT_CNAME = "blog.atomyfabl.com"
 SITE_NAME = "Fabl Leadership Academy"
 DEFAULT_LANG = "ko"
 CHARS_PER_MINUTE = 500
@@ -1222,7 +1223,7 @@ def verify_output(base_url: str) -> tuple[int, int, list[str]]:
 # --------------------------------------------------------------------------
 # Main build
 # --------------------------------------------------------------------------
-def build(base_url: str) -> None:
+def build(base_url: str, cname: str = DEFAULT_CNAME) -> None:
     base_url = base_url.rstrip("/")
     posts_by_lang, warnings = load_posts()
     for w in warnings:
@@ -1269,6 +1270,9 @@ def build(base_url: str) -> None:
     (OUT_DIR / "sitemap.xml").write_text(build_sitemap(posts_by_lang, base_url), encoding="utf-8")
     (OUT_DIR / "robots.txt").write_text(build_robots(base_url), encoding="utf-8")
     (OUT_DIR / "posts.json").write_text(build_posts_json(posts_by_lang, base_url), encoding="utf-8")
+    # GitHub Pages custom domain (Cloudflare CNAME blog -> globalatomy.github.io)
+    if cname:
+        (OUT_DIR / "CNAME").write_text(cname + "\n", encoding="utf-8")
     (OUT_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
     pages, links, broken = verify_output(base_url)
@@ -1283,9 +1287,10 @@ def build(base_url: str) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser(description="Build the Fabl Leadership Academy static blog into docs/.")
     ap.add_argument("--base-url", default=DEFAULT_BASE_URL, help=f"site root URL (default: {DEFAULT_BASE_URL})")
+    ap.add_argument("--cname", default=DEFAULT_CNAME, help=f"GitHub Pages custom domain written to docs/CNAME (default: {DEFAULT_CNAME}; empty to skip)")
     ap.add_argument("--serve", type=int, metavar="PORT", help="serve docs/ locally after building")
     args = ap.parse_args()
-    build(args.base_url)
+    build(args.base_url, args.cname)
 
     if args.serve:
         import http.server

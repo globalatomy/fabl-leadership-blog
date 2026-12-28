@@ -2,8 +2,8 @@
 
 리더십과 네트워크 마케팅 글을 매일 한 편씩 쌓아 가는 **독립 다국어 정적 블로그**입니다.
 
-- 🌐 라이브: **https://globalatomy.github.io/fabl-leadership-blog/**
-- 📰 글 목록 JSON: **https://globalatomy.github.io/fabl-leadership-blog/posts.json**
+- 🌐 라이브: **https://blog.atomyfabl.com/**
+- 📰 글 목록 JSON: **https://blog.atomyfabl.com/posts.json**
 - 🗂 저장소: https://github.com/globalatomy/fabl-leadership-blog
 
 한국어(`ko`)로 시작했고, `tr`(Türkçe) · `bg`(Български) · `ru`(Русский) 폴더가 미리 준비되어 있습니다.
@@ -16,6 +16,7 @@
 ```
 fabl-leadership-blog/
 ├── build.py                  # 정적 사이트 생성기 (파이썬 표준 라이브러리만 사용)
+├── deploy.sh                 # 빌드 → main 푸시 → gh-pages(배포 브랜치) 미러 푸시
 ├── content/
 │   ├── ko/                   # 한국어 글 (markdown + YAML frontmatter)
 │   │   ├── 001-fear-and-others-opinions.md
@@ -37,14 +38,22 @@ fabl-leadership-blog/
 │   └── favicon.svg
 ├── tools/
 │   └── optimize_images.py    # PNG/JPG → WebP 변환 도우미 (Pillow 필요)
-├── docs/                     # ← build.py가 만드는 결과물 (GitHub Pages가 이 폴더를 서빙)
+├── docs/                     # ← build.py가 만드는 결과물
 │   ├── index.html            # 루트 → ko/ 로 이동
 │   ├── ko/ · tr/ · bg/ · ru/
 │   ├── assets/               # 복사된 이미지 + style.css + favicon.svg
+│   ├── CNAME                 # blog.atomyfabl.com (커스텀 도메인, build.py가 자동 생성)
 │   ├── posts.json            # 다른 앱에서 읽어 가는 글 목록 JSON
 │   ├── sitemap.xml · robots.txt · 404.html · .nojekyll
 └── README.md
 ```
+
+**배포 방식**
+
+- `main` 브랜치: 원본(글·이미지·build.py) + `docs/` 빌드 결과
+- `gh-pages` 브랜치(루트): `docs/` 내용을 그대로 올린 **실제 서빙 브랜치** (GitHub Pages 소스)
+- `deploy.sh`가 `python3 build.py` → `main` 푸시 → `gh-pages` 미러 푸시를 한 번에 처리합니다.
+- 커스텀 도메인: Cloudflare `blog.atomyfabl.com` → CNAME `globalatomy.github.io` (DNS only) + `docs/CNAME`
 
 - **이미지는 언어별로 복제하지 않습니다.** 같은 주제의 `tr`/`bg`/`ru` 글도 `assets/<slug>/`의 같은 이미지를 가리킵니다.
 - `docs/`는 생성물이므로 직접 고치지 마세요. `python3 build.py`로 언제든 다시 만들 수 있습니다.
@@ -113,15 +122,16 @@ lang: ko
 ### ③ 빌드 & 배포
 
 ```bash
+./deploy.sh "post: 005-my-topic (ko)"               # 빌드 + main/gh-pages 푸시까지 한 번에
+
+# 또는 단계별로:
 python3 build.py                                   # docs/ 전체 재생성 + 깨진 링크/이미지 검사
 python3 build.py --serve 8000                      # 로컬 미리보기 http://localhost:8000/
-
-git add -A
-git commit -m "post: 005-my-topic (ko)"
-git push origin main
+git add -A && git commit -m "post: 005-my-topic (ko)" && git push origin main
+./deploy.sh                                        # docs/ → gh-pages 브랜치로 미러 푸시
 ```
 
-`main` 브랜치에 푸시하면 GitHub Pages(브랜치 `main` / 폴더 `/docs`)가 1분 안팎으로 자동 반영합니다.
+GitHub Pages는 `gh-pages` 브랜치(루트)를 서빙하며, 푸시 후 1분 안팎으로 **https://blog.atomyfabl.com/** 에 반영됩니다.
 GitHub Actions나 별도 빌드 서버는 필요 없습니다.
 
 ---
@@ -129,12 +139,12 @@ GitHub Actions나 별도 빌드 서버는 필요 없습니다.
 ## 3. `posts.json` — 다른 앱에서 글 목록 가져가기
 
 `build.py`가 만들 때마다 `docs/posts.json`을 자동으로 갱신합니다.
-(https://globalatomy.github.io/fabl-leadership-blog/posts.json)
+(https://blog.atomyfabl.com/posts.json)
 
 ```json
 {
   "site": "Fabl Leadership Academy",
-  "base_url": "https://globalatomy.github.io/fabl-leadership-blog",
+  "base_url": "https://blog.atomyfabl.com",
   "generated": "2026-12-28",
   "count": 4,
   "posts": [
@@ -145,10 +155,10 @@ GitHub Actions나 별도 빌드 서버는 필요 없습니다.
       "topic_id": "5-2",
       "topic_title": "초대",
       "slug": "004-mastering-the-invitation",
-      "url": "https://globalatomy.github.io/fabl-leadership-blog/ko/004-mastering-the-invitation/",
+      "url": "https://blog.atomyfabl.com/ko/004-mastering-the-invitation/",
       "summary": "초대는 사냥이 아니라 선물이고, 설명이 아니라 예고편입니다. ...",
       "tags": ["네트워크마케팅", "초대", "..."],
-      "image": "https://globalatomy.github.io/fabl-leadership-blog/assets/004-mastering-the-invitation/img-1.webp",
+      "image": "https://blog.atomyfabl.com/assets/004-mastering-the-invitation/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/AbElos1lGOs",
       "reading_minutes": 7
     }
@@ -173,8 +183,8 @@ GitHub Actions나 별도 빌드 서버는 필요 없습니다.
 
 - 빈 언어 폴더는 "준비 중 / Coming soon" 안내 페이지를 보여 줍니다. `content/<lang>/`에 `.md`가 추가되면 자동으로 글 목록으로 바뀝니다.
 - 새 언어를 더하려면 `build.py`의 `LANGS` 목록에 항목(표시 이름·UI 문구)을 하나 추가하고 `content/<code>/` 폴더를 만들면 됩니다.
-- 사이트 주소는 `build.py`의 `DEFAULT_BASE_URL`(또는 `--base-url`)로 정합니다.
-- 현재는 `CNAME` 없이 `https://globalatomy.github.io/fabl-leadership-blog/` 로 서빙합니다. (커스텀 도메인은 DNS 연결이 확인된 뒤 별도로 추가)
+- 사이트 주소는 `build.py`의 `DEFAULT_BASE_URL`(또는 `--base-url`)로 정합니다. 현재 값은 `https://blog.atomyfabl.com` 입니다.
+- 커스텀 도메인 `blog.atomyfabl.com` 은 `docs/CNAME`으로 자동 생성되며(기본값 `DEFAULT_CNAME`, `--cname ""`로 끌 수 있음), Cloudflare DNS(CNAME `globalatomy.github.io`, DNS only)와 함께 GitHub Pages가 HTTPS로 서빙합니다. `www`/`globalatomy.github.io/fabl-leadership-blog/` 주소는 커스텀 도메인으로 자동 연결됩니다.
 
 ---
 
