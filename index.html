@@ -28,7 +28,7 @@ OneSignalDeferred.push(async function(OneSignal) {
     OneSignal.User.addTag('lang', "ko");
     var sync = function () {
       var sub = OneSignal.User && OneSignal.User.PushSubscription;
-      if (sub && (sub.optedIn || sub.optIn)) { OneSignal.User.addTag('lang', window.FABL_PUSH_LANG); }
+      if (sub && sub.optedIn === true) { OneSignal.User.addTag('lang', window.FABL_PUSH_LANG); }
     };
     try { OneSignal.User.PushSubscription.addEventListener('change', sync); } catch (e) {}
     sync();
