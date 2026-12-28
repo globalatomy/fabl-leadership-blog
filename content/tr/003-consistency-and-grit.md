@@ -42,7 +42,7 @@ Simon Chan istikrarı belirsiz bir ruh hâli değil, **yedi unsur** olarak ele a
 - **Araçlar**: Video, materyal, telefon gibi önceden elinize alıştıracağınız araçları hazırlayın.
 - **Sorumluluk kontrolü**: Sizinle birlikte bakacak bir arkadaş ya da mentöre düzenli olarak gösterin.
 
-![İstikrarın 7 unsuru ve bambu büyüme eğrisi diyagramı](diagram.webp)
+![İstikrarın 7 unsuru ve bambu büyüme eğrisi diyagramı](diagram-tr.webp)
 
 ## 3. Küçük seçimlerin gücü — Slight Edge, patlamış mısır, bambu
 

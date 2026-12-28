@@ -55,7 +55,7 @@ Korkuyu yok etmeye çalışmak yerine yönü tersine çeviren bir yöntem var: *
 
 Matt Morris, "Ret kaçınılacak bir engel değil, 'evet'e giden yoldur" diyor ve 'hayır'ı hedef koymayı öğütlüyor. Binlerce reddi göğüsleyen sayının bugünkü ekibini kurduğunu söylüyor. Sarah Robbins, "200 kişiyle iletişime geç ve 100 'hayır'ı hedefle" diyor; Richard Bliss Brooke ise "Go for No" diyerek reddedilme sayısını sayma alışkanlığından bahsediyor. "Bugün iki 'hayır' aldıysam ödev tamam" düşüncesiyle bir gün geçirin.
 
-![Korkuyu tersine çeviren 4 adımlı diyagram](diagram.webp)
+![Korkuyu tersine çeviren 4 adımlı diyagram](diagram-tr.webp)
 
 ## 4. Korku yok edilmez, bir mesajla alışılır
 

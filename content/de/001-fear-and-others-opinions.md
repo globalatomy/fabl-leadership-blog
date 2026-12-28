@@ -55,7 +55,7 @@ Statt zu versuchen, die Angst zu beseitigen, gibt es einen Weg, die Richtung umz
 
 Matt Morris sagt: „Die Absage ist kein Hindernis, das man umgeht, sondern der Weg zum ‚Ja‘“, und rät, sich das „Nein“ als Ziel zu setzen. Er sagt, genau die Zahl der durchgestandenen tausend Absagen habe sein heutiges Team geschaffen. Sarah Robbins rät: „Kontaktieren Sie 200 Menschen und setzen Sie sich 100 ‚Nein‘ zum Ziel“, und Richard Bliss Brooke spricht von der Gewohnheit, Absagen zu zählen — „Go for No“. Leben Sie einen Tag mit dem Gedanken: „Heute zwei ‚Nein‘ — Hausaufgabe erledigt.“
 
-![Diagramm mit 4 Schritten, um die Angst umzudrehen](diagram.webp)
+![Diagramm mit 4 Schritten, um die Angst umzudrehen](diagram-de.webp)
 
 ## 4. Angst beseitigt man nicht — man gewöhnt sich Nachricht für Nachricht daran
 

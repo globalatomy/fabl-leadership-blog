@@ -56,7 +56,7 @@ Todd Falcone, "Sonuca yapışmamak için daha fazla insana anlatın. İhtiyaç d
 
 Bir kişinin cevabına bütün gününüz bağlıysa o kişinin 'hayır'ı çok büyüktür. Oysa bugün beş kişiye hafifçe selam verip sohbet ettiyseniz, bir kişinin cevabı beşte birdir. Çaresizlik, adaylarla sohbetiniz boş kaldığında büyür. Çözüm sabretmek değil, bugün yeni birine bir kez daha adım atmaktır.
 
-![Duruşu koruyan 4 ilke diyagramı](diagram.webp)
+![Duruşu koruyan 4 ilke diyagramı](diagram-tr.webp)
 
 ## 4. İkna etmeye çalışmayın, soru sorun
 

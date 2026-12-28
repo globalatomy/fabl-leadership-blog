@@ -56,7 +56,7 @@ Todd Falcone sagt: „Um sich nicht an das Ergebnis zu klammern, sprechen Sie mi
 
 Wenn Ihr ganzer Tag am Antworten eines Menschen hängt, ist dessen „Nein“ zu groß. Umgekehrt: Wenn Sie heute fünf Menschen leicht begrüßt und gesprochen haben, ist die Antwort eines Menschen nur ein Fünftel. Verzweiflung wächst, wenn die Gespräche mit Interessenten leer sind. Die Lösung ist also nicht Geduld, sondern heute noch einen Schritt zu einem neuen Menschen zu gehen.
 
-![Diagramm mit 4 Prinzipien, die Haltung zu wahren](diagram.webp)
+![Diagramm mit 4 Prinzipien, die Haltung zu wahren](diagram-de.webp)
 
 ## 4. Nicht überreden — fragen
 

@@ -42,7 +42,7 @@ Brian Carruthers çok güzel bir soru soruyor: "Şu yaptığım bu daveti ben du
 
 En çok Simon Chan'ın ifadesi yerine oturdu: **Davet anlatmak değildir. Asıl film yerine fragmanı gösterin.** Sinemada da önce fragmanı izleyip sonra filmi izlemez misiniz? Davet için kısa bir video ya da üçlü bir telefon görüşmesi gibi hafif bir fragman yeterlidir. Asıl filmi göstermek için uzun uzun anlatırsanız karşınızdaki yorulur; ama 1 dakikalık bir video ya da tanıdık biriyle kısa bir görüşme "Bu kadarsa bir bakmaya değer" beklentisini bırakır.
 
-![Acemi davet ile profesyonel davet karşılaştırma diyagramı](diagram.webp)
+![Acemi davet ile profesyonel davet karşılaştırma diyagramı](diagram-tr.webp)
 
 ## 4. 3-5 kez karşılıklı yazıştıktan sonra hafifçe sorun
 

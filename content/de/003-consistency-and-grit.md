@@ -42,7 +42,7 @@ Simon Chan betrachtet Beständigkeit nicht als vages Gefühl, sondern als **sieb
 - **Werkzeuge**: Bereiten Sie Videos, Materialien, Telefon so vor, dass Sie sie schon in der Hand haben.
 - **Verantwortungs-Kontrolle**: Zeigen Sie es regelmäßig einer Kollegin, einem Kollegen oder Mentor, der mit Ihnen prüft.
 
-![Diagramm der 7 Elemente der Beständigkeit und der Wachstumskurve des Bambus](diagram.webp)
+![Diagramm der 7 Elemente der Beständigkeit und der Wachstumskurve des Bambus](diagram-de.webp)
 
 ## 3. Die Kraft der kleinen Wahl — Slight Edge, Popcorn, Bambus
 

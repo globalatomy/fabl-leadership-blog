@@ -42,7 +42,7 @@ Brian Carruthers stellt eine sehr gute Frage: „Wenn ich diese Einladung, die i
 
 Am meisten hat mich Simon Chans Ausdruck getroffen: **Eine Einladung ist keine Erklärung. Zeigen Sie statt des Hauptfilms den Trailer.** Im Kino sehen Sie doch auch erst den Trailer und dann den Film? Für die Einladung genügt ein leichter Trailer — ein kurzes Video oder ein Dreiergespräch. Wenn Sie lange erklären, um den Hauptfilm zu zeigen, wird der andere müde; ein einminütiges Video oder ein kurzes Gespräch mit einem Bekannten hinterlässt nur die Erwartung: „So viel — das lohnt sich vielleicht mal anzuschauen.“
 
-![Vergleichsdiagramm: Einladung eines Anfängers vs. Einladung eines Profis](diagram.webp)
+![Vergleichsdiagramm: Einladung eines Anfängers vs. Einladung eines Profis](diagram-de.webp)
 
 ## 4. Nach 3–5 Nachrichten hin und her — leicht fragen
 
