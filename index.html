@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fabl Leadership Academy — 리더십과 네트워크 마케팅 다국어 블로그</title>
-<meta name="description" content="Fabl Leadership Academy — 리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 다국어 블로그 (한국어 · Türkçe · Български · Русский)">
+<meta name="description" content="Fabl Leadership Academy — 리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 다국어 블로그 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча)">
 <link rel="canonical" href="https://blog.atomyfabl.com/ko/">
 <meta http-equiv="refresh" content="0; url=ko/">
 <meta name="robots" content="noindex">
@@ -13,13 +13,34 @@
 <meta property="og:description" content="리더십과 네트워크 마케팅, 매일 한 편의 글">
 <meta property="og:image" content="https://blog.atomyfabl.com/assets/004-mastering-the-invitation/img-1.webp">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Fabl Leadership Academy — All languages" href="feed.xml">
 <link rel="stylesheet" href="assets/style.css">
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+window.OneSignalDeferred = window.OneSignalDeferred || [];
+window.FABL_PUSH_LANG = "ko";
+OneSignalDeferred.push(async function(OneSignal) {
+  window.__fablOneSignal = OneSignal;
+  try {
+    await OneSignal.init({ appId: "73522bc6-e5a1-4612-a5b6-67835d6e8145", notifyButton: { enable: false }, welcomeNotification: { disable: true }, safari_web_id: "web.onesignal.auto.5c44608d-852e-4e28-9501-302895454737" });
+    OneSignal.User.addTag('lang', "ko");
+    var sync = function () {
+      var sub = OneSignal.User && OneSignal.User.PushSubscription;
+      if (sub && (sub.optedIn || sub.optIn)) { OneSignal.User.addTag('lang', window.FABL_PUSH_LANG); }
+    };
+    try { OneSignal.User.PushSubscription.addEventListener('change', sync); } catch (e) {}
+    sync();
+  } catch (e) {}
+});
+</script>
 </head>
 <body>
 <main class="redirect-page">
   <p class="redirect-brand">Fabl Leadership Academy</p>
   <p class="redirect-note">한국어 블로그로 이동합니다…</p>
-  <p><a class="btn-primary" href="ko/">한국어 블로그 보기 <span aria-hidden="true">→</span></a></p>
+  <p><a class="btn-primary" href="ko/">한국어 블로그 보기 <span class="dir-arrow" aria-hidden="true">→</span></a></p>
 </main>
 </body>
 </html>
