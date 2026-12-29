@@ -112,6 +112,52 @@ PUSH_I18N = {
     "ky": {"off": "Билдирмелер", "on": "Билдирмелер күйгүзүлдү", "hint": "Бөлүшүү (□↑) → Башкы экранга кошуу, андан соң колдонмо катары ачып, билдирмелерге уруксат бериңиз"},
 }
 
+# Share bar (bottom of every post) — labels in all 9 languages.
+SHARE_I18N = {
+    "ko": {"title": "이 글 공유하기", "copy": "링크 복사", "copied": "복사됨!", "share": "공유하기"},
+    "tr": {"title": "Bu yazıyı paylaş", "copy": "Bağlantıyı kopyala", "copied": "Kopyalandı!", "share": "Paylaş"},
+    "bg": {"title": "Сподели статията", "copy": "Копирай връзката", "copied": "Копирано!", "share": "Сподели"},
+    "ru": {"title": "Поделиться статьёй", "copy": "Скопировать ссылку", "copied": "Скопировано!", "share": "Поделиться"},
+    "de": {"title": "Beitrag teilen", "copy": "Link kopieren", "copied": "Kopiert!", "share": "Teilen"},
+    "ar": {"title": "شارك هذا المقال", "copy": "نسخ الرابط", "copied": "تم النسخ!", "share": "مشاركة"},
+    "th": {"title": "แชร์บทความนี้", "copy": "คัดลอกลิงก์", "copied": "คัดลอกแล้ว!", "share": "แชร์"},
+    "fa": {"title": "اشتراک‌گذاری این مطلب", "copy": "کپی پیوند", "copied": "کپی شد!", "share": "اشتراک‌گذاری"},
+    "ky": {"title": "Бул макаланы бөлүшүү", "copy": "Шилтемени көчүрүү", "copied": "Көчүрүлдү!", "share": "Бөлүшүү"},
+}
+
+SHARE_ICONS = {
+    "whatsapp": (
+        '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">'
+        '<path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.96L2 22l5.16-1.5A9.9 9.9 0 1 0 12.04 2zm0 18.06a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.06.89.9-2.98-.2-.31a8.12 8.12 0 1 1 6.8 3.7zm4.46-6.07c-.24-.12-1.44-.71-1.66-.79-.22-.08-.38-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.44-1.35-1.68-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.42-.55-.42h-.47c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z"/>'
+        "</svg>"
+    ),
+    "viber": (
+        '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">'
+        '<path d="M12 2C6.9 2 2.8 5.6 2.8 10.1c0 2.5 1.3 4.7 3.4 6.2v3.9l3.2-2.1c.8.2 1.7.4 2.6.4 5.1 0 9.2-3.6 9.2-8.1S17.1 2 12 2zm-1.3 4.6c.3 0 .6.2.7.5l.7 1.7c.1.3 0 .6-.2.8l-.5.5c.9 1.6 2.2 2.9 3.8 3.8l.5-.5c.2-.2.5-.3.8-.2l1.7.7c.3.1.5.4.5.7 0 1.4-1.1 2.5-2.5 2.5-4.2 0-7.6-3.4-7.6-7.6 0-1.4 1.1-2.5 2.5-2.5z"/>'
+        "</svg>"
+    ),
+    "facebook": (
+        '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">'
+        '<path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.45 2.89h-2.33v6.99A10 10 0 0 0 22 12z"/>'
+        "</svg>"
+    ),
+    "telegram": (
+        '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">'
+        '<path d="M21.6 4.3 2.9 11.5c-1 .4-1 1.3 0 1.7l4.6 1.4 1.8 5.6c.2.7.4.9 1.1.9.5 0 .8-.2 1.2-.5l2.5-2.4 4.9 3.6c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.2-.5-1.7-1.2-1.4zM8.9 14.1l9.2-5.8c.4-.2.8-.1.5.2l-7.6 6.9-.3 3.3-1.8-4.6z"/>'
+        "</svg>"
+    ),
+    "copy": (
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'
+        '<rect x="9" y="9" width="11" height="11" rx="2.2"/><path d="M5 15V5.5A2.5 2.5 0 0 1 7.5 3H17"/>'
+        "</svg>"
+    ),
+    "share": (
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'
+        '<path d="M12 15V4"/><path d="m8 7.5 4-4 4 4"/><path d="M5 12v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/>'
+        "</svg>"
+    ),
+}
+
 BELL_SVG = (
     '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
     '<path d="M12 3.5a1.2 1.2 0 0 1 1.2 1.2v.7a5.6 5.6 0 0 1 4.4 5.5v3.1l1.4 2.1a.8.8 0 0 1-.7 1.2H5.7a.8.8 0 0 1-.7-1.2l1.4-2.1v-3.1a5.6 5.6 0 0 1 4.4-5.5v-.7A1.2 1.2 0 0 1 12 3.5z" '
@@ -1503,6 +1549,7 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
       <div class="post-body prose">
 {md_html}
       </div>
+      {render_share_bar(code, canonical, post["title"])}
       {shorts_html}
       {render_contact_card(code, root, with_more=True)}
     </article>
@@ -1552,6 +1599,103 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
         body_html=body,
         extra_head=extra,
     )
+
+
+def render_share_bar(code: str, url: str, title: str) -> str:
+    """SNS share bar shown at the bottom of every post (localized, RTL-safe)."""
+    s = SHARE_I18N.get(code, SHARE_I18N["ko"])
+    text = f"{title}\n{url}"
+    enc_url = quote(url, safe="")
+    enc_title = quote(title, safe="")
+    enc_text = quote(text, safe="")
+    wa_href = f"https://wa.me/?text={enc_text}"
+    viber_href = f"viber://forward?text={enc_text}"
+    fb_href = f"https://www.facebook.com/sharer/sharer.php?u={enc_url}"
+    tg_href = f"https://t.me/share/url?url={enc_url}&text={enc_title}"
+
+    def link_btn(cls: str, href: str, icon: str, label: str, new_tab: bool = True) -> str:
+        target = ' target="_blank" rel="noopener noreferrer"' if new_tab else ""
+        return (
+            f'<a class="share-btn {cls}" href="{html.escape(href, quote=True)}"{target}>'
+            f'<span class="share-ico" aria-hidden="true">{SHARE_ICONS[icon]}</span>'
+            f'<span class="share-label">{html.escape(label)}</span>'
+            "</a>"
+        )
+
+    esc_url_attr = html.escape(url, quote=True)
+    esc_title_attr = html.escape(title, quote=True)
+    esc_copied_attr = html.escape(s["copied"], quote=True)
+    return f"""<section class="share-bar" aria-label="{html.escape(s["title"], quote=True)}">
+  <p class="share-title">{html.escape(s["title"])}</p>
+  <div class="share-actions">
+    {link_btn("share-whatsapp", wa_href, "whatsapp", "WhatsApp")}
+    {link_btn("share-viber", viber_href, "viber", "Viber", new_tab=False)}
+    {link_btn("share-facebook", fb_href, "facebook", "Facebook")}
+    {link_btn("share-telegram", tg_href, "telegram", "Telegram")}
+    <button type="button" class="share-btn share-copy" data-share-url="{esc_url_attr}" data-copied="{esc_copied_attr}"><span class="share-ico" aria-hidden="true">{SHARE_ICONS["copy"]}</span><span class="share-label" aria-live="polite">{html.escape(s["copy"])}</span></button>
+    <button type="button" class="share-btn share-native" data-share-url="{esc_url_attr}" data-share-title="{esc_title_attr}" hidden><span class="share-ico" aria-hidden="true">{SHARE_ICONS["share"]}</span><span class="share-label">{html.escape(s["share"])}</span></button>
+  </div>
+</section>
+<script>
+(function () {{
+  var bar = document.currentScript && document.currentScript.previousElementSibling;
+  if (!bar || !bar.classList || !bar.classList.contains("share-bar")) bar = document.querySelector(".share-bar");
+  if (!bar) return;
+  var nativeBtn = bar.querySelector(".share-native");
+  if (nativeBtn && typeof navigator.share === "function") nativeBtn.hidden = false;
+  if (nativeBtn) nativeBtn.addEventListener("click", function () {{
+    var payload = {{
+      title: nativeBtn.getAttribute("data-share-title") || document.title,
+      url: nativeBtn.getAttribute("data-share-url") || window.location.href
+    }};
+    try {{
+      var p = navigator.share(payload);
+      if (p && typeof p.catch === "function") p.catch(function () {{}});
+    }} catch (e) {{}}
+  }});
+  var copyBtn = bar.querySelector(".share-copy");
+  if (!copyBtn) return;
+  var label = copyBtn.querySelector(".share-label");
+  var original = label ? label.textContent : "";
+  var copied = copyBtn.getAttribute("data-copied") || original;
+  var timer = null;
+  function legacyCopy(text) {{
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "-9999px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+    var ok = false;
+    try {{ ok = document.execCommand("copy"); }} catch (e) {{}}
+    document.body.removeChild(ta);
+    return ok;
+  }}
+  function showCopied() {{
+    if (!label) return;
+    copyBtn.classList.add("is-copied");
+    label.textContent = copied;
+    clearTimeout(timer);
+    timer = setTimeout(function () {{
+      copyBtn.classList.remove("is-copied");
+      label.textContent = original;
+    }}, 2200);
+  }}
+  function fallback(text) {{ if (legacyCopy(text)) showCopied(); }}
+  copyBtn.addEventListener("click", function () {{
+    var url = copyBtn.getAttribute("data-share-url") || window.location.href;
+    if (navigator.clipboard && window.isSecureContext) {{
+      navigator.clipboard.writeText(url).then(showCopied, function () {{ fallback(url); }});
+    }} else {{
+      fallback(url);
+    }}
+  }});
+}})();
+</script>"""
 
 
 def render_contact_card(code: str, root: str, with_more: bool = False) -> str:
@@ -1762,7 +1906,9 @@ def verify_output(base_url: str) -> tuple[int, int, list[str]]:
         # ignore JSON-LD script content (it has urls in json, no href/src attrs)
         for m in LINK_ATTR_RE.finditer(text):
             target = html.unescape(m.group(1))
-            if not target or target.startswith(("http://", "https://", "mailto:", "tel:", "#", "data:", "javascript:")):
+            if not target or target.startswith(("http://", "https://", "mailto:", "tel:", "#", "data:", "javascript:", "viber://", "whatsapp://", "tg://")):
+                continue
+            if re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*://", target):
                 continue
             links += 1
             clean = target.split("#")[0].split("?")[0]

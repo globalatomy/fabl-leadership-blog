@@ -1494,3 +1494,130 @@ html[dir="rtl"] .nav-next {
   line-height: 1.7;
   color: var(--ink-soft);
 }
+
+/* ------------------------------------------------------- share bar (post) */
+.share-bar {
+  margin: 2.6rem 0 0;
+  padding: 1.15rem 1.25rem 1.25rem;
+  background: var(--bg-soft);
+  border: 1px solid rgba(22, 36, 61, 0.06);
+  border-radius: var(--radius);
+}
+
+.share-title {
+  margin: 0 0 0.85rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--gold-deep);
+  text-align: start;
+}
+
+.share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.55rem;
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 42px;
+  max-width: 100%;
+  padding: 0.5rem 0.95rem;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, color 0.18s ease;
+}
+
+.share-btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(176, 138, 79, 0.6);
+  box-shadow: var(--shadow-sm);
+}
+
+.share-btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.share-btn[hidden] {
+  display: none;
+}
+
+.share-ico {
+  display: inline-flex;
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+
+.share-ico svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.share-label {
+  white-space: nowrap;
+}
+
+.share-whatsapp .share-ico {
+  color: #1e9e57;
+}
+
+.share-viber .share-ico {
+  color: #6c5bd4;
+}
+
+.share-facebook .share-ico {
+  color: #1c6bc8;
+}
+
+.share-telegram .share-ico {
+  color: #1d8fc4;
+}
+
+.share-copy .share-ico,
+.share-native .share-ico {
+  color: var(--gold-deep);
+}
+
+.share-copy.is-copied {
+  color: #faf8f4;
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.share-copy.is-copied .share-ico {
+  color: #d5b070;
+}
+
+@media (max-width: 480px) {
+  .share-bar {
+    margin-top: 2.2rem;
+    padding: 1rem 1rem 1.1rem;
+  }
+
+  .share-actions {
+    gap: 0.5rem;
+  }
+
+  .share-btn {
+    min-height: 44px;
+    padding: 0.5rem 0.85rem;
+    font-size: 0.82rem;
+  }
+}
