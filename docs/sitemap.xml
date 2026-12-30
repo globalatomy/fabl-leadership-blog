@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://blog.atomyfabl.com/ko/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -10,6 +10,18 @@
     <loc>https://blog.atomyfabl.com/ko/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/ko/010-handling-objections-principles/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/ko/009-realistic-expectations-timeline/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/ko/008-follow-up-principles/</loc>
@@ -61,7 +73,7 @@
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/tr/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -69,6 +81,18 @@
     <loc>https://blog.atomyfabl.com/tr/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/tr/010-handling-objections-principles/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/tr/009-realistic-expectations-timeline/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/tr/008-follow-up-principles/</loc>
@@ -120,7 +144,7 @@
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/bg/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -128,6 +152,18 @@
     <loc>https://blog.atomyfabl.com/bg/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/bg/010-handling-objections-principles/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/bg/009-realistic-expectations-timeline/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/bg/008-follow-up-principles/</loc>
@@ -179,7 +215,7 @@
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/ru/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -187,6 +223,18 @@
     <loc>https://blog.atomyfabl.com/ru/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/ru/010-handling-objections-principles/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/ru/009-realistic-expectations-timeline/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/ru/008-follow-up-principles/</loc>
@@ -238,7 +286,7 @@
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/de/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -246,6 +294,18 @@
     <loc>https://blog.atomyfabl.com/de/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/de/010-handling-objections-principles/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/de/009-realistic-expectations-timeline/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/de/008-follow-up-principles/</loc>
@@ -297,7 +357,7 @@
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/ar/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -305,6 +365,18 @@
     <loc>https://blog.atomyfabl.com/ar/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/ar/010-handling-objections-principles/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/ar/009-realistic-expectations-timeline/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/ar/008-follow-up-principles/</loc>
@@ -356,7 +428,7 @@
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/th/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -364,6 +436,18 @@
     <loc>https://blog.atomyfabl.com/th/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/th/010-handling-objections-principles/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/th/009-realistic-expectations-timeline/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/th/008-follow-up-principles/</loc>
@@ -415,7 +499,7 @@
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/fa/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -423,6 +507,18 @@
     <loc>https://blog.atomyfabl.com/fa/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/fa/010-handling-objections-principles/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/fa/009-realistic-expectations-timeline/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/fa/008-follow-up-principles/</loc>
@@ -474,7 +570,7 @@
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/ky/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -482,6 +578,18 @@
     <loc>https://blog.atomyfabl.com/ky/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/ky/010-handling-objections-principles/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blog.atomyfabl.com/ky/009-realistic-expectations-timeline/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blog.atomyfabl.com/ky/008-follow-up-principles/</loc>
