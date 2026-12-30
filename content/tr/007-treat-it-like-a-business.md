@@ -6,7 +6,7 @@ topic_title: "İşe bakış tavrı"
 slug: "007-treat-it-like-a-business"
 summary: "Hobi gibi değil, bırakırsanız işten atılacağınız bir iş gibi gidin. Giriş ücreti küçük olsa da büyük para koyduğunuz bir iş gibi davranın; upline'ı suçlamak yerine 'kendi şirketimin kurucusu benim' tavrını içinize yerleştirin."
 tags: [AğPazarlama, İşTavrı, GirişimciZihniyeti, Sahiplik, Sorumluluk, Mindset, KişiselGelişim, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/jFmxX6_dnOk"
 lang: tr
 ---
 

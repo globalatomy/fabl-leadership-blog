@@ -6,7 +6,7 @@ topic_title: "Takip ilkeleri"
 slug: "008-follow-up-principles"
 summary: "Takip yönetimi yetenek değil, prosedürdür. Telefonu kapatmadan önce bir sonraki randevuyu alın, takibi rahatsız etmek değil hizmet sayın ve beşinci takibe kadar sabırla devam edin."
 tags: [AğPazarlama, TakipYönetimi, Takip, SatışBecerisi, MüşteriYönetimi, Hizmet, Satış, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/zMIZGLVd6Cw"
 lang: tr
 ---
 
