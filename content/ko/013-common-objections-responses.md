@@ -6,7 +6,7 @@ topic_title: "자주 나오는 거절별 답"
 slug: "013-common-objections-responses"
 summary: "피라미드 아니냐, 돈이 없다, 시간이 없다, 생각해 볼게요, 비싸다, 영업은 싫다, 얼마 버세요 — 14명의 리더가 가르친 자주 나오는 거절 13가지와 그 답을 7묶음으로 정리했습니다."
 tags: [네트워크마케팅, 거절처리, 반대의견, 질문, 커뮤니케이션, 설득, 리더십, 부업, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/89GcD1LHERE"
 lang: ko
 ---
 

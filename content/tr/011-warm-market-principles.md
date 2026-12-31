@@ -6,7 +6,7 @@ topic_title: "Sıcak Pazar"
 slug: "011-warm-market-principles"
 summary: "Sıcak pazar aramakla değil, zaten yanınızdaki isimlerden başlar. Yargılamadan herkesi yazmaktan, yıllar sonra aradığınıza konuyu dürüstçe söylemekten, aileye 'bir kere müşteri ol' demeye kadar — 12 liderin öğrettiği sıcak pazar ilkeleri."
 tags: [AğPazarlama, SıcakPazar, İsimListesi, PotansiyelMüşteri, Davet, İletişim, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/LjNy5d9hncA"
 lang: tr
 ---
 

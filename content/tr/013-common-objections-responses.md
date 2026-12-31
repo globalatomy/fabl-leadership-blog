@@ -6,7 +6,7 @@ topic_title: "Sık Gelen İtirazlar ve Cevapları"
 slug: "013-common-objections-responses"
 summary: "Piramit mi? Param yok. Zamanım yok. Düşüneyim. Çok pahalı. Ben satıcı değilim. Ne kadar kazanıyorsunuz? — 14 liderin öğrettiği, sık gelen 13 itiraz ve cevaplarını 7 başlıkta topladık."
 tags: [AğPazarlama, İtirazKarşılama, İtirazlar, Sorular, İletişim, İkna, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/GylP6VS15tI"
 lang: tr
 ---
 

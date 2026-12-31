@@ -6,7 +6,7 @@ topic_title: "내 이야기 만들기"
 slug: "012-crafting-your-story"
 summary: "60초 안에 '전에는, 그 뒤로는, 가장 좋은 점은' 세 마디로. 배경·불만·해법·기대의 네 조각, 금액 대신 의미, 성과가 없어도 되는 여섯 가지 순서, 그리고 약함을 솔직히 나누는 법까지 — 12명의 리더가 가르친 내 이야기 만들기를 정리했습니다."
 tags: [네트워크마케팅, 내이야기, 자기소개, 스토리텔링, 커뮤니케이션, 말하기, 리더십, 부업, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/LHu3SYVpzNc"
 lang: ko
 ---
 

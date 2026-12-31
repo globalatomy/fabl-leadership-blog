@@ -6,7 +6,7 @@ topic_title: "지인 시장"
 slug: "011-warm-market-principles"
 summary: "지인 시장은 어디서 찾는 것이 아니라 이미 곁에 있는 명단에서 시작합니다. 판단하지 말고 모두 적기, 오랜만의 연락은 용건부터 솔직하게, 가족·친구에게는 '한 번만 고객이 되어 줘'라고 부탁하기까지 — 12명의 리더가 가르친 지인 시장의 원칙을 정리했습니다."
 tags: [네트워크마케팅, 지인시장, 명단, 잠재고객, 초대, 소통, 리더십, 부업, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/Iogan_t3xkY"
 lang: ko
 ---
 

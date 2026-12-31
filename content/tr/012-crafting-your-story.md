@@ -6,7 +6,7 @@ topic_title: "Kendi Hikâyeni Oluşturmak"
 slug: "012-crafting-your-story"
 summary: "60 saniye içinde 'önce, sonra, en güzel yanı' üç cümle. Arka plan · memnuniyetsizlik · çözüm · beklenti dört parça, para yerine anlam, henüz sonuç olmasa da işe yarayan altı adım ve zayıflığı dürüstçe paylaşmak — 12 liderin öğrettiği kendi hikâyeni oluşturma rehberi."
 tags: [AğPazarlama, KendiHikâyen, KendiniTanıtma, HikâyeAnlatımı, İletişim, Konuşma, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/XPSTjML6ScY"
 lang: tr
 ---
 
