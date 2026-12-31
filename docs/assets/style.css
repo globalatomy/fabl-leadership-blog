@@ -893,6 +893,51 @@ main {
   border-radius: 999px;
 }
 
+/* --------------------------------------------------------------- ad slots */
+.ad-slot {
+  margin: 1.75rem auto;
+  max-width: 100%;
+  overflow: hidden;
+  text-align: center;
+}
+
+.ad-slot ins.adsbygoogle {
+  max-width: 100%;
+}
+
+/* top ad sits below the intro/hero diagram, before the first section */
+.ad-slot-top {
+  margin: 2rem auto 0.5rem;
+}
+
+/* in-article ad injected between sections, before an <h2> */
+.ad-slot-mid {
+  margin: 2.2rem auto 0.4rem;
+}
+
+/* bottom ad flows between the article body and the share bar */
+.ad-slot-bottom {
+  margin: 2.2rem auto 0;
+}
+
+@media (max-width: 480px) {
+  .ad-slot {
+    margin: 1.5rem auto;
+  }
+
+  .ad-slot-top {
+    margin: 1.75rem auto 0.4rem;
+  }
+
+  .ad-slot-mid {
+    margin: 1.75rem auto 0.3rem;
+  }
+
+  .ad-slot-bottom {
+    margin: 1.9rem auto 0;
+  }
+}
+
 /* ------------------------------------------------------------ shorts card */
 .shorts-card {
   margin: 3rem 0 0;

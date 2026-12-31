@@ -51,6 +51,71 @@ GOOGLE_SITE_VERIFICATION = "pXF4BMY9BMAyszlHmHOIACXwTd10WQUaED848-9hEM4"
 GOOGLE_VERIFY_META = f'<meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}">' 
 GA4_MEASUREMENT_ID = "G-MKGH91NMG3"
 ADSENSE_CLIENT = "ca-pub-2593360757733558"
+# Manual AdSense ad units created in the atomytr01@gmail.com account for blog.atomyfabl.com
+ADSENSE_SLOT_TOP = "4248408056"    # blog-top-display (Display, responsive)
+ADSENSE_SLOT_MID = "9917123976"    # blog-mid-inarticle (In-article, fluid)
+ADSENSE_SLOT_BOTTOM = "1872837791" # blog-bottom-display (Display, responsive)
+
+
+def render_ad_unit(slot: str, kind: str = "display", extra_class: str = "") -> str:
+    """A manual AdSense unit wrapped in a .ad-slot container (script is in <head>)."""
+    if kind == "in-article":
+        ins = (
+            '<ins class="adsbygoogle"\n'
+            '     style="display:block; text-align:center;"\n'
+            '     data-ad-layout="in-article"\n'
+            '     data-ad-format="fluid"\n'
+            f'     data-ad-client="{ADSENSE_CLIENT}"\n'
+            f'     data-ad-slot="{slot}"></ins>'
+        )
+    else:
+        ins = (
+            '<ins class="adsbygoogle"\n'
+            '     style="display:block"\n'
+            f'     data-ad-client="{ADSENSE_CLIENT}"\n'
+            f'     data-ad-slot="{slot}"\n'
+            '     data-ad-format="auto"\n'
+            '     data-full-width-responsive="true"></ins>'
+        )
+    cls = f"ad-slot {extra_class}".strip()
+    return (
+        f'<div class="{cls}">\n'
+        f'{ins}\n'
+        '<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>\n'
+        '</div>'
+    )
+
+
+def inject_adsense_units(md_html: str) -> str:
+    """Insert the top and mid manual ad units into a rendered post body.
+
+    Top: right below the hero diagram that follows the intro (or before the
+    first <h2>). Mid: right before the interior <h2> closest to the middle of
+    the content; skipped on very short posts with fewer than 3 <h2> sections.
+    """
+    h2_pos = [m.start() for m in re.finditer(r'<h2[\s>]', md_html)]
+
+    # --- top ad: below the hero diagram / intro, before the first section heading
+    ad_top = render_ad_unit(ADSENSE_SLOT_TOP, extra_class="ad-slot-top")
+    if h2_pos:
+        first_h2 = h2_pos[0]
+        figures = [m.end() for m in re.finditer(r'</figure>', md_html[:first_h2])]
+        insert_at = figures[-1] if figures else first_h2
+    else:
+        p_end = md_html.find('</p>')
+        insert_at = p_end + 4 if p_end >= 0 else 0
+    md_html = md_html[:insert_at] + f'\n{ad_top}\n' + md_html[insert_at:]
+
+    # --- mid ad: before the <h2> closest to 50% of the article body
+    h2_pos = [m.start() for m in re.finditer(r'<h2[\s>]', md_html)]
+    if len(h2_pos) >= 3:
+        inner = h2_pos[1:-1]  # never the first (intro) or last (wrap-up) section
+        target = len(md_html) * 0.5
+        best = min(inner, key=lambda i: (abs(i - target), i))
+        ad_mid = render_ad_unit(ADSENSE_SLOT_MID, kind="in-article", extra_class="ad-slot-mid")
+        md_html = md_html[:best] + f'{ad_mid}\n' + md_html[best:]
+
+    return md_html
 
 
 def render_adsense_head() -> str:
@@ -1517,6 +1582,8 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
 
     body_md = strip_first_h1(post["body"])
     md_html = render_markdown(body_md, {"slug": post["slug"], "root": root})
+    md_html = inject_adsense_units(md_html)
+    ad_bottom_html = render_ad_unit(ADSENSE_SLOT_BOTTOM, extra_class="ad-slot-bottom")
 
     topic_text = f'{ui["topic"]} {post["topic_id"]}'.strip()
     if post.get("topic_title"):
@@ -1592,6 +1659,7 @@ def build_post_page(post: dict, posts: list[dict], posts_by_lang: dict, base_url
       <div class="post-body prose">
 {md_html}
       </div>
+      {ad_bottom_html}
       {render_share_bar(code, canonical, post["title"])}
       {shorts_html}
       {render_contact_card(code, root, with_more=True)}
