@@ -6,16 +6,16 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 
 ## Homepages
 
-- [한국어 (ko)](https://blog.atomyfabl.com/ko/) — 12 posts
-- [Türkçe (tr)](https://blog.atomyfabl.com/tr/) — 12 posts
-- [Български (bg)](https://blog.atomyfabl.com/bg/) — 12 posts
-- [Русский (ru)](https://blog.atomyfabl.com/ru/) — 12 posts
-- [Deutsch (de)](https://blog.atomyfabl.com/de/) — 12 posts
-- [العربية (ar)](https://blog.atomyfabl.com/ar/) — 12 posts
-- [ไทย (th)](https://blog.atomyfabl.com/th/) — 12 posts
-- [فارسی (fa)](https://blog.atomyfabl.com/fa/) — 12 posts
-- [Кыргызча (ky)](https://blog.atomyfabl.com/ky/) — 12 posts
-- [English (en)](https://blog.atomyfabl.com/en/) — 12 posts
+- [한국어 (ko)](https://blog.atomyfabl.com/ko/) — 14 posts
+- [Türkçe (tr)](https://blog.atomyfabl.com/tr/) — 14 posts
+- [Български (bg)](https://blog.atomyfabl.com/bg/) — 14 posts
+- [Русский (ru)](https://blog.atomyfabl.com/ru/) — 14 posts
+- [Deutsch (de)](https://blog.atomyfabl.com/de/) — 14 posts
+- [العربية (ar)](https://blog.atomyfabl.com/ar/) — 14 posts
+- [ไทย (th)](https://blog.atomyfabl.com/th/) — 14 posts
+- [فارسی (fa)](https://blog.atomyfabl.com/fa/) — 14 posts
+- [Кыргызча (ky)](https://blog.atomyfabl.com/ky/) — 14 posts
+- [English (en)](https://blog.atomyfabl.com/en/) — 14 posts
 
 ## About
 
@@ -46,6 +46,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [거절은 관심의 신호입니다 — 거절을 대하는 원칙 4가지](https://blog.atomyfabl.com/ko/010-handling-objections-principles/) — 2026-12-31
 - [판단하지 말고 모두 적으세요 — 지인 시장을 대하는 원칙 7가지](https://blog.atomyfabl.com/ko/011-warm-market-principles/) — 2026-12-31
 - [내 이야기는 60초면 충분합니다 — 내 이야기 만들기 7가지](https://blog.atomyfabl.com/ko/012-crafting-your-story/) — 2026-12-31
+- [그 거절, 이렇게 답합니다 — 자주 나오는 거절별 답 7가지](https://blog.atomyfabl.com/ko/013-common-objections-responses/) — 2027-01-01
+- [회사를 고를 때 1순위는 제품도 보상플랜도 아닙니다 — 회사와 스폰서 고르기 7가지](https://blog.atomyfabl.com/ko/014-choosing-company-and-sponsor/) — 2027-01-01
 
 ### Türkçe (tr)
 
@@ -61,6 +63,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Ret bir ilgi işaretidir — itirazları karşılamanın 4 ilkesi](https://blog.atomyfabl.com/tr/010-handling-objections-principles/) — 2026-12-31
 - [Yargılamayın, hepsini yazın — sıcak pazarla ilgili 7 ilke](https://blog.atomyfabl.com/tr/011-warm-market-principles/) — 2026-12-31
 - [Hikâyeniz 60 saniyeye sığar — kendi hikâyenizi oluşturmanın 7 adımı](https://blog.atomyfabl.com/tr/012-crafting-your-story/) — 2026-12-31
+- [O itirazın cevabı var — sık gelen itirazlara 7 cevap grubu](https://blog.atomyfabl.com/tr/013-common-objections-responses/) — 2027-01-01
+- [Şirket seçerken ilk sırada ürün de plan da değildir — şirket ve sponsor seçmenin 7 kuralı](https://blog.atomyfabl.com/tr/014-choosing-company-and-sponsor/) — 2027-01-01
 
 ### Български (bg)
 
@@ -76,6 +80,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Отказът е знак на интерес — четирите принципа при посрещане на отказ](https://blog.atomyfabl.com/bg/010-handling-objections-principles/) — 2026-12-31
 - [Не съдете, запишете всички — седем принципа за топлия пазар](https://blog.atomyfabl.com/bg/011-warm-market-principles/) — 2026-12-31
 - [Историята ви се побира в 60 секунди — седем стъпки да създадете своята история](https://blog.atomyfabl.com/bg/012-crafting-your-story/) — 2026-12-31
+- [Онзи отказ има отговор — седем групи отговори на често срещаните възражения](https://blog.atomyfabl.com/bg/013-common-objections-responses/) — 2027-01-01
+- [Когато избирате компания, първото не е нито продуктът, нито планът — седем правила за избор на компания и спонсор](https://blog.atomyfabl.com/bg/014-choosing-company-and-sponsor/) — 2027-01-01
 
 ### Русский (ru)
 
@@ -91,6 +97,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Отказ — знак интереса: четыре принципа работы с возражениями](https://blog.atomyfabl.com/ru/010-handling-objections-principles/) — 2026-12-31
 - [Не судите — запишите всех: семь принципов тёплого рынка](https://blog.atomyfabl.com/ru/011-warm-market-principles/) — 2026-12-31
 - [История укладывается в 60 секунд — семь шагов, чтобы создать свою историю](https://blog.atomyfabl.com/ru/012-crafting-your-story/) — 2026-12-31
+- [У этого возражения есть ответ — семь групп ответов на частые возражения](https://blog.atomyfabl.com/ru/013-common-objections-responses/) — 2027-01-01
+- [Когда выбираете компанию, на первом месте не продукт и не план — семь правил выбора компании и спонсора](https://blog.atomyfabl.com/ru/014-choosing-company-and-sponsor/) — 2027-01-01
 
 ### Deutsch (de)
 
@@ -106,6 +114,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Ein Einwand ist ein Zeichen von Interesse — vier Prinzipien im Umgang mit Ablehnung](https://blog.atomyfabl.com/de/010-handling-objections-principles/) — 2026-12-31
 - [Urteilen Sie nicht — schreiben Sie alle auf: sieben Prinzipien für den warmen Markt](https://blog.atomyfabl.com/de/011-warm-market-principles/) — 2026-12-31
 - [Ihre Geschichte passt in 60 Sekunden — sieben Schritte zur eigenen Geschichte](https://blog.atomyfabl.com/de/012-crafting-your-story/) — 2026-12-31
+- [Auf diesen Einwand gibt es eine Antwort — sieben Gruppen von Antworten auf häufige Einwände](https://blog.atomyfabl.com/de/013-common-objections-responses/) — 2027-01-01
+- [Bei der Wahl der Firma stehen weder Produkt noch Plan an erster Stelle — sieben Regeln für Firma und Sponsor](https://blog.atomyfabl.com/de/014-choosing-company-and-sponsor/) — 2027-01-01
 
 ### العربية (ar)
 
@@ -121,6 +131,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [الرفض إشارة اهتمام — أربعة مبادئ للتعامل مع الاعتراضات](https://blog.atomyfabl.com/ar/010-handling-objections-principles/) — 2026-12-31
 - [لا تحكموا — اكتبوا الأسماء كلها: سبعة مبادئ للسوق الدافئ](https://blog.atomyfabl.com/ar/011-warm-market-principles/) — 2026-12-31
 - [قصتك تكفيها 60 ثانية — سبع خطوات لصناعة قصتك](https://blog.atomyfabl.com/ar/012-crafting-your-story/) — 2026-12-31
+- [لهذا الاعتراض جواب — سبع مجموعات من الردود على الاعتراضات الشائعة](https://blog.atomyfabl.com/ar/013-common-objections-responses/) — 2027-01-01
+- [حين تختار الشركة، المنتج والخطة ليسا في المقدمة — سبع قواعد لاختيار الشركة والراعي](https://blog.atomyfabl.com/ar/014-choosing-company-and-sponsor/) — 2027-01-01
 
 ### ไทย (th)
 
@@ -136,6 +148,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [คำปฏิเสธคือสัญญาณของความสนใจ — 4 หลักการรับมือกับคำปฏิเสธ](https://blog.atomyfabl.com/th/010-handling-objections-principles/) — 2026-12-31
 - [อย่าตัดสินใคร — เขียนชื่อทุกคนลงไป: 7 หลักการของตลาดคนรู้จัก](https://blog.atomyfabl.com/th/011-warm-market-principles/) — 2026-12-31
 - [เรื่องราวของคุณใช้เวลาแค่ 60 วินาที — 7 ขั้นตอนสร้างเรื่องราวของตัวเอง](https://blog.atomyfabl.com/th/012-crafting-your-story/) — 2026-12-31
+- [คำปฏิเสธนั้นมีคำตอบ — 7 กลุ่มคำตอบสำหรับข้อโต้แย้งที่ได้ยินบ่อย](https://blog.atomyfabl.com/th/013-common-objections-responses/) — 2027-01-01
+- [ตอนเลือกบริษัท อันดับแรกไม่ใช่สินค้าหรือแผนรายได้ — 7 กฎการเลือกบริษัทและผู้สนับสนุน](https://blog.atomyfabl.com/th/014-choosing-company-and-sponsor/) — 2027-01-01
 
 ### فارسی (fa)
 
@@ -151,6 +165,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [مخالفت نشانه‌ی علاقه است — چهار اصل برخورد با رد شدن](https://blog.atomyfabl.com/fa/010-handling-objections-principles/) — 2026-12-31
 - [قضاوت نکنید — همه را بنویسید: هفت اصل بازار گرم](https://blog.atomyfabl.com/fa/011-warm-market-principles/) — 2026-12-31
 - [داستان شما در شصت ثانیه جا می‌شود — هفت گام برای ساختن داستان خودتان](https://blog.atomyfabl.com/fa/012-crafting-your-story/) — 2026-12-31
+- [آن مخالفت جواب دارد — هفت گروه پاسخ به اعتراض‌های رایج](https://blog.atomyfabl.com/fa/013-common-objections-responses/) — 2027-01-01
+- [وقتی شرکت را انتخاب می‌کنید، اول از همه محصول و پلن نیست — هفت قاعده برای انتخاب شرکت و حامی](https://blog.atomyfabl.com/fa/014-choosing-company-and-sponsor/) — 2027-01-01
 
 ### Кыргызча (ky)
 
@@ -166,6 +182,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Баш тартуу — кызыгуунун белгиси: баш тартууну кабыл алуунун 4 принциби](https://blog.atomyfabl.com/ky/010-handling-objections-principles/) — 2026-12-31
 - [Айыптабай, баарын жазыңыз — жылуу рыноктун 7 принциби](https://blog.atomyfabl.com/ky/011-warm-market-principles/) — 2026-12-31
 - [Окуяңыз алтымыш секундага батат — өз окуяңызды түзүүнүн 7 кадамы](https://blog.atomyfabl.com/ky/012-crafting-your-story/) — 2026-12-31
+- [Ал каршылыктын жообу бар — көп кездешүүчү каршылыктарга жети топ жооп](https://blog.atomyfabl.com/ky/013-common-objections-responses/) — 2027-01-01
+- [Компания тандоодо биринчи орунда продукт да, план да эмес — компания жана демөөрчү тандоонун 7 эрежеси](https://blog.atomyfabl.com/ky/014-choosing-company-and-sponsor/) — 2027-01-01
 
 ### English (en)
 
@@ -181,6 +199,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Rejection Is a Signal of Interest — 4 Principles for Handling Rejection](https://blog.atomyfabl.com/en/010-handling-objections-principles/) — 2026-12-31
 - [Don't Judge — Write Them All Down: 7 Principles of the Warm Market](https://blog.atomyfabl.com/en/011-warm-market-principles/) — 2026-12-31
 - [Your Story Fits in 60 Seconds: 7 Steps to Crafting Your Story](https://blog.atomyfabl.com/en/012-crafting-your-story/) — 2026-12-31
+- [Here's How You Answer That Objection: 7 Sets of Responses to Common Objections](https://blog.atomyfabl.com/en/013-common-objections-responses/) — 2027-01-01
+- [When You Choose a Company, Product and Plan Come Second: 7 Rules for Choosing a Company and a Sponsor](https://blog.atomyfabl.com/en/014-choosing-company-and-sponsor/) — 2027-01-01
 
 ## Resources
 
