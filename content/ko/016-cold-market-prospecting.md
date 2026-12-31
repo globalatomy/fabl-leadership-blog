@@ -6,7 +6,7 @@ topic_title: "낯선 시장"
 slug: "016-cold-market-prospecting"
 summary: "진심 어린 칭찬으로 말을 트고 연락처만 받아 나중에 연락하기, 옷차림과 눈 맞춤과 미소, 후보가 아닌 새 친구로 만나기, 첫 메시지의 세 가지와 리드에게 전화하기까지 — 11명의 리더가 가르친 낯선 시장을 정리했습니다."
 tags: [네트워크마케팅, 낯선시장, 콜드마켓, 첫인상, 대화, 접근, 리더십, 부업, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/cE-ydZnzvmc"
 lang: ko
 ---
 

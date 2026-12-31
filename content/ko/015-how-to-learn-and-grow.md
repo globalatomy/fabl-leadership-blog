@@ -6,7 +6,7 @@ topic_title: "배우는 방식"
 slug: "015-how-to-learn-and-grow"
 summary: "배우기만 하지 말고 행동하기, 좋은 책 하나를 간격을 두고 반복하기, 틀릴 수 없을 때까지 연습하기, 배운 것은 바로 가르치기, 처음 6~12개월은 시스템을 따르기까지 — 12명의 리더가 가르친 배우는 방식을 정리했습니다."
 tags: [네트워크마케팅, 배우는방식, 자기계발, 연습, 코칭, 실행, 리더십, 부업, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/mxmYng5QHPc"
 lang: ko
 ---
 

@@ -6,7 +6,7 @@ topic_title: "회사와 스폰서 고르기"
 slug: "014-choosing-company-and-sponsor"
 summary: "소유하고 운영하는 사람, 보상플랜 자랑 대신 문제 해결, 회사보다 좋은 스폰서, 피해야 할 세 가지 구조, 한 회사에만 집중하기까지 — 12명의 리더가 가르친 회사와 스폰서 고르기를 정리했습니다."
 tags: [네트워크마케팅, 회사선택, 스폰서, 스폰서선택, 사업시작, 멘토, 리더십, 부업, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/INe2-ZiomEw"
 lang: ko
 ---
 

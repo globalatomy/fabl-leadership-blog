@@ -6,7 +6,7 @@ topic_title: "Şirket ve Sponsor Seçmek"
 slug: "014-choosing-company-and-sponsor"
 summary: "Sahibi ve yöneticisi kim, plan övgüsü yerine sorun çözme, şirketten önce iyi bir sponsor, kaçınılacak üç yapı ve tek şirkete odaklanmak — 12 liderin öğrettiği şirket ve sponsor seçimi."
 tags: [AğPazarlama, ŞirketSeçimi, Sponsor, SponsorSeçimi, İşeBaşlama, Mentörlük, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/6UbIix9b6Bc"
 lang: tr
 ---
 

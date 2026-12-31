@@ -6,7 +6,7 @@ topic_title: "Soğuk Pazar"
 slug: "016-cold-market-prospecting"
 summary: "İçten bir iltifatla sohbet açıp yalnızca iletişim bilgisini alıp sonra aramak, düzgün kıyafet, göz teması ve gülümseme, aday değil yeni dost olarak tanışmak, ilk mesajın üç parçası ve lead'leri aramak — 11 liderin öğrettiği soğuk pazar."
 tags: [AğPazarlama, SoğukPazar, YeniMüşteri, İlkİzlenim, Sohbet, Yaklaşım, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/fPZ7f3dewUQ"
 lang: tr
 ---
 

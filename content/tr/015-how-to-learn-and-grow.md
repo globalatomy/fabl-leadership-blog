@@ -6,7 +6,7 @@ topic_title: "Öğrenme Yöntemi"
 slug: "015-how-to-learn-and-grow"
 summary: "Sadece öğrenmeyin, harekete geçin; yeni kitap yığmak yerine iyi bir şeyi aralıklarla tekrarlayın; yanlış yapamayacak hale gelene kadar pratik yapın; öğrendiğinizi hemen öğretin; ilk 6–12 ay sistemi izleyin — 12 liderin öğrettiği öğrenme yöntemi."
 tags: [AğPazarlama, ÖğrenmeYöntemi, KişiselGelişim, Pratik, Koçluk, Eylem, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/AeLi-Qr2Z-A"
 lang: tr
 ---
 
