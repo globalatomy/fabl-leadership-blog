@@ -6,7 +6,7 @@ topic_title: "İtirazları karşılama ilkeleri"
 slug: "010-handling-objections-principles"
 summary: "İtiraza karşı savaşmayın; kabul edin, empati kurun ve soruyla karşılayın. Ret bir ilgi işaretidir ve ilişkiyi derinleştirme fırsatıdır. 'Anlıyorum-ben de öyleydim-meğer ki' anlatısı, üç kuşku ve kapanış baştan yapılır ilkesine kadar toparladık."
 tags: [AğPazarlama, İtirazKarşılama, Ret, İletişim, SatışBecerisi, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/qSRY1UGASZU"
 lang: tr
 ---
 

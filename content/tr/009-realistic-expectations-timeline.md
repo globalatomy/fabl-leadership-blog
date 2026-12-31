@@ -6,7 +6,7 @@ topic_title: "Gerçekçi beklenti ve zaman çizelgesi"
 slug: "009-realistic-expectations-timeline"
 summary: "İnsanlar ağ pazarlamayı çoğunlukla zaman çizelgesini bilmediği için bırakır. Başta çok zamanla az para, sonra az zamanla daha çok para gelir. 1 yıl, 3 yıl, 5 yıl eşiği, helikopter gibi ilk yıl ve işin dört mevsimini bir araya getirdik."
 tags: [AğPazarlama, GerçekçiBeklenti, ZamanÇizelgesi, ZamanYönetimi, Girişimcilik, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/a4dKWeUEfWQ"
 lang: tr
 ---
 
