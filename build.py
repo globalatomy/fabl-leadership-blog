@@ -1397,7 +1397,7 @@ def build_lang_home(cfg: dict, posts: list[dict], posts_by_lang: dict, base_url:
             "url": canonical,
             "inLanguage": code,
         }
-        extra = render_hreflang_alternates(base_url, posts_by_lang) + json_ld_script(ld)
+        extra = render_hreflang_alternates(base_url, posts_by_lang) + json_ld_script(home_graph_ld(base_url)) + json_ld_script(ld)
         title = f'{ui["coming_title"]} — {SITE_NAME}'
         return render_shell(
             lang_code=code,
@@ -1455,7 +1455,7 @@ def build_lang_home(cfg: dict, posts: list[dict], posts_by_lang: dict, base_url:
             for p in posts
         ],
     }
-    extra = render_hreflang_alternates(base_url, posts_by_lang) + json_ld_script(ld)
+    extra = render_hreflang_alternates(base_url, posts_by_lang) + json_ld_script(home_graph_ld(base_url)) + json_ld_script(ld)
     if latest_date:
         extra = f'<meta name="last-modified" content="{latest_date}">\n' + extra
     title = f'{SITE_NAME} — {ui["home_title_plain"]}'
@@ -1775,7 +1775,7 @@ def build_root_redirect(base_url: str, default_og: str | None) -> str:
 <meta name="description" content="Fabl Leadership Academy — 리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 다국어 블로그 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча)">
 <link rel="canonical" href="{html.escape(canonical, quote=True)}">
 {GOOGLE_VERIFY_META}
-{render_ga4_head()}{render_adsense_head()}<meta http-equiv="refresh" content="0; url=ko/">
+{render_ga4_head()}{render_adsense_head()}{json_ld_script(home_graph_ld(base_url))}<meta http-equiv="refresh" content="0; url=ko/">
 <meta name="robots" content="noindex">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:title" content="{SITE_NAME}">
@@ -1897,6 +1897,88 @@ def build_posts_json(posts_by_lang: dict[str, list[dict]], base_url: str) -> str
     return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
 
 
+def home_graph_ld(base_url: str) -> dict:
+    """Site-wide JSON-LD (@graph: WebSite + Organization) for homepages."""
+    org_id = f"{base_url}/#organization"
+    site_id = f"{base_url}/#website"
+    return {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": site_id,
+                "url": f"{base_url}/",
+                "name": SITE_NAME,
+                "description": "리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 9개국어 블로그 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча)",
+                "inLanguage": LANGS_ALL_ORDER,
+                "publisher": {"@id": org_id},
+            },
+            {
+                "@type": "Organization",
+                "@id": org_id,
+                "name": SITE_NAME,
+                "url": f"{base_url}/",
+                "description": "20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리하는 9개국어 블로그입니다.",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": f"{base_url}/assets/icon-512.png",
+                    "width": 512,
+                    "height": 512,
+                },
+                "founder": {"@type": "Person", "name": "Semih LEE"},
+            },
+        ],
+    }
+
+
+def _md_text(value: str) -> str:
+    """Flatten a plain-text title for safe use inside a Markdown link label."""
+    return " ".join(str(value).split()).replace("[", "\\[").replace("]", "\\]")
+
+
+def build_llms_txt(posts_by_lang: dict[str, list[dict]], base_url: str) -> str:
+    """llms.txt (https://llmstxt.org) — regenerated on every build from live posts."""
+    lines: list[str] = [
+        f"# {SITE_NAME}",
+        "",
+        "> 20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리하는 9개국어 블로그입니다. 리더십과 네트워크 마케팅을 주제로 한국어·터키어·불가리아어·러시아어·독일어·아랍어·태국어·페르시아어·키르기스어로 발행합니다.",
+        "",
+        "FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가 아닙니다. 개인별 결과나 수입을 보장하지 않습니다.",
+        "",
+        "## Homepages",
+        "",
+    ]
+    for cfg in LANGS:
+        code = cfg["code"]
+        count = len(posts_by_lang.get(code, []))
+        lines.append(f"- [{_md_text(cfg['label'])} ({code})]({base_url}/{code}/) — {count} posts")
+    lines += ["", "## About", ""]
+    for cfg in LANGS:
+        code = cfg["code"]
+        lines.append(f"- [{_md_text(ABOUT[code]['nav'])} ({cfg['label']})]({base_url}/{code}/{ABOUT_SLUG}/)")
+    lines += ["", "## Posts", ""]
+    for cfg in LANGS:
+        code = cfg["code"]
+        posts = sorted(posts_by_lang.get(code, []), key=lambda p: p["slug"])
+        if not posts:
+            continue
+        lines.append(f"### {cfg['label']} ({code})")
+        lines.append("")
+        for p in posts:
+            lines.append(f"- [{_md_text(p['title'])}]({base_url}/{code}/{p['slug']}/) — {p['date']}")
+        lines.append("")
+    lines += [
+        "## Resources",
+        "",
+        f"- [Sitemap]({base_url}/sitemap.xml) — every page on the site",
+        f"- [posts.json]({base_url}/posts.json) — machine-readable index of every post (title, url, date, summary, tags, image, reading time)",
+        f"- [RSS feed (all languages)]({base_url}/feed.xml) — per-language feeds at /<lang>/feed.xml",
+        f"- [robots.txt]({base_url}/robots.txt)",
+        "",
+    ]
+    return "\n".join(lines)
+
+
 # --------------------------------------------------------------------------
 # Verification
 # --------------------------------------------------------------------------
@@ -1997,6 +2079,7 @@ def build(base_url: str, cname: str = DEFAULT_CNAME) -> None:
     (OUT_DIR / "sitemap.xml").write_text(build_sitemap(posts_by_lang, base_url), encoding="utf-8")
     (OUT_DIR / "robots.txt").write_text(build_robots(base_url), encoding="utf-8")
     (OUT_DIR / "posts.json").write_text(build_posts_json(posts_by_lang, base_url), encoding="utf-8")
+    (OUT_DIR / "llms.txt").write_text(build_llms_txt(posts_by_lang, base_url), encoding="utf-8")
     build_all_feeds(posts_by_lang, base_url)
     # GitHub Pages custom domain (Cloudflare CNAME blog -> globalatomy.github.io)
     if cname:
