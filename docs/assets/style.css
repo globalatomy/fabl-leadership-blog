@@ -901,8 +901,10 @@ main {
   text-align: center;
 }
 
-.ad-slot ins.adsbygoogle {
-  max-width: 100%;
+/* collapse unfilled units (e.g. while the site is under AdSense review) so
+   they never leave a large blank block between sections */
+.ad-slot ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
 }
 
 /* top ad sits below the intro/hero diagram, before the first section */
@@ -935,6 +937,17 @@ main {
 
   .ad-slot-bottom {
     margin: 1.9rem auto 0;
+  }
+}
+
+/* On narrow screens AdSense full-width responsive units expand to the viewport
+   width; let the slot go edge-to-edge so the creative is never clipped */
+@media (max-width: 786px) {
+  .ad-slot {
+    width: calc(100% + 2.4rem);
+    max-width: none;
+    margin-left: -1.2rem;
+    margin-right: -1.2rem;
   }
 }
 
