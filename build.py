@@ -78,9 +78,9 @@ DEFAULT_LANG = "ko"
 CHARS_PER_MINUTE = 500
 CHARS_PER_MINUTE_BY_LANG = {
     "ko": 500, "tr": 1000, "de": 1000, "bg": 950, "ru": 950, "ky": 950,
-    "ar": 900, "fa": 900, "th": 900,
+    "ar": 900, "fa": 900, "th": 900, "en": 1000,
 }
-LANGS_ALL_ORDER = ["ko", "tr", "bg", "ru", "de", "ar", "th", "fa", "ky"]
+LANGS_ALL_ORDER = ["ko", "tr", "bg", "ru", "de", "ar", "th", "fa", "ky", "en"]
 GOOGLE_FONTS_URL = (
     "https://fonts.googleapis.com/css2?"
     "family=Noto+Sans+KR:wght@400;500;700;900&"
@@ -118,6 +118,7 @@ PUSH_I18N = {
     "th": {"off": "รับการแจ้งเตือน", "on": "เปิดการแจ้งเตือนแล้ว", "hint": "แชร์ (□↑) → เพิ่มไปที่หน้าจอโฮม แล้วเปิดผ่านแอปและอนุญาตการแจ้งเตือน"},
     "fa": {"off": "فعال‌سازی اعلان", "on": "اعلان‌ها فعال است", "hint": "اشتراک‌گذاری (□↑) → افزودن به صفحهٔ اصلی، سپس از طریق برنامه باز کنید و اعلان‌ها را مجاز کنید"},
     "ky": {"off": "Билдирмелер", "on": "Билдирмелер күйгүзүлдү", "hint": "Бөлүшүү (□↑) → Башкы экранга кошуу, андан соң колдонмо катары ачып, билдирмелерге уруксат бериңиз"},
+    "en": {"off": "Get notifications", "on": "Notifications on", "hint": "Share (□↑) → Add to Home Screen, then open as an app and allow notifications"},
 }
 
 # Share bar (bottom of every post) — labels in all 9 languages.
@@ -131,6 +132,7 @@ SHARE_I18N = {
     "th": {"title": "แชร์บทความนี้", "copy": "คัดลอกลิงก์", "copied": "คัดลอกแล้ว!", "share": "แชร์"},
     "fa": {"title": "اشتراک‌گذاری این مطلب", "copy": "کپی پیوند", "copied": "کپی شد!", "share": "اشتراک‌گذاری"},
     "ky": {"title": "Бул макаланы бөлүшүү", "copy": "Шилтемени көчүрүү", "copied": "Көчүрүлдү!", "share": "Бөлүшүү"},
+    "en": {"title": "Share this post", "copy": "Copy link", "copied": "Copied!", "share": "Share"},
 }
 
 SHARE_ICONS = {
@@ -176,7 +178,7 @@ BELL_SVG = (
 
 UI_LCL = {
     "ko": "ko-KR", "tr": "tr-TR", "bg": "bg-BG", "ru": "ru-RU", "de": "de-DE",
-    "ar": "ar", "th": "th-TH", "fa": "fa-IR", "ky": "ky-KG",
+    "ar": "ar", "th": "th-TH", "fa": "fa-IR", "ky": "ky-KG", "en": "en",
 }
 
 BRAND_SVG = (
@@ -204,7 +206,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "리더십과 네트워크 마케팅, 매일 한 편의 글",
             "home_title_html": '리더십과 네트워크 마케팅,<br><span class="accent">매일 한 편의 글</span>',
-            "home_sub": "20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리합니다. 한국어, 터키어, 불가리아어, 러시아어, 독일어, 아랍어, 태국어, 페르시아어, 키르기스어 9개 언어로 이어집니다.",
+            "home_sub": "20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리합니다. 한국어, 터키어, 불가리아어, 러시아어, 독일어, 아랍어, 태국어, 페르시아어, 키르기스어, 영어 10개 언어로 이어집니다.",
             "all_posts": "모든 글",
             "latest": "최신 글",
             "read": "글 읽기",
@@ -233,7 +235,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "Liderlik ve ağ pazarlama üzerine her gün bir yazı",
             "home_title_html": 'Liderlik ve ağ pazarlama üzerine<br><span class="accent">her gün bir yazı</span>',
-            "home_sub": "Küresel ağ pazarlama liderlerinin öğretilerini her gün bir yazıyla derliyoruz. Korece, Türkçe, Bulgarca, Rusça, Almanca, Arapça, Tayca, Farsça ve Kırgızca olmak üzere 9 dilde yayındayız.",
+            "home_sub": "Küresel ağ pazarlama liderlerinin öğretilerini her gün bir yazıyla derliyoruz. Korece, Türkçe, Bulgarca, Rusça, Almanca, Arapça, Tayca, Farsça, Kırgızca ve İngilizce olmak üzere 10 dilde yayındayız.",
             "all_posts": "Tüm yazılar",
             "latest": "En son yazılar",
             "read": "Yazıyı oku",
@@ -262,7 +264,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "Лидерство и мрежов маркетинг — по една статия всеки ден",
             "home_title_html": 'Лидерство и мрежов маркетинг —<br><span class="accent">по една статия всеки ден</span>',
-            "home_sub": "Събираме уроците на глобалните лидери в мрежовия маркетинг в една статия на ден. Издаваме на 9 езика: корейски, турски, български, руски, немски, арабски, тайландски, персийски и киргизки.",
+            "home_sub": "Събираме уроците на глобалните лидери в мрежовия маркетинг в една статия на ден. Издаваме на 10 езика: корейски, турски, български, руски, немски, арабски, тайландски, персийски, киргизки и английски.",
             "all_posts": "Всички статии",
             "latest": "Последни статии",
             "read": "Прочетете статията",
@@ -291,7 +293,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "Лидерство и сетевой маркетинг — по одной статье каждый день",
             "home_title_html": 'Лидерство и сетевой маркетинг —<br><span class="accent">по одной статье каждый день</span>',
-            "home_sub": "Собираем уроки мировых лидеров сетевого маркетинга в одну статью в день. Выходим на 9 языках: корейском, турецком, болгарском, русском, немецком, арабском, тайском, персидском и киргизском.",
+            "home_sub": "Собираем уроки мировых лидеров сетевого маркетинга в одну статью в день. Выходим на 10 языках: корейском, турецком, болгарском, русском, немецком, арабском, тайском, персидском, киргизском и английском.",
             "all_posts": "Все статьи",
             "latest": "Последние статьи",
             "read": "Читать статью",
@@ -320,7 +322,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "Führung und Network Marketing – jeden Tag ein Beitrag",
             "home_title_html": 'Führung und Network Marketing –<br><span class="accent">jeden Tag ein Beitrag</span>',
-            "home_sub": "Wir fassen die Lehren globaler Network-Marketing-Leader jeden Tag in einem Beitrag zusammen. Wir schreiben auf 9 Sprachen: Koreanisch, Türkisch, Bulgarisch, Russisch, Deutsch, Arabisch, Thailändisch, Persisch und Kirgisisch.",
+            "home_sub": "Wir fassen die Lehren globaler Network-Marketing-Leader jeden Tag in einem Beitrag zusammen. Wir schreiben auf 10 Sprachen: Koreanisch, Türkisch, Bulgarisch, Russisch, Deutsch, Arabisch, Thailändisch, Persisch, Kirgisisch und Englisch.",
             "all_posts": "Alle Beiträge",
             "latest": "Neueste Beiträge",
             "read": "Beitrag lesen",
@@ -349,7 +351,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "القيادة والتسويق الشبكي — مقال واحد كل يوم",
             "home_title_html": 'القيادة والتسويق الشبكي —<br><span class="accent">مقال واحد كل يوم</span>',
-            "home_sub": "نجمع دروس قادة التسويق الشبكي حول العالم في مقال واحد كل يوم. نصدر بتسع لغات: الكورية والتركية والبلغارية والروسية والألمانية والعربية والتايلاندية والفارسية والقرغيزية.",
+            "home_sub": "نجمع دروس قادة التسويق الشبكي حول العالم في مقال واحد كل يوم. نصدر بعشر لغات: الكورية والتركية والبلغارية والروسية والألمانية والعربية والتايلاندية والفارسية والقرغيزية والإنجليزية.",
             "all_posts": "جميع المقالات",
             "latest": "أحدث المقالات",
             "read": "اقرأ المقال",
@@ -378,7 +380,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "ภาวะผู้นำและการตลาดเครือข่าย — บทความวันละเรื่อง",
             "home_title_html": 'ภาวะผู้นำและการตลาดเครือข่าย —<br><span class="accent">บทความวันละเรื่อง</span>',
-            "home_sub": "เรารวบรวมบทเรียนจากผู้นำการตลาดเครือข่ายระดับโลกไว้ในบทความวันละเรื่อง เผยแพร่ใน 9 ภาษา: เกาหลี ตุรกี บัลแกเรีย รัสเซีย เยอรมัน อาหรับ ไทย เปอร์เซีย และคีร์กีซ",
+            "home_sub": "เรารวบรวมบทเรียนจากผู้นำการตลาดเครือข่ายระดับโลกไว้ในบทความวันละเรื่อง เผยแพร่ใน 10 ภาษา: เกาหลี ตุรกี บัลแกเรีย รัสเซีย เยอรมัน อาหรับ ไทย เปอร์เซีย คีร์กีซ และอังกฤษ",
             "all_posts": "บทความทั้งหมด",
             "latest": "บทความล่าสุด",
             "read": "อ่านบทความ",
@@ -407,7 +409,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "رهبری و بازاریابی شبکه‌ای — هر روز یک مقاله",
             "home_title_html": 'رهبری و بازاریابی شبکه‌ای —<br><span class="accent">هر روز یک مقاله</span>',
-            "home_sub": "آموزه‌های رهبران جهانی بازاریابی شبکه‌ای را هر روز در یک مقاله گردآوری می‌کنیم. به ۹ زبان منتشر می‌شویم: کره‌ای، ترکی، بلغاری، روسی، آلمانی، عربی، تایلندی، فارسی و قرقیزی.",
+            "home_sub": "آموزه‌های رهبران جهانی بازاریابی شبکه‌ای را هر روز در یک مقاله گردآوری می‌کنیم. به ۱۰ زبان منتشر می‌شویم: کره‌ای، ترکی، بلغاری، روسی، آلمانی، عربی، تایلندی، فارسی، قرقیزی و انگلیسی.",
             "all_posts": "همهٔ مقالات",
             "latest": "تازه‌ترین مقالات",
             "read": "خواندن مقاله",
@@ -436,7 +438,7 @@ LANGS = [
         "ui": {
             "home_title_plain": "Лидерлик жана тармактык маркетинг — күн сайын бир макала",
             "home_title_html": 'Лидерлик жана тармактык маркетинг —<br><span class="accent">күн сайын бир макала</span>',
-            "home_sub": "Дүйнөлүк тармактык маркетинг лидерлеринин сабактарын күн сайын бир макалага топтойбуз. 9 тилде чыгарылабыз: корей, түрк, болгар, орус, немис, араб, тай, фарсы жана кыргыз.",
+            "home_sub": "Дүйнөлүк тармактык маркетинг лидерлеринин сабактарын күн сайын бир макалага топтойбуз. 10 тилде чыгарылабыз: корей, түрк, болгар, орус, немис, араб, тай, фарсы, кыргыз жана англис.",
             "all_posts": "Бардык макалалар",
             "latest": "Акыркы макалалар",
             "read": "Макала окуу",
@@ -454,6 +456,35 @@ LANGS = [
             "coming_back": "Корей блогуна өтүү",
             "footer_note": "Лидерлик жана тармактык маркетинг — күн сайын бир макала.",
             "home": "Башкы бет",
+        },
+    },
+    {
+        "code": "en",
+        "label": "English",
+        "html_lang": "en",
+        "dir": "ltr",
+        "og_locale": "en_US",
+        "ui": {
+            "home_title_plain": "Leadership and Network Marketing — One Post a Day",
+            "home_title_html": 'Leadership and Network Marketing —<br><span class="accent">one post a day</span>',
+            "home_sub": "We gather the lessons of 20 global network marketing leaders into one post a day. Published in 10 languages: Korean, Turkish, Bulgarian, Russian, German, Arabic, Thai, Persian, Kyrgyz, and English.",
+            "all_posts": "All posts",
+            "latest": "Latest posts",
+            "read": "Read post",
+            "min_read": "{n} min read",
+            "prev": "Previous post",
+            "next": "Next post",
+            "back_all": "Back to all posts",
+            "shorts_title": "The same idea in a 1-minute video",
+            "shorts_cta": "Watch on YouTube Shorts",
+            "posts_count": "{n} posts",
+            "topic": "Topic",
+            "coming_tag": "Coming soon",
+            "coming_title": "The English blog is coming soon",
+            "coming_body": "Leadership and network marketing posts in English will appear here soon. This page fills in automatically as posts are added.",
+            "coming_back": "Go to the Korean blog",
+            "footer_note": "Leadership and network marketing — one post a day.",
+            "home": "Home",
         },
     },
 ]
@@ -855,6 +886,7 @@ MONTHS = {
     "th": ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"],
     "fa": ["ژانویه", "فوریه", "مارس", "آوریل", "مه", "ژوئن", "ژوئیه", "اوت", "سپتامبر", "اکتبر", "نوامبر", "دسامبر"],
     "ky": ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"],
+    "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
 }
 
 
@@ -865,6 +897,9 @@ def format_date(date_str: str, lang: str, long: bool = False) -> str:
         return date_str
     if lang == "ko":
         return f"{y}년 {m}월 {d}일" if long else f"{y}. {m}. {d}."
+    if lang == "en":
+        name = MONTHS["en"][m - 1]
+        return f"{name} {d}, {y}" if long else f"{name[:3]} {d}, {y}"
     if lang == "th":
         by = y + 543
         if long:
@@ -1772,7 +1807,7 @@ def build_root_redirect(base_url: str, default_og: str | None) -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{SITE_NAME} — 리더십과 네트워크 마케팅 다국어 블로그</title>
-<meta name="description" content="Fabl Leadership Academy — 리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 다국어 블로그 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча)">
+<meta name="description" content="Fabl Leadership Academy — 리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 다국어 블로그 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча · English)">
 <link rel="canonical" href="{html.escape(canonical, quote=True)}">
 {GOOGLE_VERIFY_META}
 {render_ga4_head()}{render_adsense_head()}{json_ld_script(home_graph_ld(base_url))}<meta http-equiv="refresh" content="0; url=ko/">
@@ -1909,7 +1944,7 @@ def home_graph_ld(base_url: str) -> dict:
                 "@id": site_id,
                 "url": f"{base_url}/",
                 "name": SITE_NAME,
-                "description": "리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 9개국어 블로그 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча)",
+                "description": "리더십과 네트워크 마케팅을 매일 한 편의 글로 전하는 10개국어 블로그 (한국어 · Türkçe · Български · Русский · Deutsch · العربية · ไทย · فارسی · Кыргызча · English)",
                 "inLanguage": LANGS_ALL_ORDER,
                 "publisher": {"@id": org_id},
             },
@@ -1918,7 +1953,7 @@ def home_graph_ld(base_url: str) -> dict:
                 "@id": org_id,
                 "name": SITE_NAME,
                 "url": f"{base_url}/",
-                "description": "20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리하는 9개국어 블로그입니다.",
+                "description": "20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리하는 10개국어 블로그입니다.",
                 "logo": {
                     "@type": "ImageObject",
                     "url": f"{base_url}/assets/icon-512.png",
@@ -1941,7 +1976,7 @@ def build_llms_txt(posts_by_lang: dict[str, list[dict]], base_url: str) -> str:
     lines: list[str] = [
         f"# {SITE_NAME}",
         "",
-        "> 20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리하는 9개국어 블로그입니다. 리더십과 네트워크 마케팅을 주제로 한국어·터키어·불가리아어·러시아어·독일어·아랍어·태국어·페르시아어·키르기스어로 발행합니다.",
+        "> 20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리하는 10개국어 블로그입니다. 리더십과 네트워크 마케팅을 주제로 한국어·터키어·불가리아어·러시아어·독일어·아랍어·태국어·페르시아어·키르기스어·영어로 발행합니다.",
         "",
         "FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가 아닙니다. 개인별 결과나 수입을 보장하지 않습니다.",
         "",

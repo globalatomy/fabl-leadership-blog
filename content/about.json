@@ -1,138 +1,263 @@
 {
   "whatsapp": "821059066066",
   "ko": {
-    "nav": "소개 · 연락", "box": "이 글에서 다루는 이야기",
+    "nav": "소개 · 연락",
+    "box": "이 글에서 다루는 이야기",
     "title": "이 블로그를 소개합니다",
     "lead": "세계의 네트워크 마케팅 리더들이 현장에서 배운 것을, 오늘 바로 해볼 수 있는 글로 나눕니다.",
     "sections": [
-      ["어떤 글을 쓰나요", "글로벌 리더 20인의 유튜브 영상 1,963개를 주제별로 정리하고, 한 주제씩 쉬운 말로 풀어 씁니다. 같은 글을 9개 언어로 읽으실 수 있습니다. 글 속의 말은 이해를 돕기 위해 바꿔 쓴 것이며, 리더들의 발언을 그대로 옮긴 것이 아닙니다."],
-      ["누가 운영하나요", "저는 이스탄불에 사는 한국인 Semih LEE입니다. 2014년에 애터미 제품을 처음 만나 7년 동안 소비자로 지냈고, 지금은 애터미 사업을 하며 FABL Leadership Academy를 이끌고 있습니다. 배운 것을 다른 사람에게 가르칠 수 있는 리더를 세우는 것이 저희의 목표입니다."],
-      ["누구를 위한 블로그인가요", "이미 사업을 하면서 길을 찾는 분에게도, 이 일이 무엇인지 궁금한 분에게도 열려 있습니다."]
+      [
+        "어떤 글을 쓰나요",
+        "글로벌 리더 20인의 유튜브 영상 1,963개를 주제별로 정리하고, 한 주제씩 쉬운 말로 풀어 씁니다. 같은 글을 9개 언어로 읽으실 수 있습니다. 글 속의 말은 이해를 돕기 위해 바꿔 쓴 것이며, 리더들의 발언을 그대로 옮긴 것이 아닙니다."
+      ],
+      [
+        "누가 운영하나요",
+        "저는 이스탄불에 사는 한국인 Semih LEE입니다. 2014년에 애터미 제품을 처음 만나 7년 동안 소비자로 지냈고, 지금은 애터미 사업을 하며 FABL Leadership Academy를 이끌고 있습니다. 배운 것을 다른 사람에게 가르칠 수 있는 리더를 세우는 것이 저희의 목표입니다."
+      ],
+      [
+        "누구를 위한 블로그인가요",
+        "이미 사업을 하면서 길을 찾는 분에게도, 이 일이 무엇인지 궁금한 분에게도 열려 있습니다."
+      ]
     ],
     "contact_title": "궁금한 것이 있으신가요?",
     "contact_body": "글에 대한 질문도, 함께 배우고 싶다는 인사도 좋습니다. 편하게 메시지를 남겨 주세요. 정보는 전해 드리고, 결정은 직접 하시면 됩니다.",
-    "cta": "WhatsApp으로 연락하기", "more": "블로그와 운영자 소개",
+    "cta": "WhatsApp으로 연락하기",
+    "more": "블로그와 운영자 소개",
     "msg": "안녕하세요, FABL 블로그를 보고 연락드립니다.",
     "note": "이 블로그는 FABL Leadership Academy가 운영하며 애터미 본사의 공식 사이트가 아닙니다. 개인별 결과나 수입을 보장하지 않습니다."
   },
   "tr": {
-    "nav": "Hakkımızda · İletişim", "box": "Bu yazıda neler var",
+    "nav": "Hakkımızda · İletişim",
+    "box": "Bu yazıda neler var",
     "title": "Bu blog hakkında",
     "lead": "Dünyanın dört bir yanındaki ağ pazarlama liderlerinin sahada öğrendiklerini, bugün hemen deneyebileceğiniz yazılara dönüştürüyoruz.",
     "sections": [
-      ["Neler yazıyoruz?", "20 küresel liderin 1.963 YouTube videosunu konularına göre düzenliyor, her konuyu sade bir dille anlatıyoruz. Aynı yazıyı 9 dilde okuyabilirsiniz. Yazılardaki sözler kolay anlaşılsın diye yeniden ifade edilmiştir; liderlerin birebir sözleri değildir."],
-      ["Blogu kim yürütüyor?", "Ben Semih LEE, İstanbul'da yaşayan bir Koreliyim. Atomy ürünleriyle 2014'te tanıştım ve 7 yıl boyunca yalnızca tüketiciydim. Bugün Atomy işini yapıyor ve FABL Leadership Academy'ye liderlik ediyorum. Amacımız, öğrendiğini başkalarına da öğretebilen liderler yetiştirmek."],
-      ["Bu blog kimler için?", "Bu işi zaten yapan ve yolunu arayanlara da, bu işin ne olduğunu merak edenlere de açık."]
+      [
+        "Neler yazıyoruz?",
+        "20 küresel liderin 1.963 YouTube videosunu konularına göre düzenliyor, her konuyu sade bir dille anlatıyoruz. Aynı yazıyı 9 dilde okuyabilirsiniz. Yazılardaki sözler kolay anlaşılsın diye yeniden ifade edilmiştir; liderlerin birebir sözleri değildir."
+      ],
+      [
+        "Blogu kim yürütüyor?",
+        "Ben Semih LEE, İstanbul'da yaşayan bir Koreliyim. Atomy ürünleriyle 2014'te tanıştım ve 7 yıl boyunca yalnızca tüketiciydim. Bugün Atomy işini yapıyor ve FABL Leadership Academy'ye liderlik ediyorum. Amacımız, öğrendiğini başkalarına da öğretebilen liderler yetiştirmek."
+      ],
+      [
+        "Bu blog kimler için?",
+        "Bu işi zaten yapan ve yolunu arayanlara da, bu işin ne olduğunu merak edenlere de açık."
+      ]
     ],
     "contact_title": "Merak ettiğiniz bir şey mi var?",
     "contact_body": "Yazılarla ilgili bir soru da olabilir, birlikte öğrenmek istediğinizi söyleyen bir selam da. Rahatça yazın. Biz bilgiyi paylaşırız, kararı siz verirsiniz.",
-    "cta": "WhatsApp'tan yazın", "more": "Blog ve yazar hakkında",
+    "cta": "WhatsApp'tan yazın",
+    "more": "Blog ve yazar hakkında",
     "msg": "Merhaba, FABL blogunu gördüm ve size yazmak istedim.",
     "note": "Bu blog FABL Leadership Academy tarafından yürütülür; Atomy'nin resmî sitesi değildir. Kişisel sonuç veya gelir garantisi verilmez."
   },
   "bg": {
-    "nav": "За нас · Контакт", "box": "Какво ще намерите в статията",
+    "nav": "За нас · Контакт",
+    "box": "Какво ще намерите в статията",
     "title": "За този блог",
     "lead": "Превръщаме наученото от лидери в мрежовия маркетинг по целия свят в статии, които можете да приложите още днес.",
     "sections": [
-      ["За какво пишем?", "Подредихме по теми 1963 видеа в YouTube от 20 световни лидери и обясняваме всяка тема с прости думи. Една и съща статия може да се прочете на 9 езика. Думите в статиите са преразказани за по-лесно разбиране и не са дословни цитати на лидерите."],
-      ["Кой води блога?", "Аз съм Semih LEE, кореец, който живее в Истанбул. Запознах се с продуктите на Atomy през 2014 г. и 7 години бях само потребител. Днес развивам бизнес с Atomy и ръководя FABL Leadership Academy. Целта ни е да изграждаме лидери, които могат да предадат наученото на други."],
-      ["За кого е този блог?", "И за хората, които вече работят в тази сфера и търсят своя път, и за онези, които просто искат да разберат какво представлява тя."]
+      [
+        "За какво пишем?",
+        "Подредихме по теми 1963 видеа в YouTube от 20 световни лидери и обясняваме всяка тема с прости думи. Една и съща статия може да се прочете на 9 езика. Думите в статиите са преразказани за по-лесно разбиране и не са дословни цитати на лидерите."
+      ],
+      [
+        "Кой води блога?",
+        "Аз съм Semih LEE, кореец, който живее в Истанбул. Запознах се с продуктите на Atomy през 2014 г. и 7 години бях само потребител. Днес развивам бизнес с Atomy и ръководя FABL Leadership Academy. Целта ни е да изграждаме лидери, които могат да предадат наученото на други."
+      ],
+      [
+        "За кого е този блог?",
+        "И за хората, които вече работят в тази сфера и търсят своя път, и за онези, които просто искат да разберат какво представлява тя."
+      ]
     ],
     "contact_title": "Имате въпрос?",
     "contact_body": "Може да е въпрос за статия или просто поздрав, защото искате да учим заедно. Пишете спокойно. Ние споделяме информация, а решението е ваше.",
-    "cta": "Пишете в WhatsApp", "more": "За блога и автора",
+    "cta": "Пишете в WhatsApp",
+    "more": "За блога и автора",
     "msg": "Здравейте, пиша Ви, защото видях блога на FABL.",
     "note": "Блогът се поддържа от FABL Leadership Academy и не е официален сайт на Atomy. Не гарантираме лични резултати или доходи."
   },
   "ru": {
-    "nav": "О нас · Контакты", "box": "О чём эта статья",
+    "nav": "О нас · Контакты",
+    "box": "О чём эта статья",
     "title": "Об этом блоге",
     "lead": "Мы превращаем опыт лидеров сетевого маркетинга со всего мира в статьи, которые можно применить уже сегодня.",
     "sections": [
-      ["О чём мы пишем?", "Мы разобрали по темам 1963 видео на YouTube от 20 мировых лидеров и объясняем каждую тему простыми словами. Одну и ту же статью можно прочитать на 9 языках. Слова в статьях пересказаны для ясности и не являются дословными цитатами лидеров."],
-      ["Кто ведёт блог?", "Меня зовут Semih LEE, я кореец и живу в Стамбуле. С продукцией Atomy я познакомился в 2014 году и 7 лет был просто потребителем. Сейчас я развиваю бизнес с Atomy и руковожу FABL Leadership Academy. Наша цель — растить лидеров, которые могут научить других тому, чему научились сами."],
-      ["Для кого этот блог?", "И для тех, кто уже занимается этим делом и ищет свой путь, и для тех, кто хочет понять, что это такое."]
+      [
+        "О чём мы пишем?",
+        "Мы разобрали по темам 1963 видео на YouTube от 20 мировых лидеров и объясняем каждую тему простыми словами. Одну и ту же статью можно прочитать на 9 языках. Слова в статьях пересказаны для ясности и не являются дословными цитатами лидеров."
+      ],
+      [
+        "Кто ведёт блог?",
+        "Меня зовут Semih LEE, я кореец и живу в Стамбуле. С продукцией Atomy я познакомился в 2014 году и 7 лет был просто потребителем. Сейчас я развиваю бизнес с Atomy и руковожу FABL Leadership Academy. Наша цель — растить лидеров, которые могут научить других тому, чему научились сами."
+      ],
+      [
+        "Для кого этот блог?",
+        "И для тех, кто уже занимается этим делом и ищет свой путь, и для тех, кто хочет понять, что это такое."
+      ]
     ],
     "contact_title": "Есть вопрос?",
     "contact_body": "Это может быть вопрос по статье или просто привет, если хотите учиться вместе. Пишите свободно. Мы делимся информацией, а решение принимаете вы.",
-    "cta": "Написать в WhatsApp", "more": "О блоге и авторе",
+    "cta": "Написать в WhatsApp",
+    "more": "О блоге и авторе",
     "msg": "Здравствуйте! Пишу вам после знакомства с блогом FABL.",
     "note": "Блог ведёт FABL Leadership Academy, это не официальный сайт Atomy. Личные результаты и доход не гарантируются."
   },
   "de": {
-    "nav": "Über uns · Kontakt", "box": "Darum geht es in diesem Beitrag",
+    "nav": "Über uns · Kontakt",
+    "box": "Darum geht es in diesem Beitrag",
     "title": "Über diesen Blog",
     "lead": "Was Führungskräfte im Network Marketing weltweit in der Praxis gelernt haben, bereiten wir so auf, dass Sie es heute noch ausprobieren können.",
     "sections": [
-      ["Worüber schreiben wir?", "Wir haben 1.963 YouTube-Videos von 20 internationalen Führungskräften nach Themen geordnet und erklären jedes Thema in einfachen Worten. Jeden Beitrag gibt es in 9 Sprachen. Die Aussagen sind zum besseren Verständnis umformuliert und keine wörtlichen Zitate."],
-      ["Wer steht hinter dem Blog?", "Ich bin Semih LEE, Koreaner, und lebe in Istanbul. 2014 lernte ich die Produkte von Atomy kennen und war sieben Jahre lang einfach Verbraucher. Heute baue ich mein Geschäft mit Atomy auf und leite die FABL Leadership Academy. Unser Ziel sind Führungskräfte, die ihr Wissen an andere weitergeben können."],
-      ["Für wen ist dieser Blog?", "Für alle, die bereits in diesem Geschäft arbeiten und ihren Weg suchen, und für alle, die wissen möchten, worum es dabei geht."]
+      [
+        "Worüber schreiben wir?",
+        "Wir haben 1.963 YouTube-Videos von 20 internationalen Führungskräften nach Themen geordnet und erklären jedes Thema in einfachen Worten. Jeden Beitrag gibt es in 9 Sprachen. Die Aussagen sind zum besseren Verständnis umformuliert und keine wörtlichen Zitate."
+      ],
+      [
+        "Wer steht hinter dem Blog?",
+        "Ich bin Semih LEE, Koreaner, und lebe in Istanbul. 2014 lernte ich die Produkte von Atomy kennen und war sieben Jahre lang einfach Verbraucher. Heute baue ich mein Geschäft mit Atomy auf und leite die FABL Leadership Academy. Unser Ziel sind Führungskräfte, die ihr Wissen an andere weitergeben können."
+      ],
+      [
+        "Für wen ist dieser Blog?",
+        "Für alle, die bereits in diesem Geschäft arbeiten und ihren Weg suchen, und für alle, die wissen möchten, worum es dabei geht."
+      ]
     ],
     "contact_title": "Haben Sie eine Frage?",
     "contact_body": "Ob eine Frage zu einem Beitrag oder ein kurzer Gruß, weil Sie gemeinsam lernen möchten: Schreiben Sie uns gern. Wir geben Informationen, die Entscheidung treffen Sie.",
-    "cta": "Per WhatsApp schreiben", "more": "Über den Blog und den Autor",
+    "cta": "Per WhatsApp schreiben",
+    "more": "Über den Blog und den Autor",
     "msg": "Guten Tag, ich habe den FABL-Blog gelesen und möchte Kontakt aufnehmen.",
     "note": "Dieser Blog wird von der FABL Leadership Academy betrieben und ist keine offizielle Website von Atomy. Persönliche Ergebnisse oder Einkommen werden nicht garantiert."
   },
   "ar": {
-    "nav": "من نحن · تواصل", "box": "ماذا ستجد في هذا المقال",
+    "nav": "من نحن · تواصل",
+    "box": "ماذا ستجد في هذا المقال",
     "title": "عن هذه المدونة",
     "lead": "نحوّل ما تعلّمه قادة التسويق الشبكي حول العالم في الميدان إلى مقالات يمكنك تطبيقها اليوم.",
     "sections": [
-      ["عمّ نكتب؟", "رتّبنا 1963 مقطع فيديو على يوتيوب لعشرين قائدًا عالميًا حسب الموضوع، ونشرح كل موضوع بكلمات بسيطة. يمكنك قراءة المقال نفسه بتسع لغات. الأقوال الواردة في المقالات أُعيدت صياغتها لتسهيل الفهم، وليست اقتباسات حرفية من القادة."],
-      ["من يدير المدونة؟", "أنا Semih LEE، كوري أعيش في إسطنبول. تعرّفت على منتجات أتومي عام 2014 وبقيت مستهلكًا فقط لمدة 7 سنوات. واليوم أعمل في مجال أتومي وأقود FABL Leadership Academy. هدفنا إعداد قادة يستطيعون تعليم الآخرين ما تعلّموه."],
-      ["لمن هذه المدونة؟", "لمن يعمل في هذا المجال ويبحث عن طريقه، ولمن يريد أن يعرف ما هو هذا العمل."]
+      [
+        "عمّ نكتب؟",
+        "رتّبنا 1963 مقطع فيديو على يوتيوب لعشرين قائدًا عالميًا حسب الموضوع، ونشرح كل موضوع بكلمات بسيطة. يمكنك قراءة المقال نفسه بتسع لغات. الأقوال الواردة في المقالات أُعيدت صياغتها لتسهيل الفهم، وليست اقتباسات حرفية من القادة."
+      ],
+      [
+        "من يدير المدونة؟",
+        "أنا Semih LEE، كوري أعيش في إسطنبول. تعرّفت على منتجات أتومي عام 2014 وبقيت مستهلكًا فقط لمدة 7 سنوات. واليوم أعمل في مجال أتومي وأقود FABL Leadership Academy. هدفنا إعداد قادة يستطيعون تعليم الآخرين ما تعلّموه."
+      ],
+      [
+        "لمن هذه المدونة؟",
+        "لمن يعمل في هذا المجال ويبحث عن طريقه، ولمن يريد أن يعرف ما هو هذا العمل."
+      ]
     ],
     "contact_title": "هل لديك سؤال؟",
     "contact_body": "قد يكون سؤالًا عن مقال، أو مجرد تحية لأنك تودّ أن نتعلّم معًا. راسلنا بكل راحة. نحن نقدّم المعلومة، والقرار لك.",
-    "cta": "راسلنا عبر واتساب", "more": "عن المدونة وكاتبها",
+    "cta": "راسلنا عبر واتساب",
+    "more": "عن المدونة وكاتبها",
     "msg": "مرحبًا، أتواصل معكم بعد قراءة مدونة FABL.",
     "note": "تدير هذه المدونة FABL Leadership Academy، وليست الموقع الرسمي لشركة أتومي. لا نضمن نتائج شخصية أو دخلًا."
   },
   "th": {
-    "nav": "เกี่ยวกับเรา · ติดต่อ", "box": "เรื่องที่คุณจะได้อ่านในบทความนี้",
+    "nav": "เกี่ยวกับเรา · ติดต่อ",
+    "box": "เรื่องที่คุณจะได้อ่านในบทความนี้",
     "title": "เกี่ยวกับบล็อกนี้",
     "lead": "เรานำสิ่งที่ผู้นำด้านการตลาดเครือข่ายทั่วโลกเรียนรู้จากการทำงานจริง มาเขียนเป็นบทความที่คุณลองทำได้ตั้งแต่วันนี้",
     "sections": [
-      ["เราเขียนเรื่องอะไร", "เราจัดหมวดหมู่วิดีโอ YouTube 1,963 คลิปของผู้นำระดับโลก 20 คนตามหัวข้อ แล้วอธิบายทีละหัวข้อด้วยภาษาที่เข้าใจง่าย อ่านบทความเดียวกันได้ใน 9 ภาษา คำพูดในบทความเรียบเรียงใหม่เพื่อให้เข้าใจง่าย ไม่ใช่คำพูดของผู้นำแบบคำต่อคำ"],
-      ["ใครเป็นผู้ดูแลบล็อก", "ผมชื่อ Semih LEE เป็นคนเกาหลีที่อาศัยอยู่ในอิสตันบูล ผมรู้จักสินค้า Atomy ในปี 2014 และเป็นเพียงผู้บริโภคอยู่ 7 ปี ปัจจุบันผมทำธุรกิจ Atomy และเป็นผู้นำของ FABL Leadership Academy เป้าหมายของเราคือสร้างผู้นำที่สอนสิ่งที่ตนเรียนรู้ให้ผู้อื่นได้"],
-      ["บล็อกนี้เหมาะกับใคร", "ทั้งผู้ที่ทำธุรกิจนี้อยู่แล้วและกำลังหาแนวทาง และผู้ที่อยากรู้ว่างานนี้คืออะไร"]
+      [
+        "เราเขียนเรื่องอะไร",
+        "เราจัดหมวดหมู่วิดีโอ YouTube 1,963 คลิปของผู้นำระดับโลก 20 คนตามหัวข้อ แล้วอธิบายทีละหัวข้อด้วยภาษาที่เข้าใจง่าย อ่านบทความเดียวกันได้ใน 9 ภาษา คำพูดในบทความเรียบเรียงใหม่เพื่อให้เข้าใจง่าย ไม่ใช่คำพูดของผู้นำแบบคำต่อคำ"
+      ],
+      [
+        "ใครเป็นผู้ดูแลบล็อก",
+        "ผมชื่อ Semih LEE เป็นคนเกาหลีที่อาศัยอยู่ในอิสตันบูล ผมรู้จักสินค้า Atomy ในปี 2014 และเป็นเพียงผู้บริโภคอยู่ 7 ปี ปัจจุบันผมทำธุรกิจ Atomy และเป็นผู้นำของ FABL Leadership Academy เป้าหมายของเราคือสร้างผู้นำที่สอนสิ่งที่ตนเรียนรู้ให้ผู้อื่นได้"
+      ],
+      [
+        "บล็อกนี้เหมาะกับใคร",
+        "ทั้งผู้ที่ทำธุรกิจนี้อยู่แล้วและกำลังหาแนวทาง และผู้ที่อยากรู้ว่างานนี้คืออะไร"
+      ]
     ],
     "contact_title": "มีคำถามไหม",
     "contact_body": "จะเป็นคำถามเกี่ยวกับบทความ หรือแค่ทักทายเพราะอยากเรียนรู้ไปด้วยกันก็ได้ ส่งข้อความมาได้เลย เราให้ข้อมูล ส่วนการตัดสินใจเป็นของคุณ",
-    "cta": "ติดต่อทาง WhatsApp", "more": "เกี่ยวกับบล็อกและผู้เขียน",
+    "cta": "ติดต่อทาง WhatsApp",
+    "more": "เกี่ยวกับบล็อกและผู้เขียน",
     "msg": "สวัสดีครับ/ค่ะ ติดต่อมาหลังจากได้อ่านบล็อก FABL",
     "note": "บล็อกนี้ดำเนินการโดย FABL Leadership Academy ไม่ใช่เว็บไซต์ทางการของ Atomy และไม่รับประกันผลลัพธ์หรือรายได้ส่วนบุคคล"
   },
   "fa": {
-    "nav": "درباره ما · تماس", "box": "در این مقاله می‌خوانید",
+    "nav": "درباره ما · تماس",
+    "box": "در این مقاله می‌خوانید",
     "title": "درباره این وبلاگ",
     "lead": "آنچه رهبران بازاریابی شبکه‌ای در سراسر جهان در عمل آموخته‌اند، به مقاله‌هایی تبدیل می‌کنیم که همین امروز می‌توانید امتحانشان کنید.",
     "sections": [
-      ["درباره چه می‌نویسیم؟", "۱۹۶۳ ویدیوی یوتیوب از ۲۰ رهبر جهانی را بر اساس موضوع مرتب کرده‌ایم و هر موضوع را با زبانی ساده توضیح می‌دهیم. هر مقاله را می‌توانید به ۹ زبان بخوانید. سخنان داخل مقاله‌ها برای درک آسان‌تر بازنویسی شده‌اند و نقل‌قول کلمه‌به‌کلمه رهبران نیستند."],
-      ["چه کسی وبلاگ را اداره می‌کند؟", "من Semih LEE هستم، یک کره‌ای ساکن استانبول. در سال ۲۰۱۴ با محصولات Atomy آشنا شدم و ۷ سال فقط مصرف‌کننده بودم. امروز در کسب‌وکار Atomy فعالیت می‌کنم و FABL Leadership Academy را رهبری می‌کنم. هدف ما پرورش رهبرانی است که بتوانند آموخته‌های خود را به دیگران بیاموزند."],
-      ["این وبلاگ برای کیست؟", "هم برای کسانی که در این کار هستند و به دنبال مسیر خود می‌گردند، هم برای کسانی که می‌خواهند بدانند این کار چیست."]
+      [
+        "درباره چه می‌نویسیم؟",
+        "۱۹۶۳ ویدیوی یوتیوب از ۲۰ رهبر جهانی را بر اساس موضوع مرتب کرده‌ایم و هر موضوع را با زبانی ساده توضیح می‌دهیم. هر مقاله را می‌توانید به ۹ زبان بخوانید. سخنان داخل مقاله‌ها برای درک آسان‌تر بازنویسی شده‌اند و نقل‌قول کلمه‌به‌کلمه رهبران نیستند."
+      ],
+      [
+        "چه کسی وبلاگ را اداره می‌کند؟",
+        "من Semih LEE هستم، یک کره‌ای ساکن استانبول. در سال ۲۰۱۴ با محصولات Atomy آشنا شدم و ۷ سال فقط مصرف‌کننده بودم. امروز در کسب‌وکار Atomy فعالیت می‌کنم و FABL Leadership Academy را رهبری می‌کنم. هدف ما پرورش رهبرانی است که بتوانند آموخته‌های خود را به دیگران بیاموزند."
+      ],
+      [
+        "این وبلاگ برای کیست؟",
+        "هم برای کسانی که در این کار هستند و به دنبال مسیر خود می‌گردند، هم برای کسانی که می‌خواهند بدانند این کار چیست."
+      ]
     ],
     "contact_title": "سؤالی دارید؟",
     "contact_body": "چه سؤالی درباره یک مقاله باشد، چه سلامی ساده برای یادگیری در کنار هم، راحت پیام بدهید. ما اطلاعات را در اختیارتان می‌گذاریم و تصمیم با شماست.",
-    "cta": "پیام در واتساپ", "more": "درباره وبلاگ و نویسنده",
+    "cta": "پیام در واتساپ",
+    "more": "درباره وبلاگ و نویسنده",
     "msg": "سلام، پس از دیدن وبلاگ FABL به شما پیام می‌دهم.",
     "note": "این وبلاگ را FABL Leadership Academy اداره می‌کند و وب‌سایت رسمی Atomy نیست. هیچ نتیجه یا درآمد شخصی تضمین نمی‌شود."
   },
   "ky": {
-    "nav": "Биз жөнүндө · Байланыш", "box": "Бул макалада эмне бар",
+    "nav": "Биз жөнүндө · Байланыш",
+    "box": "Бул макалада эмне бар",
     "title": "Бул блог жөнүндө",
     "lead": "Дүйнө жүзүндөгү тармактык маркетинг лидерлеринин иш жүзүндө үйрөнгөндөрүн бүгүн эле колдонуп көрө турган макалаларга айландырабыз.",
     "sections": [
-      ["Эмне жөнүндө жазабыз?", "Дүйнөлүк 20 лидердин YouTube'дагы 1963 видеосун темалар боюнча иреттеп, ар бир теманы жөнөкөй тил менен түшүндүрөбүз. Бир эле макаланы 9 тилде окуй аласыз. Макалалардагы сөздөр түшүнүктүү болсун үчүн кайра баяндалган, лидерлердин сөзмө-сөз айткандары эмес."],
-      ["Блогду ким жүргүзөт?", "Мен Semih LEE, Стамбулда жашаган кореймин. Atomy өнүмдөрү менен 2014-жылы таанышып, 7 жыл жөн гана керектөөчү болгом. Азыр Atomy бизнесин жүргүзүп, FABL Leadership Academy'ни жетектейм. Биздин максат — үйрөнгөнүн башкаларга да үйрөтө алган лидерлерди тарбиялоо."],
-      ["Бул блог ким үчүн?", "Бул ишти жасап жүрүп өз жолун издегендер үчүн да, бул эмне экенин билгиси келгендер үчүн да ачык."]
+      [
+        "Эмне жөнүндө жазабыз?",
+        "Дүйнөлүк 20 лидердин YouTube'дагы 1963 видеосун темалар боюнча иреттеп, ар бир теманы жөнөкөй тил менен түшүндүрөбүз. Бир эле макаланы 9 тилде окуй аласыз. Макалалардагы сөздөр түшүнүктүү болсун үчүн кайра баяндалган, лидерлердин сөзмө-сөз айткандары эмес."
+      ],
+      [
+        "Блогду ким жүргүзөт?",
+        "Мен Semih LEE, Стамбулда жашаган кореймин. Atomy өнүмдөрү менен 2014-жылы таанышып, 7 жыл жөн гана керектөөчү болгом. Азыр Atomy бизнесин жүргүзүп, FABL Leadership Academy'ни жетектейм. Биздин максат — үйрөнгөнүн башкаларга да үйрөтө алган лидерлерди тарбиялоо."
+      ],
+      [
+        "Бул блог ким үчүн?",
+        "Бул ишти жасап жүрүп өз жолун издегендер үчүн да, бул эмне экенин билгиси келгендер үчүн да ачык."
+      ]
     ],
     "contact_title": "Сурооңуз барбы?",
     "contact_body": "Макала боюнча суроо болобу же чогуу үйрөнгүңүз келгенин айткан салам болобу, эркин жазыңыз. Биз маалымат беребиз, чечимди өзүңүз кабыл аласыз.",
-    "cta": "WhatsApp аркылуу жазуу", "more": "Блог жана автор жөнүндө",
+    "cta": "WhatsApp аркылуу жазуу",
+    "more": "Блог жана автор жөнүндө",
     "msg": "Саламатсызбы, FABL блогун көрүп жазып жатам.",
     "note": "Бул блогду FABL Leadership Academy жүргүзөт, ал Atomy'нин расмий сайты эмес. Жеке натыйжага же кирешеге кепилдик берилбейт."
+  },
+  "en": {
+    "nav": "About · Contact",
+    "box": "What this post covers",
+    "title": "About this blog",
+    "lead": "We share what network marketing leaders around the world learned in the field — in posts you can put to use today.",
+    "sections": [
+      [
+        "What do you write about?",
+        "We organize 1,963 YouTube videos from 20 global leaders by topic and unpack one topic at a time in plain language. You can read the same posts in 10 languages. Wording in the posts is rephrased to help understanding and is not a verbatim transcript of the leaders' words."
+      ],
+      [
+        "Who runs it?",
+        "I'm Semih LEE, a Korean living in Istanbul. I first met Atomy products in 2014 and spent seven years as a customer; today I build an Atomy business and lead the FABL Leadership Academy. Our goal is to raise leaders who can pass on what they learn to others."
+      ],
+      [
+        "Who is this blog for?",
+        "It's open both to people already in the business looking for a way forward and to anyone curious about what this work is."
+      ]
+    ],
+    "contact_title": "Have a question?",
+    "contact_body": "Questions about a post or a hello saying you'd like to learn together are both welcome. Leave a message anytime. We share information; the decisions are yours.",
+    "cta": "Message on WhatsApp",
+    "more": "About the blog and its author",
+    "msg": "Hello, I'm reaching out after reading the FABL blog.",
+    "note": "This blog is run by FABL Leadership Academy and is not the official site of Atomy headquarters. No individual results or income are guaranteed."
   }
 }
