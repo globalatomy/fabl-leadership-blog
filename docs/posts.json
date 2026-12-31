@@ -2,8 +2,56 @@
   "site": "Fabl Leadership Academy",
   "base_url": "https://blog.atomyfabl.com",
   "generated": "2026-12-31",
-  "count": 100,
+  "count": 120,
   "posts": [
+    {
+      "title": "Hikâyeniz 60 saniyeye sığar — kendi hikâyenizi oluşturmanın 7 adımı",
+      "lang": "tr",
+      "date": "2026-12-31",
+      "topic_id": "7-4",
+      "topic_title": "Kendi Hikâyeni Oluşturmak",
+      "slug": "012-crafting-your-story",
+      "url": "https://blog.atomyfabl.com/tr/012-crafting-your-story/",
+      "summary": "60 saniye içinde 'önce, sonra, en güzel yanı' üç cümle. Arka plan · memnuniyetsizlik · çözüm · beklenti dört parça, para yerine anlam, henüz sonuç olmasa da işe yarayan altı adım ve zayıflığı dürüstçe paylaşmak — 12 liderin öğrettiği kendi hikâyeni oluşturma rehberi.",
+      "tags": [
+        "AğPazarlama",
+        "KendiHikâyen",
+        "KendiniTanıtma",
+        "HikâyeAnlatımı",
+        "İletişim",
+        "Konuşma",
+        "Liderlik",
+        "Ekİş",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/012-crafting-your-story/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Yargılamayın, hepsini yazın — sıcak pazarla ilgili 7 ilke",
+      "lang": "tr",
+      "date": "2026-12-31",
+      "topic_id": "4-1",
+      "topic_title": "Sıcak Pazar",
+      "slug": "011-warm-market-principles",
+      "url": "https://blog.atomyfabl.com/tr/011-warm-market-principles/",
+      "summary": "Sıcak pazar aramakla değil, zaten yanınızdaki isimlerden başlar. Yargılamadan herkesi yazmaktan, yıllar sonra aradığınıza konuyu dürüstçe söylemekten, aileye 'bir kere müşteri ol' demeye kadar — 12 liderin öğrettiği sıcak pazar ilkeleri.",
+      "tags": [
+        "AğPazarlama",
+        "SıcakPazar",
+        "İsimListesi",
+        "PotansiyelMüşteri",
+        "Davet",
+        "İletişim",
+        "Liderlik",
+        "Ekİş",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/011-warm-market-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
     {
       "title": "Ret bir ilgi işaretidir — itirazları karşılamanın 4 ilkesi",
       "lang": "tr",
@@ -49,6 +97,54 @@
       "image": "https://blog.atomyfabl.com/assets/009-realistic-expectations-timeline/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/a4dKWeUEfWQ",
       "reading_minutes": 4
+    },
+    {
+      "title": "เรื่องราวของคุณใช้เวลาแค่ 60 วินาที — 7 ขั้นตอนสร้างเรื่องราวของตัวเอง",
+      "lang": "th",
+      "date": "2026-12-31",
+      "topic_id": "7-4",
+      "topic_title": "การสร้างเรื่องราวของตัวเอง",
+      "slug": "012-crafting-your-story",
+      "url": "https://blog.atomyfabl.com/th/012-crafting-your-story/",
+      "summary": "ใน 60 วินาที: 'เมื่อก่อน — หลังจากนั้น — สิ่งที่ดีที่สุด' สี่ชิ้นส่วน — พื้นหลัง ความไม่พอใจ ทางออก ความหวัง; พูดถึงความหมายแทนตัวเลข; หกขั้นตอนที่ใช้ได้แม้ยังไม่มีผลลัพธ์; และการเล่าความอ่อนแออย่างตรงไปตรงมา — สิ่งที่ผู้นำ 12 คนสอนไว้",
+      "tags": [
+        "การตลาดเครือข่าย",
+        "เรื่องราวของฉัน",
+        "การแนะนำตัว",
+        "การเล่าเรื่อง",
+        "การสื่อสาร",
+        "การพูด",
+        "ภาวะผู้นำ",
+        "งานเสริม",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/012-crafting-your-story/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "อย่าตัดสินใคร — เขียนชื่อทุกคนลงไป: 7 หลักการของตลาดคนรู้จัก",
+      "lang": "th",
+      "date": "2026-12-31",
+      "topic_id": "4-1",
+      "topic_title": "ตลาดคนรู้จัก",
+      "slug": "011-warm-market-principles",
+      "url": "https://blog.atomyfabl.com/th/011-warm-market-principles/",
+      "summary": "ตลาดคนรู้จักไม่ได้เริ่มจากการค้นหา แต่เริ่มจากชื่อของคนที่อยู่ข้าง ๆ เราอยู่แล้ว ตั้งแต่การเขียนทุกคนลงไปโดยไม่ตัดสิน ไปจนถึงการโทรหาคนที่ไม่ได้คุยกันนานอย่างตรงไปตรงมา และการขอให้คนในครอบครัว 'เป็นลูกค้าให้ครั้งเดียว' — หลักการของตลาดคนรู้จักจากผู้นำ 12 คน",
+      "tags": [
+        "การตลาดเครือข่าย",
+        "ตลาดคนรู้จัก",
+        "รายชื่อ",
+        "ผู้มุ่งหวัง",
+        "การชักชวน",
+        "การสื่อสาร",
+        "ภาวะผู้นำ",
+        "งานเสริม",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/011-warm-market-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
     },
     {
       "title": "คำปฏิเสธคือสัญญาณของความสนใจ — 4 หลักการรับมือกับคำปฏิเสธ",
@@ -97,6 +193,54 @@
       "reading_minutes": 5
     },
     {
+      "title": "История укладывается в 60 секунд — семь шагов, чтобы создать свою историю",
+      "lang": "ru",
+      "date": "2026-12-31",
+      "topic_id": "7-4",
+      "topic_title": "Создание своей истории",
+      "slug": "012-crafting-your-story",
+      "url": "https://blog.atomyfabl.com/ru/012-crafting-your-story/",
+      "summary": "За 60 секунд: «раньше — теперь — самое лучшее». Четыре части — опыт, недовольство, решение, надежда; смысл вместо суммы; шесть шагов, которые работают и без результатов; и как честно поделиться слабостью — уроки 12 лидеров о том, как собрать свою историю.",
+      "tags": [
+        "СетевойМаркетинг",
+        "СвояИстория",
+        "Самопрезентация",
+        "Сторителлинг",
+        "Общение",
+        "Выступление",
+        "Лидерство",
+        "Подработка",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/012-crafting-your-story/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Не судите — запишите всех: семь принципов тёплого рынка",
+      "lang": "ru",
+      "date": "2026-12-31",
+      "topic_id": "4-1",
+      "topic_title": "Тёплый рынок",
+      "slug": "011-warm-market-principles",
+      "url": "https://blog.atomyfabl.com/ru/011-warm-market-principles/",
+      "summary": "Тёплый рынок начинается не с поиска, а с имён, которые уже рядом. От «запишите всех, не судя» и честного звонка после долгой паузы до просьбы к семье «побудь моим клиентом всего раз» — принципы тёплого рынка от 12 лидеров.",
+      "tags": [
+        "СетевойМаркетинг",
+        "ТёплыйРынок",
+        "СписокИмён",
+        "ПотенциальныеКлиенты",
+        "Приглашение",
+        "Общение",
+        "Лидерство",
+        "Подработка",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/011-warm-market-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
       "title": "Отказ — знак интереса: четыре принципа работы с возражениями",
       "lang": "ru",
       "date": "2026-12-31",
@@ -140,6 +284,54 @@
       ],
       "image": "https://blog.atomyfabl.com/assets/009-realistic-expectations-timeline/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/jXmMsWh5NTg",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Окуяңыз алтымыш секундага батат — өз окуяңызды түзүүнүн 7 кадамы",
+      "lang": "ky",
+      "date": "2026-12-31",
+      "topic_id": "7-4",
+      "topic_title": "Өз окуяңды түзүү",
+      "slug": "012-crafting-your-story",
+      "url": "https://blog.atomyfabl.com/ky/012-crafting-your-story/",
+      "summary": "Алтымыш секундда: «мурда — андан кийин — эң жакшы жери». Төрт бөлүк — фон, ыраазы эместик, чечим, үмүт; сумманын ордуна маани; жыйынтык болбосо да иштеген алты кадам; жана алсыздыкты чынчыл бөлүшүү — 12 лидер үйрөткөн.",
+      "tags": [
+        "ТармактыкМаркетинг",
+        "ӨзОкуям",
+        "ӨзүмДүТааныштыруу",
+        "ОкуяАйтуу",
+        "ПикирАлышуу",
+        "Сүйлөө",
+        "Лидерлик",
+        "КошумчаИш",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/012-crafting-your-story/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Айыптабай, баарын жазыңыз — жылуу рыноктун 7 принциби",
+      "lang": "ky",
+      "date": "2026-12-31",
+      "topic_id": "4-1",
+      "topic_title": "Жылуу рынок",
+      "slug": "011-warm-market-principles",
+      "url": "https://blog.atomyfabl.com/ky/011-warm-market-principles/",
+      "summary": "Жылуу рынок издеден башталбайт — жаныңыздагы аттардан башталат. Айыптабай баарын жазуудан, көптөн бери сүйлөшпөгөн таанышыңызга чынчыл чалуудан, үй-бүлөгө «бир жолу гана кардар бол» деп суроодон — 12 лидер үйрөткөн жылуу рыноктун принциптери.",
+      "tags": [
+        "ТармактыкМаркетинг",
+        "ЖылууРынок",
+        "АтТизмеси",
+        "ПотенциалдууКардарлар",
+        "Чакыруу",
+        "ПикирАлышуу",
+        "Лидерлик",
+        "КошумчаИш",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/011-warm-market-principles/img-1.webp",
+      "youtube_shorts_url": "",
       "reading_minutes": 5
     },
     {
@@ -189,6 +381,54 @@
       "reading_minutes": 5
     },
     {
+      "title": "내 이야기는 60초면 충분합니다 — 내 이야기 만들기 7가지",
+      "lang": "ko",
+      "date": "2026-12-31",
+      "topic_id": "7-4",
+      "topic_title": "내 이야기 만들기",
+      "slug": "012-crafting-your-story",
+      "url": "https://blog.atomyfabl.com/ko/012-crafting-your-story/",
+      "summary": "60초 안에 '전에는, 그 뒤로는, 가장 좋은 점은' 세 마디로. 배경·불만·해법·기대의 네 조각, 금액 대신 의미, 성과가 없어도 되는 여섯 가지 순서, 그리고 약함을 솔직히 나누는 법까지 — 12명의 리더가 가르친 내 이야기 만들기를 정리했습니다.",
+      "tags": [
+        "네트워크마케팅",
+        "내이야기",
+        "자기소개",
+        "스토리텔링",
+        "커뮤니케이션",
+        "말하기",
+        "리더십",
+        "부업",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/012-crafting-your-story/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "판단하지 말고 모두 적으세요 — 지인 시장을 대하는 원칙 7가지",
+      "lang": "ko",
+      "date": "2026-12-31",
+      "topic_id": "4-1",
+      "topic_title": "지인 시장",
+      "slug": "011-warm-market-principles",
+      "url": "https://blog.atomyfabl.com/ko/011-warm-market-principles/",
+      "summary": "지인 시장은 어디서 찾는 것이 아니라 이미 곁에 있는 명단에서 시작합니다. 판단하지 말고 모두 적기, 오랜만의 연락은 용건부터 솔직하게, 가족·친구에게는 '한 번만 고객이 되어 줘'라고 부탁하기까지 — 12명의 리더가 가르친 지인 시장의 원칙을 정리했습니다.",
+      "tags": [
+        "네트워크마케팅",
+        "지인시장",
+        "명단",
+        "잠재고객",
+        "초대",
+        "소통",
+        "리더십",
+        "부업",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/011-warm-market-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
       "title": "거절은 관심의 신호입니다 — 거절을 대하는 원칙 4가지",
       "lang": "ko",
       "date": "2026-12-31",
@@ -236,6 +476,54 @@
       "reading_minutes": 4
     },
     {
+      "title": "داستان شما در شصت ثانیه جا می‌شود — هفت گام برای ساختن داستان خودتان",
+      "lang": "fa",
+      "date": "2026-12-31",
+      "topic_id": "7-4",
+      "topic_title": "ساختن داستان خودتان",
+      "slug": "012-crafting-your-story",
+      "url": "https://blog.atomyfabl.com/fa/012-crafting-your-story/",
+      "summary": "در شصت ثانیه: «قبلاً — بعد از آن — بهترین نکته‌اش». چهار تکه — پیشینه، نارضایتی، راه‌حل، امید؛ معنا به‌جای مبلغ؛ شش گام که حتی بی‌نتیجه هم کار می‌کند؛ و این‌که ضعف خود را چطور صادقانه بگویید — آنچه ۱۲ رهبر آموختند.",
+      "tags": [
+        "بازاریابی_شبکه‌ای",
+        "داستان_من",
+        "معرفی_خود",
+        "داستان‌گویی",
+        "گفت‌وگو",
+        "سخنرانی",
+        "رهبری",
+        "شغل_جانبی",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/012-crafting-your-story/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "قضاوت نکنید — همه را بنویسید: هفت اصل بازار گرم",
+      "lang": "fa",
+      "date": "2026-12-31",
+      "topic_id": "4-1",
+      "topic_title": "بازار گرم",
+      "slug": "011-warm-market-principles",
+      "url": "https://blog.atomyfabl.com/fa/011-warm-market-principles/",
+      "summary": "بازار گرم با جست‌وجو شروع نمی‌شود؛ با نام‌هایی شروع می‌شود که همین حالا کنار شما هستند. از نوشتن همه بدون قضاوت، تا تماس صادقانه پس از سال‌ها فاصله، تا درخواست از خانواده که «فقط یک بار مشتری من باش» — اصول بازار گرم از نگاه ۱۲ رهبر.",
+      "tags": [
+        "بازاریابی_شبکه‌ای",
+        "بازار_گرم",
+        "فهرست_نام‌ها",
+        "مشتریان_بالقوه",
+        "دعوت",
+        "گفت‌وگو",
+        "رهبری",
+        "شغل_جانبی",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/011-warm-market-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
       "title": "مخالفت نشانه‌ی علاقه است — چهار اصل برخورد با رد شدن",
       "lang": "fa",
       "date": "2026-12-31",
@@ -278,6 +566,54 @@
         "ATOMYfabl"
       ],
       "image": "https://blog.atomyfabl.com/assets/009-realistic-expectations-timeline/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Your Story Fits in 60 Seconds: 7 Steps to Crafting Your Story",
+      "lang": "en",
+      "date": "2026-12-31",
+      "topic_id": "7-4",
+      "topic_title": "Crafting Your Story",
+      "slug": "012-crafting-your-story",
+      "url": "https://blog.atomyfabl.com/en/012-crafting-your-story/",
+      "summary": "In 60 seconds: before, after, and the best part. The four pieces — background, dissatisfaction, solution, hope; meaning instead of money; six steps that work even before you have results; and how to share your weakness honestly — 12 leaders on crafting your story.",
+      "tags": [
+        "NetworkMarketing",
+        "YourStory",
+        "SelfIntroduction",
+        "Storytelling",
+        "Communication",
+        "Speaking",
+        "Leadership",
+        "SideHustle",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/012-crafting-your-story/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Don't Judge — Write Them All Down: 7 Principles of the Warm Market",
+      "lang": "en",
+      "date": "2026-12-31",
+      "topic_id": "4-1",
+      "topic_title": "Warm Market",
+      "slug": "011-warm-market-principles",
+      "url": "https://blog.atomyfabl.com/en/011-warm-market-principles/",
+      "summary": "The warm market doesn't start with searching — it starts with the names already around you. From writing everyone down without judging, to calling old friends honestly and asking family to simply be a customer once: the principles of the warm market as 12 leaders taught them.",
+      "tags": [
+        "NetworkMarketing",
+        "WarmMarket",
+        "NameList",
+        "Prospects",
+        "Invitation",
+        "Communication",
+        "Leadership",
+        "SideHustle",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/011-warm-market-principles/img-1.webp",
       "youtube_shorts_url": "",
       "reading_minutes": 4
     },
@@ -329,6 +665,54 @@
       "reading_minutes": 5
     },
     {
+      "title": "Ihre Geschichte passt in 60 Sekunden — sieben Schritte zur eigenen Geschichte",
+      "lang": "de",
+      "date": "2026-12-31",
+      "topic_id": "7-4",
+      "topic_title": "Die eigene Geschichte gestalten",
+      "slug": "012-crafting-your-story",
+      "url": "https://blog.atomyfabl.com/de/012-crafting-your-story/",
+      "summary": "In 60 Sekunden: „früher — danach — das Beste“. Die vier Teile — Hintergrund, Unzufriedenheit, Lösung, Hoffnung; Bedeutung statt Beträge; sechs Schritte, die auch ohne Ergebnisse wirken; und wie Sie Schwäche ehrlich teilen — die Lehren von 12 Leitern.",
+      "tags": [
+        "NetworkMarketing",
+        "EigeneGeschichte",
+        "Selbstvorstellung",
+        "Storytelling",
+        "Kommunikation",
+        "Reden",
+        "Führung",
+        "Nebenberuf",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/012-crafting-your-story/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Urteilen Sie nicht — schreiben Sie alle auf: sieben Prinzipien für den warmen Markt",
+      "lang": "de",
+      "date": "2026-12-31",
+      "topic_id": "4-1",
+      "topic_title": "Warmer Markt",
+      "slug": "011-warm-market-principles",
+      "url": "https://blog.atomyfabl.com/de/011-warm-market-principles/",
+      "summary": "Der warme Markt beginnt nicht mit Suchen — er beginnt mit den Namen, die längst um Sie sind. Vom Aufschreiben aller Namen ohne Urteil, über den ehrlichen Anruf nach langer Pause, bis zur Bitte an die Familie „Sei einmal mein Kunde“ — die Prinzipien des warmen Markts nach 12 Leitern.",
+      "tags": [
+        "NetworkMarketing",
+        "WarmerMarkt",
+        "Namensliste",
+        "Interessenten",
+        "Einladung",
+        "Kommunikation",
+        "Führung",
+        "Nebenberuf",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/011-warm-market-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
       "title": "Ein Einwand ist ein Zeichen von Interesse — vier Prinzipien im Umgang mit Ablehnung",
       "lang": "de",
       "date": "2026-12-31",
@@ -371,6 +755,54 @@
         "ATOMYfabl"
       ],
       "image": "https://blog.atomyfabl.com/assets/009-realistic-expectations-timeline/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Историята ви се побира в 60 секунди — седем стъпки да създадете своята история",
+      "lang": "bg",
+      "date": "2026-12-31",
+      "topic_id": "7-4",
+      "topic_title": "Създаване на собствената история",
+      "slug": "012-crafting-your-story",
+      "url": "https://blog.atomyfabl.com/bg/012-crafting-your-story/",
+      "summary": "За 60 секунди: „преди, след това, най-хубавото“. Четирите парчета — опит, недоволство, решение, очакване; смисъл вместо суми; шест стъпки, които работят и без резултати; и как да споделите слабостта си честно — уроците на 12 лидери за вашата история.",
+      "tags": [
+        "МрежовМаркетинг",
+        "СвоятаИстория",
+        "Представяне",
+        "Разказване",
+        "Общуване",
+        "Говорене",
+        "Лидерство",
+        "ДопълнителенДоход",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/012-crafting-your-story/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Не съдете, запишете всички — седем принципа за топлия пазар",
+      "lang": "bg",
+      "date": "2026-12-31",
+      "topic_id": "4-1",
+      "topic_title": "Топъл пазар",
+      "slug": "011-warm-market-principles",
+      "url": "https://blog.atomyfabl.com/bg/011-warm-market-principles/",
+      "summary": "Топлият пазар не се търси — той започва с имената, които вече са около вас. От това да запишете всички, без да съдите, през честния разговор след дълга пауза, до молбата към семейството „бъди ми клиент само веднъж“ — принципите на топлия пазар от 12 лидери.",
+      "tags": [
+        "МрежовМаркетинг",
+        "ТопълПазар",
+        "СписъкСИмена",
+        "ПотенциалниКлиенти",
+        "Покана",
+        "Общуване",
+        "Лидерство",
+        "ДопълнителенДоход",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/011-warm-market-principles/img-1.webp",
       "youtube_shorts_url": "",
       "reading_minutes": 5
     },
@@ -419,6 +851,54 @@
       "image": "https://blog.atomyfabl.com/assets/009-realistic-expectations-timeline/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/AuZHhkNRweA",
       "reading_minutes": 5
+    },
+    {
+      "title": "قصتك تكفيها 60 ثانية — سبع خطوات لصناعة قصتك",
+      "lang": "ar",
+      "date": "2026-12-31",
+      "topic_id": "7-4",
+      "topic_title": "صناعة قصتك الخاصة",
+      "slug": "012-crafting-your-story",
+      "url": "https://blog.atomyfabl.com/ar/012-crafting-your-story/",
+      "summary": "في 60 ثانية: «سابقًا — بعد ذلك — وأفضل ما فيه». الأجزاء الأربعة — الخلفية، الاستياء، الحل، الأمل؛ المعنى بدل المبالغ؛ ست خطوات تصلح حتى قبل النتائج؛ وكيف تشارك ضعفك بصدق — ما علّمه 12 قائدًا.",
+      "tags": [
+        "التسويق_الشبكي",
+        "قصتي",
+        "تقديم_الذات",
+        "السرد_القصصي",
+        "التواصل",
+        "التحدث",
+        "القيادة",
+        "العمل_الإضافي",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/012-crafting-your-story/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "لا تحكموا — اكتبوا الأسماء كلها: سبعة مبادئ للسوق الدافئ",
+      "lang": "ar",
+      "date": "2026-12-31",
+      "topic_id": "4-1",
+      "topic_title": "السوق الدافئ",
+      "slug": "011-warm-market-principles",
+      "url": "https://blog.atomyfabl.com/ar/011-warm-market-principles/",
+      "summary": "السوق الدافئ لا يبدأ بالبحث بل بالأسماء الموجودة حولك أصلًا. من كتابة الجميع دون حكم، إلى مكالمة صادقة بعد طول غياب، إلى طلب «كن عميلًا لي مرة واحدة» من العائلة — مبادئ السوق الدافئ كما علّمها 12 قائدًا.",
+      "tags": [
+        "التسويق_الشبكي",
+        "السوق_الدافئ",
+        "قائمة_الأسماء",
+        "العملاء_المحتملون",
+        "الدعوة",
+        "التواصل",
+        "القيادة",
+        "العمل_الإضافي",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/011-warm-market-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
     },
     {
       "title": "الرفض إشارة اهتمام — أربعة مبادئ للتعامل مع الاعتراضات",
