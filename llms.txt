@@ -1,6 +1,6 @@
 # Fabl Leadership Academy
 
-> 20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리하는 9개국어 블로그입니다. 리더십과 네트워크 마케팅을 주제로 한국어·터키어·불가리아어·러시아어·독일어·아랍어·태국어·페르시아어·키르기스어로 발행합니다.
+> 20인의 글로벌 네트워크 마케팅 리더가 남긴 가르침을 매일 한 편의 글로 정리하는 10개국어 블로그입니다. 리더십과 네트워크 마케팅을 주제로 한국어·터키어·불가리아어·러시아어·독일어·아랍어·태국어·페르시아어·키르기스어·영어로 발행합니다.
 
 FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가 아닙니다. 개인별 결과나 수입을 보장하지 않습니다.
 
@@ -15,6 +15,7 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [ไทย (th)](https://blog.atomyfabl.com/th/) — 10 posts
 - [فارسی (fa)](https://blog.atomyfabl.com/fa/) — 10 posts
 - [Кыргызча (ky)](https://blog.atomyfabl.com/ky/) — 10 posts
+- [English (en)](https://blog.atomyfabl.com/en/) — 10 posts
 
 ## About
 
@@ -27,6 +28,7 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [เกี่ยวกับเรา · ติดต่อ (ไทย)](https://blog.atomyfabl.com/th/about/)
 - [درباره ما · تماس (فارسی)](https://blog.atomyfabl.com/fa/about/)
 - [Биз жөнүндө · Байланыш (Кыргызча)](https://blog.atomyfabl.com/ky/about/)
+- [About · Contact (English)](https://blog.atomyfabl.com/en/about/)
 
 ## Posts
 
@@ -146,6 +148,19 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Сатуунун 80%и бешинчи ээрчүүдөн кийин болот — ээрчүүнүн төрт принциби](https://blog.atomyfabl.com/ky/008-follow-up-principles/) — 2026-12-30
 - [Таштап коюунун себеби — убакыт планын билбөө: реалдуу күтүүнүн 4 кадамы](https://blog.atomyfabl.com/ky/009-realistic-expectations-timeline/) — 2026-12-31
 - [Баш тартуу — кызыгуунун белгиси: баш тартууну кабыл алуунун 4 принциби](https://blog.atomyfabl.com/ky/010-handling-objections-principles/) — 2026-12-31
+
+### English (en)
+
+- [Frozen by What Other People Think? Make 'No' Your Goal](https://blog.atomyfabl.com/en/001-fear-and-others-opinions/) — 2026-12-27
+- [How to Make People Come to You Without Chasing — The Art of 'Posture'](https://blog.atomyfabl.com/en/002-posture-no-chasing/) — 2026-12-27
+- [Consistency Was Never Willpower — What 12 Leaders Said About 'Alignment' and the Secret of Bamboo](https://blog.atomyfabl.com/en/003-consistency-and-grit/) — 2026-12-28
+- [If Inviting Feels Hard, Show a 'Trailer' Instead of an Explanation — The Invitation Craft of 11 Leaders](https://blog.atomyfabl.com/en/004-mastering-the-invitation/) — 2026-12-28
+- [How Not to Fall Apart When Disappointment Comes — 4 Steps to Recover Fast from Emotional Ups and Downs](https://blog.atomyfabl.com/en/005-emotional-resilience/) — 2026-12-29
+- [Successful People Hit the Same Numbers Every Day — Daily Method of Operation (DMO) and Power Hour](https://blog.atomyfabl.com/en/006-daily-method-power-hour/) — 2026-12-29
+- [Don't Treat It Like a Hobby — 4 Attitudes That Make You the Founder of Your Own Company](https://blog.atomyfabl.com/en/007-treat-it-like-a-business/) — 2026-12-30
+- [80% of Sales Come After the Fifth Follow-Up — 4 Principles of Follow-Up](https://blog.atomyfabl.com/en/008-follow-up-principles/) — 2026-12-30
+- [People Quit Because They Don't Know the Timeline — Realistic Expectations and the 4-Stage Timeline](https://blog.atomyfabl.com/en/009-realistic-expectations-timeline/) — 2026-12-31
+- [Rejection Is a Signal of Interest — 4 Principles for Handling Rejection](https://blog.atomyfabl.com/en/010-handling-objections-principles/) — 2026-12-31
 
 ## Resources
 
