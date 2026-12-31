@@ -6,16 +6,16 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 
 ## Homepages
 
-- [한국어 (ko)](https://blog.atomyfabl.com/ko/) — 14 posts
-- [Türkçe (tr)](https://blog.atomyfabl.com/tr/) — 14 posts
-- [Български (bg)](https://blog.atomyfabl.com/bg/) — 14 posts
-- [Русский (ru)](https://blog.atomyfabl.com/ru/) — 14 posts
-- [Deutsch (de)](https://blog.atomyfabl.com/de/) — 14 posts
-- [العربية (ar)](https://blog.atomyfabl.com/ar/) — 14 posts
-- [ไทย (th)](https://blog.atomyfabl.com/th/) — 14 posts
-- [فارسی (fa)](https://blog.atomyfabl.com/fa/) — 14 posts
-- [Кыргызча (ky)](https://blog.atomyfabl.com/ky/) — 14 posts
-- [English (en)](https://blog.atomyfabl.com/en/) — 14 posts
+- [한국어 (ko)](https://blog.atomyfabl.com/ko/) — 16 posts
+- [Türkçe (tr)](https://blog.atomyfabl.com/tr/) — 16 posts
+- [Български (bg)](https://blog.atomyfabl.com/bg/) — 16 posts
+- [Русский (ru)](https://blog.atomyfabl.com/ru/) — 16 posts
+- [Deutsch (de)](https://blog.atomyfabl.com/de/) — 16 posts
+- [العربية (ar)](https://blog.atomyfabl.com/ar/) — 16 posts
+- [ไทย (th)](https://blog.atomyfabl.com/th/) — 16 posts
+- [فارسی (fa)](https://blog.atomyfabl.com/fa/) — 16 posts
+- [Кыргызча (ky)](https://blog.atomyfabl.com/ky/) — 16 posts
+- [English (en)](https://blog.atomyfabl.com/en/) — 16 posts
 
 ## About
 
@@ -48,6 +48,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [내 이야기는 60초면 충분합니다 — 내 이야기 만들기 7가지](https://blog.atomyfabl.com/ko/012-crafting-your-story/) — 2026-12-31
 - [그 거절, 이렇게 답합니다 — 자주 나오는 거절별 답 7가지](https://blog.atomyfabl.com/ko/013-common-objections-responses/) — 2027-01-01
 - [회사를 고를 때 1순위는 제품도 보상플랜도 아닙니다 — 회사와 스폰서 고르기 7가지](https://blog.atomyfabl.com/ko/014-choosing-company-and-sponsor/) — 2027-01-01
+- [배우기만 하지 말고 행동하세요 — 배우는 방식 7가지](https://blog.atomyfabl.com/ko/015-how-to-learn-and-grow/) — 2027-01-01
+- [그 자리에서 권하지 않습니다 — 낯선 시장에서 말을 트는 7가지](https://blog.atomyfabl.com/ko/016-cold-market-prospecting/) — 2027-01-01
 
 ### Türkçe (tr)
 
@@ -65,6 +67,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Hikâyeniz 60 saniyeye sığar — kendi hikâyenizi oluşturmanın 7 adımı](https://blog.atomyfabl.com/tr/012-crafting-your-story/) — 2026-12-31
 - [O itirazın cevabı var — sık gelen itirazlara 7 cevap grubu](https://blog.atomyfabl.com/tr/013-common-objections-responses/) — 2027-01-01
 - [Şirket seçerken ilk sırada ürün de plan da değildir — şirket ve sponsor seçmenin 7 kuralı](https://blog.atomyfabl.com/tr/014-choosing-company-and-sponsor/) — 2027-01-01
+- [Sadece öğrenmeyin, harekete geçin — öğrenmenin 7 kuralı](https://blog.atomyfabl.com/tr/015-how-to-learn-and-grow/) — 2027-01-01
+- [Orada teklif etmiyoruz — soğuk pazarda sohbeti açmanın 7 yolu](https://blog.atomyfabl.com/tr/016-cold-market-prospecting/) — 2027-01-01
 
 ### Български (bg)
 
@@ -82,6 +86,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Историята ви се побира в 60 секунди — седем стъпки да създадете своята история](https://blog.atomyfabl.com/bg/012-crafting-your-story/) — 2026-12-31
 - [Онзи отказ има отговор — седем групи отговори на често срещаните възражения](https://blog.atomyfabl.com/bg/013-common-objections-responses/) — 2027-01-01
 - [Когато избирате компания, първото не е нито продуктът, нито планът — седем правила за избор на компания и спонсор](https://blog.atomyfabl.com/bg/014-choosing-company-and-sponsor/) — 2027-01-01
+- [Не само учете — действайте: седем правила как да се учите](https://blog.atomyfabl.com/bg/015-how-to-learn-and-grow/) — 2027-01-01
+- [На място не предлагаме — седем начина да започнете разговор на студения пазар](https://blog.atomyfabl.com/bg/016-cold-market-prospecting/) — 2027-01-01
 
 ### Русский (ru)
 
@@ -99,6 +105,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [История укладывается в 60 секунд — семь шагов, чтобы создать свою историю](https://blog.atomyfabl.com/ru/012-crafting-your-story/) — 2026-12-31
 - [У этого возражения есть ответ — семь групп ответов на частые возражения](https://blog.atomyfabl.com/ru/013-common-objections-responses/) — 2027-01-01
 - [Когда выбираете компанию, на первом месте не продукт и не план — семь правил выбора компании и спонсора](https://blog.atomyfabl.com/ru/014-choosing-company-and-sponsor/) — 2027-01-01
+- [Не только учитесь — действуйте: семь правил о том, как учиться](https://blog.atomyfabl.com/ru/015-how-to-learn-and-grow/) — 2027-01-01
+- [На месте не предлагаем — семь способов завязать разговор на холодном рынке](https://blog.atomyfabl.com/ru/016-cold-market-prospecting/) — 2027-01-01
 
 ### Deutsch (de)
 
@@ -116,6 +124,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Ihre Geschichte passt in 60 Sekunden — sieben Schritte zur eigenen Geschichte](https://blog.atomyfabl.com/de/012-crafting-your-story/) — 2026-12-31
 - [Auf diesen Einwand gibt es eine Antwort — sieben Gruppen von Antworten auf häufige Einwände](https://blog.atomyfabl.com/de/013-common-objections-responses/) — 2027-01-01
 - [Bei der Wahl der Firma stehen weder Produkt noch Plan an erster Stelle — sieben Regeln für Firma und Sponsor](https://blog.atomyfabl.com/de/014-choosing-company-and-sponsor/) — 2027-01-01
+- [Nicht nur lernen — handeln: sieben Regeln für die Art zu lernen](https://blog.atomyfabl.com/de/015-how-to-learn-and-grow/) — 2027-01-01
+- [Vor Ort wird nicht angeboten — sieben Wege, im kalten Markt ein Gespräch zu beginnen](https://blog.atomyfabl.com/de/016-cold-market-prospecting/) — 2027-01-01
 
 ### العربية (ar)
 
@@ -133,6 +143,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [قصتك تكفيها 60 ثانية — سبع خطوات لصناعة قصتك](https://blog.atomyfabl.com/ar/012-crafting-your-story/) — 2026-12-31
 - [لهذا الاعتراض جواب — سبع مجموعات من الردود على الاعتراضات الشائعة](https://blog.atomyfabl.com/ar/013-common-objections-responses/) — 2027-01-01
 - [حين تختار الشركة، المنتج والخطة ليسا في المقدمة — سبع قواعد لاختيار الشركة والراعي](https://blog.atomyfabl.com/ar/014-choosing-company-and-sponsor/) — 2027-01-01
+- [لا تكتفوا بالتعلّم — اتحركوا: سبع قواعد في طريقة التعلّم](https://blog.atomyfabl.com/ar/015-how-to-learn-and-grow/) — 2027-01-01
+- [لا نعرض في المكان — سبع طرق لبدء الحديث في السوق البارد](https://blog.atomyfabl.com/ar/016-cold-market-prospecting/) — 2027-01-01
 
 ### ไทย (th)
 
@@ -150,6 +162,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [เรื่องราวของคุณใช้เวลาแค่ 60 วินาที — 7 ขั้นตอนสร้างเรื่องราวของตัวเอง](https://blog.atomyfabl.com/th/012-crafting-your-story/) — 2026-12-31
 - [คำปฏิเสธนั้นมีคำตอบ — 7 กลุ่มคำตอบสำหรับข้อโต้แย้งที่ได้ยินบ่อย](https://blog.atomyfabl.com/th/013-common-objections-responses/) — 2027-01-01
 - [ตอนเลือกบริษัท อันดับแรกไม่ใช่สินค้าหรือแผนรายได้ — 7 กฎการเลือกบริษัทและผู้สนับสนุน](https://blog.atomyfabl.com/th/014-choosing-company-and-sponsor/) — 2027-01-01
+- [อย่าเรียนรู้อย่างเดียว จงลงมือทำ — 7 กฎของวิธีการเรียนรู้](https://blog.atomyfabl.com/th/015-how-to-learn-and-grow/) — 2027-01-01
+- [ไม่ชวนที่ตรงนั้น — 7 วิธีเปิดบทสนทนาในตลาดคนแปลกหน้า](https://blog.atomyfabl.com/th/016-cold-market-prospecting/) — 2027-01-01
 
 ### فارسی (fa)
 
@@ -167,6 +181,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [داستان شما در شصت ثانیه جا می‌شود — هفت گام برای ساختن داستان خودتان](https://blog.atomyfabl.com/fa/012-crafting-your-story/) — 2026-12-31
 - [آن مخالفت جواب دارد — هفت گروه پاسخ به اعتراض‌های رایج](https://blog.atomyfabl.com/fa/013-common-objections-responses/) — 2027-01-01
 - [وقتی شرکت را انتخاب می‌کنید، اول از همه محصول و پلن نیست — هفت قاعده برای انتخاب شرکت و حامی](https://blog.atomyfabl.com/fa/014-choosing-company-and-sponsor/) — 2027-01-01
+- [فقط یاد نگیرید — عمل کنید: هفت قاعده در شیوهٔ یادگیری](https://blog.atomyfabl.com/fa/015-how-to-learn-and-grow/) — 2027-01-01
+- [آنجا پیشنهاد نمی‌دهیم — هفت راه برای باز کردن گفت‌وگو در بازار سرد](https://blog.atomyfabl.com/fa/016-cold-market-prospecting/) — 2027-01-01
 
 ### Кыргызча (ky)
 
@@ -184,6 +200,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Окуяңыз алтымыш секундага батат — өз окуяңызды түзүүнүн 7 кадамы](https://blog.atomyfabl.com/ky/012-crafting-your-story/) — 2026-12-31
 - [Ал каршылыктын жообу бар — көп кездешүүчү каршылыктарга жети топ жооп](https://blog.atomyfabl.com/ky/013-common-objections-responses/) — 2027-01-01
 - [Компания тандоодо биринчи орунда продукт да, план да эмес — компания жана демөөрчү тандоонун 7 эрежеси](https://blog.atomyfabl.com/ky/014-choosing-company-and-sponsor/) — 2027-01-01
+- [Үйрөнүү менен гана чектелбе — иш кыл: үйрөнүү ыкмасынын 7 эрежеси](https://blog.atomyfabl.com/ky/015-how-to-learn-and-grow/) — 2027-01-01
+- [Ошол жерде сунуштабайбыз — муздак рынокто сүйлөшүүнү баштоонун 7 жолу](https://blog.atomyfabl.com/ky/016-cold-market-prospecting/) — 2027-01-01
 
 ### English (en)
 
@@ -201,6 +219,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Your Story Fits in 60 Seconds: 7 Steps to Crafting Your Story](https://blog.atomyfabl.com/en/012-crafting-your-story/) — 2026-12-31
 - [Here's How You Answer That Objection: 7 Sets of Responses to Common Objections](https://blog.atomyfabl.com/en/013-common-objections-responses/) — 2027-01-01
 - [When You Choose a Company, Product and Plan Come Second: 7 Rules for Choosing a Company and a Sponsor](https://blog.atomyfabl.com/en/014-choosing-company-and-sponsor/) — 2027-01-01
+- [Don't Just Learn — Act: 7 Rules for How to Learn](https://blog.atomyfabl.com/en/015-how-to-learn-and-grow/) — 2027-01-01
+- [You Don't Pitch on the Spot: 7 Ways to Start a Conversation in the Cold Market](https://blog.atomyfabl.com/en/016-cold-market-prospecting/) — 2027-01-01
 
 ## Resources
 
