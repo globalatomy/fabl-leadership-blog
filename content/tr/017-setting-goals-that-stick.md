@@ -6,7 +6,7 @@ topic_title: "Hedef Belirlemek"
 slug: "017-setting-goals-that-stick"
 summary: "Hedefi SMART biçiminde yazıp asgari, gerçekçi ve hayal olmak üzere üç düzeye ayırmak; her alan için hedef, neden, ilke ve planı ayrı yazmak; beş yıllık hedefi 90 güne ve günlük tek bir eyleme bölmek; gerekli sayıları geriye doğru hesaplamak; hedefle faaliyeti dengelemek — 8 liderin öğrettiği hedef belirleme."
 tags: [AğPazarlama, HedefBelirleme, Hedefler, SMART, 90Gün, GünlükAlışkanlık, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/Dy_Ga4BXNs8"
 lang: tr
 ---
 

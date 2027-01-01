@@ -6,7 +6,7 @@ topic_title: "Soru Sormak ve Dinlemek"
 slug: "018-asking-questions-and-listening"
 summary: "Açık soruyla gerçek nedeni bulup sorduktan sonra sessizliği bozmamak; doktor gibi iyice teşhis edip sonra reçete yazmak; iç sesi durdurup karşınızdakine kalmak; senaryosuz içten merak etmek; üç soruyu sırayla sormak; motivasyon tipini ve konuşma alışkanlığını okumak — 8 liderin öğrettiği soru sorma ve dinleme."
 tags: [AğPazarlama, SoruSorma, Dinleme, Sohbet, İletişim, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/2G_fYHqTuR8"
 lang: tr
 ---
 
