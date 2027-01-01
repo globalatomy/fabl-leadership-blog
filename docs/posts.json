@@ -2,8 +2,54 @@
   "site": "Fabl Leadership Academy",
   "base_url": "https://blog.atomyfabl.com",
   "generated": "2027-01-01",
-  "count": 180,
+  "count": 200,
   "posts": [
+    {
+      "title": "Kayıttan sonraki ilk 48 saat belirleyicidir — Yeni ortaklar için hızlı başlangıcın 7 adımı",
+      "lang": "tr",
+      "date": "2027-01-01",
+      "topic_id": "12-2",
+      "topic_title": "Yeni Ortaklara Hızlı Başlangıç",
+      "slug": "020-fast-start-new-partners",
+      "url": "https://blog.atomyfabl.com/tr/020-fast-start-new-partners/",
+      "summary": "Kayıttan hemen sonra, heyecan tazeyken ilk randevuyu alıp ilk eylemi yaptırmak; 24–48 saat içinde ilk hedefi ve ilk randevuyu belirlemek; bir başlangıç sırası izlemek; yeni gelene önce yalnızca üç şey vermek; ilk 30 ve 90 günün haritasını çizmek; ilk primi ve ilk sonucu en erken aldırıp hemen takdir etmek; yeni doğan gibi kucakta öğretip cevabı kendi kancalamasına bırakmak — 14 liderin öğrettiği yeni ortak hızlı başlangıcı.",
+      "tags": [
+        "AğPazarlama",
+        "YeniOrtak",
+        "HızlıBaşlangıç",
+        "Oryantasyon",
+        "EkipKurma",
+        "Liderlik",
+        "Ekİş",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/020-fast-start-new-partners/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "İşe yarayan değil, çoğaltılabilen şeyi yapın — Çoğaltmanın 7 ilkesi",
+      "lang": "tr",
+      "date": "2027-01-01",
+      "topic_id": "12-1",
+      "topic_title": "Çoğaltma İlkeleri",
+      "slug": "019-duplication-principles",
+      "url": "https://blog.atomyfabl.com/tr/019-duplication-principles/",
+      "summary": "Yalnızca size işe yarayanı değil, çoğaltılabileni yapmak; yedi yaşındaki bir çocuğun bile yapabileceği kadar basit tutmak; önce ben çalışırım ve herkes aynı sistemi kullanır; öğretilmez, bulaşır; küçük görev ve teslim tarihleriyle gerçekten yapacak kişiyi hızla bulmak; davet → anlatım → kayıt → eğitim döngüsünü yinelemek; değerlendirmeyi kayıt sayısıyla değil derinlikle (çoğaltmayla) yapmak — 11 liderin öğrettiği çoğaltma ilkeleri.",
+      "tags": [
+        "AğPazarlama",
+        "Çoğaltma",
+        "Sistem",
+        "EkipKurma",
+        "YeniİşOrtağı",
+        "Liderlik",
+        "Ekİş",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/019-duplication-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
     {
       "title": "Soru sorduktan sonra sessizliği bozmayın — soru sormanın ve dinlemenin 7 becerisi",
       "lang": "tr",
@@ -145,6 +191,52 @@
       ],
       "image": "https://blog.atomyfabl.com/assets/013-common-objections-responses/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/GylP6VS15tI",
+      "reading_minutes": 5
+    },
+    {
+      "title": "48 ชั่วโมงแรกหลังสมัครคือช่วงชี้ขาด — 7 ขั้นตอนเริ่มต้นเร็วสำหรับสมาชิกใหม่",
+      "lang": "th",
+      "date": "2027-01-01",
+      "topic_id": "12-2",
+      "topic_title": "การเริ่มต้นเร็วสำหรับสมาชิกใหม่",
+      "slug": "020-fast-start-new-partners",
+      "url": "https://blog.atomyfabl.com/th/020-fast-start-new-partners/",
+      "summary": "ทันทีหลังสมัคร ใช้ความกระตือรือร้นที่มีอยู่ให้กำหนดนัดและลงมือทำก่อน ภายใน 24–48 ชั่วโมงกำหนดเป้าหมายแรกและนัดแรก ยึดลำดับการเริ่มต้น ให้คนใหม่แค่สามอย่างก่อน วาดแผนที่ 30 วันและ 90 วันแรก ทำให้ได้ค่าคอมมิชชันแรกและผลงานแรกเร็วที่สุดแล้วชื่นชมทันที อุ้มไว้เหมือนทารกแรกเกิดแต่ให้เขาตกปลาคำตอบเอง — การเริ่มต้นเร็วสำหรับสมาชิกใหม่จากผู้นำ 14 คน",
+      "tags": [
+        "การตลาดเครือข่าย",
+        "สมาชิกใหม่",
+        "การเริ่มต้นเร็ว",
+        "ปฐมนิเทศ",
+        "การสร้างทีม",
+        "ภาวะผู้นำ",
+        "งานเสริม",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/020-fast-start-new-partners/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "ทำสิ่งที่ถ่ายทอดซ้ำได้ ไม่ใช่แค่สิ่งที่ได้ผลกับคุณคนเดียว — 7 หลักการของการทำซ้ำ",
+      "lang": "th",
+      "date": "2027-01-01",
+      "topic_id": "12-1",
+      "topic_title": "หลักการของการทำซ้ำ",
+      "slug": "019-duplication-principles",
+      "url": "https://blog.atomyfabl.com/th/019-duplication-principles/",
+      "summary": "ทำสิ่งที่ถ่ายทอดซ้ำได้ ไม่ใช่แค่สิ่งที่ได้ผลกับคุณคนเดียว ทำให้ง่ายพอที่เด็กเจ็ดขวบก็ทำได้ ฉันลงมือก่อนและทุกคนใช้ระบบเดียวกัน การทำซ้ำไม่ได้สอน แต่ซึมซับผ่านการทำด้วยกัน หาคนที่ลงมือจริงให้เจอเร็วด้วยงานเล็ก ๆ และกำหนดส่ง ทำซ้ำขั้นตอน เชิญ → อธิบาย → สมัคร → อบรม และวัดผลที่ความลึก ไม่ใช่จำนวนคนที่ชวนมา — สิ่งที่ผู้นำ 11 คนสอนไว้",
+      "tags": [
+        "การตลาดเครือข่าย",
+        "การทำซ้ำ",
+        "ระบบ",
+        "การสร้างทีม",
+        "สมาชิกใหม่",
+        "ภาวะผู้นำ",
+        "งานเสริม",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/019-duplication-principles/img-1.webp",
+      "youtube_shorts_url": "",
       "reading_minutes": 5
     },
     {
@@ -291,6 +383,52 @@
       "reading_minutes": 6
     },
     {
+      "title": "Первые 48 часов после регистрации решают — 7 шагов быстрого старта нового партнёра",
+      "lang": "ru",
+      "date": "2027-01-01",
+      "topic_id": "12-2",
+      "topic_title": "Быстрый старт для новых партнёров",
+      "slug": "020-fast-start-new-partners",
+      "url": "https://blog.atomyfabl.com/ru/020-fast-start-new-partners/",
+      "summary": "Сразу после регистрации, пока энтузиазм свеж, назначить первую встречу и дать первое действие; за 24–48 часов определить первую цель и первую встречу; держаться порядка старта; новичку поначалу дать только три вещи; нарисовать карту первых 30 и 90 дней; помочь получить первую комиссию и первый результат как можно раньше и сразу признать; носить как новорождённого, но давать самому выловить ответ — быстрый старт для новых партнёров от 14 лидеров.",
+      "tags": [
+        "СетевойМаркетинг",
+        "НовыйПартнёр",
+        "БыстрыйСтарт",
+        "Адаптация",
+        "Команда",
+        "Лидерство",
+        "Подработка",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/020-fast-start-new-partners/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Делайте не то, что работает, а то, что дуплицируется — 7 принципов дупликации",
+      "lang": "ru",
+      "date": "2027-01-01",
+      "topic_id": "12-1",
+      "topic_title": "Принципы дупликации",
+      "slug": "019-duplication-principles",
+      "url": "https://blog.atomyfabl.com/ru/019-duplication-principles/",
+      "summary": "Делать то, что дуплицируется, а не только то, что работает у вас; сделать так просто, как сможет и семилетний; я работаю первым, и все пользуются одной системой; это не преподаётся, а передаётся; быстро находить тех, кто действительно будет делать, через маленькие задачи и сроки; повторять цепочку приглашение → презентация → регистрация → обучение; оценивать по глубине, а не по числу приглашённых — принципы дупликации от 11 лидеров.",
+      "tags": [
+        "СетевойМаркетинг",
+        "Дупликация",
+        "Система",
+        "Команда",
+        "НовыйПартнёр",
+        "Лидерство",
+        "Подработка",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/019-duplication-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
       "title": "Спросили — держите паузу: 7 навыков вопросов и умения слушать",
       "lang": "ru",
       "date": "2027-01-01",
@@ -431,6 +569,52 @@
       ],
       "image": "https://blog.atomyfabl.com/assets/013-common-objections-responses/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/sv-i3xhP9G4",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Катталгандан кийинки алгачкы 48 саат чечүүчү — жаңы өнөктөштүн тез башташынын 7 кадамы",
+      "lang": "ky",
+      "date": "2027-01-01",
+      "topic_id": "12-2",
+      "topic_title": "Жаңы өнөктөштөр үчүн тез баштоо",
+      "slug": "020-fast-start-new-partners",
+      "url": "https://blog.atomyfabl.com/ky/020-fast-start-new-partners/",
+      "summary": "Катталгандан кийин дароо, шыктануу муздай электе жолугушууну белгилеп, биринчи аракетти жасатыңыз; 24–48 сааттын ичинде биринчи максат менен биринчи жолугушууну белгилеңиз; баштоо тартибин карманыңыз; жаңы келгенге алгач үч нерсени эле бериңиз; алгачкы 30 жана 90 күндүн картасын түшүрүңүз; биринчи сыйлык менен биринчи жыйынтыкты эрте алдырып, дароо таанып-баалаңыз; жаңы төрөлгөн баладай кучактап үйрөтүп, бирок жоопту өзү илип алышына калтырыңыз — 14 лидер үйрөткөн жаңы өнөктөштүн тез башташы.",
+      "tags": [
+        "ТармактыкМаркетинг",
+        "ЖаңыӨнөктөш",
+        "ТезБаштоо",
+        "Үйрөтүү",
+        "КомандаТүзүү",
+        "Лидерлик",
+        "КошумчаИш",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/020-fast-start-new-partners/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Жүрүп жаткан нерсе эмес, көбөйтүлүп жаткан нерсе — көбөйтүүнүн 7 принциби",
+      "lang": "ky",
+      "date": "2027-01-01",
+      "topic_id": "12-1",
+      "topic_title": "Көбөйтүү принциптери",
+      "slug": "019-duplication-principles",
+      "url": "https://blog.atomyfabl.com/ky/019-duplication-principles/",
+      "summary": "Сизге гана жүрүп жатканды эмес, көбөйтүлүп жатканды кылыңыз; жети жашар бала да кыла алгандай жөнөкөйлөштүрүңүз; мен мурун иштеймин жана баары бир эле системаны колдонот; көбөйтүү үйрөтүлбөйт, жугат; кичине тапшырма жана мөөнөт менен чындап аткара турган адамды тез табыңыз; чакыруу → түшүндүрүү → каттоо → окутуу цикли кайталанат; баалоо жалдагандардын саны менен эмес, тереңдик менен — 11 лидер үйрөткөндөр.",
+      "tags": [
+        "ТармактыкМаркетинг",
+        "Көбөйтүү",
+        "Система",
+        "КомандаТүзүү",
+        "ЖаңыӨнөктөш",
+        "Лидерлик",
+        "КошумчаИш",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/019-duplication-principles/img-1.webp",
+      "youtube_shorts_url": "",
       "reading_minutes": 5
     },
     {
@@ -577,6 +761,52 @@
       "reading_minutes": 5
     },
     {
+      "title": "가입 직후 48시간이 승부처입니다 — 신규 사업자 빠른 출발 7가지",
+      "lang": "ko",
+      "date": "2027-01-01",
+      "topic_id": "12-2",
+      "topic_title": "신규 사업자 빠른 출발",
+      "slug": "020-fast-start-new-partners",
+      "url": "https://blog.atomyfabl.com/ko/020-fast-start-new-partners/",
+      "summary": "가입 직후 열기가 식기 전에 바로 첫 행동을 시키기, 24~48시간 안에 첫 목표와 첫 약속 정하기, 출발 순서 지켜 주기, 신입에게는 세 가지만 먼저 주기, 첫 30일과 첫 90일의 지도 그려 주기, 첫 수당과 첫 성과를 가장 빨리 받게 하고 바로 인정하기, 갓난아기처럼 안고 가르치되 스스로 낚게 하기 — 14명의 리더가 가르친 신규 사업자 빠른 출발을 정리했습니다.",
+      "tags": [
+        "네트워크마케팅",
+        "신규사업자",
+        "빠른출발",
+        "온보딩",
+        "팀빌딩",
+        "리더십",
+        "부업",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/020-fast-start-new-partners/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "통하는 것이 아니라 복제되는 것을 하세요 — 복제의 원리 7가지",
+      "lang": "ko",
+      "date": "2027-01-01",
+      "topic_id": "12-1",
+      "topic_title": "복제의 원리",
+      "slug": "019-duplication-principles",
+      "url": "https://blog.atomyfabl.com/ko/019-duplication-principles/",
+      "summary": "영업 실력이 아니라 복제되는 것을 하기, 일곱 살도 할 만큼 단순한 표준 시스템, 내가 먼저 일하고 모두가 같은 시스템 쓰기, 가르치지 말고 옮게 하기, 작은 과제와 마감으로 할 사람을 빨리 찾기, 초대→설명→등록→교육의 반복, 모집 수가 아닌 깊이로 평가하기 — 11명의 리더가 가르친 복제의 원리를 정리했습니다.",
+      "tags": [
+        "네트워크마케팅",
+        "복제",
+        "시스템",
+        "팀빌딩",
+        "신규사업자",
+        "리더십",
+        "부업",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/019-duplication-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
       "title": "묻고 나면 침묵을 지킵니다 — 질문과 경청의 7가지 기술",
       "lang": "ko",
       "date": "2027-01-01",
@@ -718,6 +948,52 @@
       "image": "https://blog.atomyfabl.com/assets/013-common-objections-responses/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/89GcD1LHERE",
       "reading_minutes": 5
+    },
+    {
+      "title": "۴۸ ساعت نخست پس از ثبت‌نام، نقطهٔ سرنوشت است — ۷ گام شروع سریع برای همکار جدید",
+      "lang": "fa",
+      "date": "2027-01-01",
+      "topic_id": "12-2",
+      "topic_title": "شروع سریع برای همکاران جدید",
+      "slug": "020-fast-start-new-partners",
+      "url": "https://blog.atomyfabl.com/fa/020-fast-start-new-partners/",
+      "summary": "بی‌درنگ پس از ثبت‌نام، تا شوق تازه است قرار بگذارید و نخستین اقدام را انجام دهد؛ در ۲۴ تا ۴۸ ساعت هدف اول و قرار اول را تعیین کنید؛ ترتیب شروع را رعایت کنید؛ به تازه‌وارد ابتدا فقط سه چیز بدهید؛ نقشهٔ ۳۰ روز و ۹۰ روز اول را بکشید؛ نخستین پورسانت و نخستین نتیجه را هرچه زودتر رقم بزنید و همان‌جا قدردانی کنید؛ مثل نوزاد در آغوش بگیرید اما بگذارید خودش جواب را قلاب کند — شروع سریع برای همکار جدید از زبان ۱۴ رهبر.",
+      "tags": [
+        "بازاریابی_شبکه‌ای",
+        "همکار_جدید",
+        "شروع_سریع",
+        "آشناسازی",
+        "تیم‌سازی",
+        "رهبری",
+        "شغل_جانبی",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/020-fast-start-new-partners/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "آنچه تکثیر می‌شود را انجام دهید، نه فقط آنچه برایتان کار می‌کند — ۷ اصل تکثیر",
+      "lang": "fa",
+      "date": "2027-01-01",
+      "topic_id": "12-1",
+      "topic_title": "اصول تکثیر",
+      "slug": "019-duplication-principles",
+      "url": "https://blog.atomyfabl.com/fa/019-duplication-principles/",
+      "summary": "آنچه تکثیر می‌شود را انجام دهید نه فقط آنچه برای شما کار می‌کند؛ آن را ساده کنید تا کودک هفت‌ساله هم بتواند؛ من اول کار می‌کنم و همه از یک سیستم استفاده می‌کنند؛ تکثیر آموزش داده نمی‌شود بلکه سرایت می‌کند؛ با تکلیف‌های کوچک و مهلت، سریع کسی را که واقعاً انجام می‌دهد پیدا کنید؛ چرخهٔ دعوت ← معرفی ← ثبت‌نام ← آموزش را تکرار کنید؛ و ارزیابی را با عمق بسنجید نه با تعداد — آنچه ۱۱ رهبر آموخته‌اند.",
+      "tags": [
+        "بازاریابی_شبکه‌ای",
+        "تکثیر",
+        "سیستم",
+        "تیم‌سازی",
+        "همکار_جدید",
+        "رهبری",
+        "شغل_جانبی",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/019-duplication-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
     },
     {
       "title": "بپرسید و پس از آن سکوت را نشکنید — هفت مهارت پرسیدن و گوش دادن",
@@ -863,6 +1139,52 @@
       "reading_minutes": 5
     },
     {
+      "title": "The First 48 Hours Decide: 7 Fast-Start Moves for New Partners",
+      "lang": "en",
+      "date": "2027-01-01",
+      "topic_id": "12-2",
+      "topic_title": "A Fast Start for New Partners",
+      "slug": "020-fast-start-new-partners",
+      "url": "https://blog.atomyfabl.com/en/020-fast-start-new-partners/",
+      "summary": "Strike while the warmth is fresh and get the first action done right after sign-up; set the first goal and first appointment within 24–48 hours; follow a start sequence; give a newcomer only three things first; draw the first 30 and 90 days; let them earn the first bonus and first result as early as possible and recognize it at once; hold them like a newborn but let them catch the answer — 14 leaders on the fast start for new partners.",
+      "tags": [
+        "NetworkMarketing",
+        "NewPartners",
+        "FastStart",
+        "Onboarding",
+        "TeamBuilding",
+        "Leadership",
+        "SideHustle",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/020-fast-start-new-partners/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Do What Duplicates, Not Just What Works: 7 Principles of Duplication",
+      "lang": "en",
+      "date": "2027-01-01",
+      "topic_id": "12-1",
+      "topic_title": "Principles of Duplication",
+      "slug": "019-duplication-principles",
+      "url": "https://blog.atomyfabl.com/en/019-duplication-principles/",
+      "summary": "Do what duplicates rather than what only works for you; keep it as simple as a seven-year-old can do; work first and have everyone use the same system; it is caught, not taught; find the people who will do it with small tasks and deadlines; repeat invite → present → sign up → train; and measure depth, not headcount — 11 leaders on the principles of duplication.",
+      "tags": [
+        "NetworkMarketing",
+        "Duplication",
+        "Systems",
+        "TeamBuilding",
+        "NewPartners",
+        "Leadership",
+        "SideHustle",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/019-duplication-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
       "title": "After You Ask, Keep the Silence: 7 Skills of Asking Questions and Listening",
       "lang": "en",
       "date": "2027-01-01",
@@ -1002,6 +1324,52 @@
         "ATOMYfabl"
       ],
       "image": "https://blog.atomyfabl.com/assets/013-common-objections-responses/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Die ersten 48 Stunden nach der Anmeldung entscheiden — 7 Schritte für einen schnellen Start neuer Partner",
+      "lang": "de",
+      "date": "2027-01-01",
+      "topic_id": "12-2",
+      "topic_title": "Schnellstart für neue Partner",
+      "slug": "020-fast-start-new-partners",
+      "url": "https://blog.atomyfabl.com/de/020-fast-start-new-partners/",
+      "summary": "Direkt nach der Anmeldung, solange die Begeisterung frisch ist, den ersten Termin setzen und die erste Handlung tun lassen; in 24–48 Stunden erstes Ziel und ersten Termin festlegen; einer Startreihenfolge folgen; dem Neuen zuerst nur drei Dinge geben; die ersten 30 und 90 Tage aufzeichnen; erste Provision und ersten Erfolg so früh wie möglich kommen lassen und sofort anerkennen; wie ein Neugeborenes tragen, aber selbst nach dem Antwortangeln lassen — der Schnellstart für neue Partner von 14 Leitern.",
+      "tags": [
+        "NetworkMarketing",
+        "NeuePartner",
+        "Schnellstart",
+        "Onboarding",
+        "Teambuilding",
+        "Leadership",
+        "Nebenjob",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/020-fast-start-new-partners/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Tu, was sich dupliziert, nicht nur, was funktioniert — 7 Prinzipien der Duplizierung",
+      "lang": "de",
+      "date": "2027-01-01",
+      "topic_id": "12-1",
+      "topic_title": "Prinzipien der Duplizierung",
+      "slug": "019-duplication-principles",
+      "url": "https://blog.atomyfabl.com/de/019-duplication-principles/",
+      "summary": "Tu, was sich dupliziert, statt nur, was dir gelingt; mach es so einfach, dass es ein Siebenjähriger kann; ich arbeite zuerst, und alle nutzen dasselbe System; es wird nicht gelehrt, sondern färbt ab; finde mit kleinen Aufgaben und Fristen schnell die, die es wirklich tun; wiederhole Einladung → Präsentation → Anmeldung → Schulung; und miss Tiefe statt Rekrutierungszahl — 7 Prinzipien der Duplizierung von 11 Leitern.",
+      "tags": [
+        "NetworkMarketing",
+        "Duplizierung",
+        "System",
+        "Teambuilding",
+        "NeuePartner",
+        "Leadership",
+        "Nebenjob",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/019-duplication-principles/img-1.webp",
       "youtube_shorts_url": "",
       "reading_minutes": 5
     },
@@ -1149,6 +1517,52 @@
       "reading_minutes": 6
     },
     {
+      "title": "Първите 48 часа след записването решават — 7 стъпки за бърз старт на новия партньор",
+      "lang": "bg",
+      "date": "2027-01-01",
+      "topic_id": "12-2",
+      "topic_title": "Бърз старт за нови партньори",
+      "slug": "020-fast-start-new-partners",
+      "url": "https://blog.atomyfabl.com/bg/020-fast-start-new-partners/",
+      "summary": "Веднага след записването, докато ентусиазмът е свеж, да уговорите първата среща и да го накарате да направи първото действие; в 24–48 часа да определите първата цел и първата среща; да следвате реда за старт; на новака първо да дадете само три неща; да начертаете първите 30 и 90 дни; да му помогнете да получи първата комисиона и първия резултат колкото е възможно по-рано и веднага да го признаете; да го носите като новородено, но сам да си хваща отговора — бързият старт за нови партньори от 14 лидери.",
+      "tags": [
+        "МрежовМаркетинг",
+        "НовПартньор",
+        "БързСтарт",
+        "Въвеждане",
+        "ИзгражданеНаЕкип",
+        "Лидерство",
+        "ДопълнителнаРабота",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/020-fast-start-new-partners/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Правете това, което се възпроизвежда, а не онова, което просто работи — 7 принципа на дупликацията",
+      "lang": "bg",
+      "date": "2027-01-01",
+      "topic_id": "12-1",
+      "topic_title": "Принципи на дупликацията",
+      "slug": "019-duplication-principles",
+      "url": "https://blog.atomyfabl.com/bg/019-duplication-principles/",
+      "summary": "Да правите това, което се възпроизвежда, а не само това, което работи при вас; просто колкото и седемгодишно дете да го може; аз работя пръв и всички използват една и съща система; възпроизвеждането се попива, а не се преподава; с малки задачи и срокове бързо да намерите кой наистина ще го направи; повторението покана → представяне → записване → обучение; да оценявате по дълбочина, а не по брой записани — принципите на дупликацията от 11 лидери.",
+      "tags": [
+        "МрежовМаркетинг",
+        "Дупликация",
+        "Система",
+        "ИзгражданеНаЕкип",
+        "НовПартньор",
+        "Лидерство",
+        "ДопълнителнаРабота",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/019-duplication-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
       "title": "След като попитате, запазете тишината — 7 умения за въпроси и слушане",
       "lang": "bg",
       "date": "2027-01-01",
@@ -1290,6 +1704,52 @@
       "image": "https://blog.atomyfabl.com/assets/013-common-objections-responses/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/BUxtrUTHKjo",
       "reading_minutes": 5
+    },
+    {
+      "title": "أول 48 ساعة بعد التسجيل هي الفاصلة — سبع خطوات لانطلاقة سريعة للشريك الجديد",
+      "lang": "ar",
+      "date": "2027-01-01",
+      "topic_id": "12-2",
+      "topic_title": "انطلاقة سريعة للشركاء الجدد",
+      "slug": "020-fast-start-new-partners",
+      "url": "https://blog.atomyfabl.com/ar/020-fast-start-new-partners/",
+      "summary": "فور التسجيل، وقبل أن تبرد الحماسة، حدّد الموعد فورًا واجعله ينفّذ أول خطوة؛ وفي 24–48 ساعة حدّد الهدف الأول والموعد الأول؛ والتزم بترتيب البداية؛ وأعطِ الجديد في البداية ثلاث أشياء فقط؛ وارسم خريطة أول 30 يومًا و90 يومًا؛ واجعل أول عمولة وأول نتيجة تأتيان بأسرع ما يمكن وقدّرهما فورًا؛ واحمله كالمولود لكن دعه ينتزع الجواب بنفسه — الانطلاقة السريعة للشريك الجديد كما علّمها 14 قائدًا.",
+      "tags": [
+        "التسويق_الشبكي",
+        "الشريك_الجديد",
+        "الانطلاقة_السريعة",
+        "التهيئة",
+        "بناء_الفريق",
+        "القيادة",
+        "العمل_الإضافي",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/020-fast-start-new-partners/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "افعل ما يُستنسخ لا ما ينجح معك وحدك — سبعة مبادئ للاستنساخ",
+      "lang": "ar",
+      "date": "2027-01-01",
+      "topic_id": "12-1",
+      "topic_title": "مبادئ الاستنساخ",
+      "slug": "019-duplication-principles",
+      "url": "https://blog.atomyfabl.com/ar/019-duplication-principles/",
+      "summary": "أن تفعل ما يُستنسخ لا ما ينجح معك وحدك؛ وأن تجعله بسيطًا يستطيع طفل في السابعة أن يفعله؛ وأنا أعمل أولًا والجميع يستخدمون النظام نفسه؛ فالاستنساخ يُنتقل بالعدوى لا بالتعليم؛ والاستنساخ ليس تحريك الجميع بل العثور السريع على من سيفعله بمهام صغيرة ومواعيد نهائية؛ وتكرار: دعوة ← شرح ← تسجيل ← تدريب؛ والتقييم بالعمق لا بعدد المسجَّلين — ما علّمه 11 قائدًا عن مبادئ الاستنساخ.",
+      "tags": [
+        "التسويق_الشبكي",
+        "الاستنساخ",
+        "النظام",
+        "بناء_الفريق",
+        "الشريك_الجديد",
+        "القيادة",
+        "العمل_الإضافي",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/019-duplication-principles/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
     },
     {
       "title": "بعد أن تسأل، لا تكسر الصمت — سبع مهارات في السؤال والإنصات",
