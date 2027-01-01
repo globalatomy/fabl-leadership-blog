@@ -2,8 +2,55 @@
   "site": "Fabl Leadership Academy",
   "base_url": "https://blog.atomyfabl.com",
   "generated": "2027-01-01",
-  "count": 160,
+  "count": 180,
   "posts": [
+    {
+      "title": "Soru sorduktan sonra sessizliği bozmayın — soru sormanın ve dinlemenin 7 becerisi",
+      "lang": "tr",
+      "date": "2027-01-01",
+      "topic_id": "5-3",
+      "topic_title": "Soru Sormak ve Dinlemek",
+      "slug": "018-asking-questions-and-listening",
+      "url": "https://blog.atomyfabl.com/tr/018-asking-questions-and-listening/",
+      "summary": "Açık soruyla gerçek nedeni bulup sorduktan sonra sessizliği bozmamak; doktor gibi iyice teşhis edip sonra reçete yazmak; iç sesi durdurup karşınızdakine kalmak; senaryosuz içten merak etmek; üç soruyu sırayla sormak; motivasyon tipini ve konuşma alışkanlığını okumak — 8 liderin öğrettiği soru sorma ve dinleme.",
+      "tags": [
+        "AğPazarlama",
+        "SoruSorma",
+        "Dinleme",
+        "Sohbet",
+        "İletişim",
+        "Liderlik",
+        "Ekİş",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/018-asking-questions-and-listening/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Hedefler yazıldığı an değil, her gün atılan adımla tutulur — hedef belirlemenin 7 kuralı",
+      "lang": "tr",
+      "date": "2027-01-01",
+      "topic_id": "3-1",
+      "topic_title": "Hedef Belirlemek",
+      "slug": "017-setting-goals-that-stick",
+      "url": "https://blog.atomyfabl.com/tr/017-setting-goals-that-stick/",
+      "summary": "Hedefi SMART biçiminde yazıp asgari, gerçekçi ve hayal olmak üzere üç düzeye ayırmak; her alan için hedef, neden, ilke ve planı ayrı yazmak; beş yıllık hedefi 90 güne ve günlük tek bir eyleme bölmek; gerekli sayıları geriye doğru hesaplamak; hedefle faaliyeti dengelemek — 8 liderin öğrettiği hedef belirleme.",
+      "tags": [
+        "AğPazarlama",
+        "HedefBelirleme",
+        "Hedefler",
+        "SMART",
+        "90Gün",
+        "GünlükAlışkanlık",
+        "Liderlik",
+        "Ekİş",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/017-setting-goals-that-stick/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
     {
       "title": "Orada teklif etmiyoruz — soğuk pazarda sohbeti açmanın 7 yolu",
       "lang": "tr",
@@ -98,6 +145,53 @@
       ],
       "image": "https://blog.atomyfabl.com/assets/013-common-objections-responses/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/GylP6VS15tI",
+      "reading_minutes": 5
+    },
+    {
+      "title": "ถามแล้วอย่ารีบทำลายความเงียบ — 7 ทักษะการถามคำถามและการรับฟัง",
+      "lang": "th",
+      "date": "2027-01-01",
+      "topic_id": "5-3",
+      "topic_title": "การถามคำถามและการรับฟัง",
+      "slug": "018-asking-questions-and-listening",
+      "url": "https://blog.atomyfabl.com/th/018-asking-questions-and-listening/",
+      "summary": "ค้นหาเหตุผลที่แท้จริงด้วยคำถามปลายเปิด และไม่ทำลายความเงียบหลังจากถาม วินิจฉัยให้พอเหมือนหมอก่อนจะสั่งจ่าย หยุดเสียงในหัวและอยู่กับคู่สนทนา อยากรู้อย่างจริงใจโดยไม่ใช้สคริปต์ ถามสามคำถามตามลำดับ อ่านประเภทแรงจูงใจและนิสัยการพูด — สิ่งที่ผู้นำ 8 คนสอนไว้",
+      "tags": [
+        "การตลาดเครือข่าย",
+        "การถามคำถาม",
+        "การรับฟัง",
+        "บทสนทนา",
+        "การสื่อสาร",
+        "ภาวะผู้นำ",
+        "งานเสริม",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/018-asking-questions-and-listening/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "เป้าหมายไม่ได้สำเร็จตอนเขียน แต่สำเร็จด้วยการลงมือทุกวัน — 7 กฎการตั้งเป้าหมาย",
+      "lang": "th",
+      "date": "2027-01-01",
+      "topic_id": "3-1",
+      "topic_title": "การตั้งเป้าหมาย",
+      "slug": "017-setting-goals-that-stick",
+      "url": "https://blog.atomyfabl.com/th/017-setting-goals-that-stick/",
+      "summary": "เขียนเป้าหมายแบบ SMART แล้วแบ่งเป็นสามระดับ คือขั้นต่ำ ขั้นจริง และขั้นฝัน โดยกำหนดปริมาณงานให้พอดีกับเป้าหมายฝัน เขียนเป้าหมาย เหตุผล หลักการ และแผนแยกตามด้าน แบ่งเป้าหมาย 5 ปีเป็น 90 วันและกิจกรรมหนึ่งอย่างต่อวัน คิดย้อนกลับเพื่อหาตัวเลขที่ต้องใช้ และทำให้เป้าหมายกับกิจกรรมสมดุลกัน — สิ่งที่ผู้นำ 8 คนสอนไว้",
+      "tags": [
+        "การตลาดเครือข่าย",
+        "การตั้งเป้าหมาย",
+        "เป้าหมาย",
+        "SMART",
+        "90วัน",
+        "นิสัยทุกวัน",
+        "ภาวะผู้นำ",
+        "งานเสริม",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/017-setting-goals-that-stick/img-1.webp",
+      "youtube_shorts_url": "",
       "reading_minutes": 5
     },
     {
@@ -197,6 +291,53 @@
       "reading_minutes": 6
     },
     {
+      "title": "Спросили — держите паузу: 7 навыков вопросов и умения слушать",
+      "lang": "ru",
+      "date": "2027-01-01",
+      "topic_id": "5-3",
+      "topic_title": "Вопросы и умение слушать",
+      "slug": "018-asking-questions-and-listening",
+      "url": "https://blog.atomyfabl.com/ru/018-asking-questions-and-listening/",
+      "summary": "Открытым вопросом найти настоящую причину и не ломать тишину после вопроса; как врач, сначала достаточно расспросить, потом предлагать; остановить внутренний голос и остаться с собеседником; искренне интересоваться без сценария; задать три вопроса по очереди; читать тип мотивации и речевые привычки — уроки 8 лидеров.",
+      "tags": [
+        "СетевойМаркетинг",
+        "Вопросы",
+        "Слушание",
+        "Разговор",
+        "Общение",
+        "Лидерство",
+        "Подработка",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/018-asking-questions-and-listening/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Цели достигаются не в момент записи, а каждым днём — 7 правил постановки целей",
+      "lang": "ru",
+      "date": "2027-01-01",
+      "topic_id": "3-1",
+      "topic_title": "Постановка целей",
+      "slug": "017-setting-goals-that-stick",
+      "url": "https://blog.atomyfabl.com/ru/017-setting-goals-that-stick/",
+      "summary": "Записать цель по SMART и разделить её на три уровня — минимальный, реальный и мечту; для каждой сферы отдельно написать цель, причину, принцип и план; разбить пятилетнюю цель на 90 дней и дневное действие; посчитать нужные числа назад; уравновесить цель и активность — уроки 8 лидеров о постановке целей.",
+      "tags": [
+        "СетевойМаркетинг",
+        "ПостановкаЦелей",
+        "Цели",
+        "SMART",
+        "90Дней",
+        "ДневнаяПривычка",
+        "Лидерство",
+        "Подработка",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/017-setting-goals-that-stick/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
       "title": "На месте не предлагаем — семь способов завязать разговор на холодном рынке",
       "lang": "ru",
       "date": "2027-01-01",
@@ -290,6 +431,53 @@
       ],
       "image": "https://blog.atomyfabl.com/assets/013-common-objections-responses/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/sv-i3xhP9G4",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Сурап болгон соң, үнсүздүктү бөлбө — суроо берүү жана угуунун 7 көндүмү",
+      "lang": "ky",
+      "date": "2027-01-01",
+      "topic_id": "5-3",
+      "topic_title": "Суроо берүү жана угуу",
+      "slug": "018-asking-questions-and-listening",
+      "url": "https://blog.atomyfabl.com/ky/018-asking-questions-and-listening/",
+      "summary": "Ачык суроо менен чыныгы себепти тапкыла жана сурагандан кийин үнсүздүктү бөлбөңүз; дарыгердей жетиштүү текшергенден кийин сунуштаңыз; ички үндү токтотуп, маектешиңиз менен кала бериңиз; сценарийсиз чын жүрөктөн кызыгыңыз; үч суроону ирети менен берүү; мотивация тибин жана сүйлөө адаттарын окуу — 8 лидер үйрөткөн суроо берүү жана угуу.",
+      "tags": [
+        "ТармактыкМаркетинг",
+        "СурооБерүү",
+        "Угуу",
+        "Маек",
+        "Байланыш",
+        "Лидерлик",
+        "КошумчаИш",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/018-asking-questions-and-listening/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Максат жазылган учурда эмес, күн сайын аткарылган кадам менен орундалат — максат коюунун 7 эрежеси",
+      "lang": "ky",
+      "date": "2027-01-01",
+      "topic_id": "3-1",
+      "topic_title": "Максат коюу",
+      "slug": "017-setting-goals-that-stick",
+      "url": "https://blog.atomyfabl.com/ky/017-setting-goals-that-stick/",
+      "summary": "Максатты SMART түрүндө жазып, эң аз·реалдуу·кыял деген үч деңгээлге бөлүү жана аракеттин көлөмүн кыял максатка жараша коюу; ар бир тармак боюнча максат, себеп, принцип, планды өзүнчө жазуу; беш жылдык максатты 90 күнгө жана күндүк бир аракетке бөлүү; керектүү сандарды артка эсептөө; максат менен аракетти теңдештирүү — 8 лидер үйрөткөн максат коюу.",
+      "tags": [
+        "ТармактыкМаркетинг",
+        "МаксатКоюу",
+        "Максаттар",
+        "SMART",
+        "90Күн",
+        "КүндүкАдат",
+        "Лидерлик",
+        "КошумчаИш",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/017-setting-goals-that-stick/img-1.webp",
+      "youtube_shorts_url": "",
       "reading_minutes": 5
     },
     {
@@ -389,6 +577,53 @@
       "reading_minutes": 5
     },
     {
+      "title": "묻고 나면 침묵을 지킵니다 — 질문과 경청의 7가지 기술",
+      "lang": "ko",
+      "date": "2027-01-01",
+      "topic_id": "5-3",
+      "topic_title": "질문과 경청",
+      "slug": "018-asking-questions-and-listening",
+      "url": "https://blog.atomyfabl.com/ko/018-asking-questions-and-listening/",
+      "summary": "열린 질문으로 진짜 이유를 찾고 묻고 나면 침묵을 깨지 않기, 의사처럼 충분히 진단한 뒤 처방하기, 혼잣말을 멈추고 상대에게 머물기, 스크립트 없이 진심으로 궁금해하기, 세 가지 질문을 차례로 묻기, 동기 유형과 말버릇까지 읽기 — 8명의 리더가 가르친 질문과 경청을 정리했습니다.",
+      "tags": [
+        "네트워크마케팅",
+        "질문",
+        "경청",
+        "대화",
+        "소통",
+        "리더십",
+        "부업",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/018-asking-questions-and-listening/img-1.webp",
+      "youtube_shorts_url": "https://youtube.com/shorts/oUpS-Gv05uc",
+      "reading_minutes": 4
+    },
+    {
+      "title": "목표는 적는 순간이 아니라 매일의 행동으로 이뤄집니다 — 목표 세우기 7가지",
+      "lang": "ko",
+      "date": "2027-01-01",
+      "topic_id": "3-1",
+      "topic_title": "목표 세우기",
+      "slug": "017-setting-goals-that-stick",
+      "url": "https://blog.atomyfabl.com/ko/017-setting-goals-that-stick/",
+      "summary": "SMART로 적고 최소·현실·꿈 세 단계로 나누기, 분야별로 목표·이유·원칙·계획 쓰기, 5년 목표를 90일과 하루 행동으로 쪼개기, 거꾸로 계산해 필요한 숫자 내기, 목표와 활동의 균형 맞추기까지 — 8명의 리더가 가르친 목표 세우기를 7가지로 정리했습니다.",
+      "tags": [
+        "네트워크마케팅",
+        "목표세우기",
+        "목표",
+        "SMART",
+        "90일",
+        "하루습관",
+        "리더십",
+        "부업",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/017-setting-goals-that-stick/img-1.webp",
+      "youtube_shorts_url": "https://youtube.com/shorts/zxioPSTIENo",
+      "reading_minutes": 4
+    },
+    {
       "title": "그 자리에서 권하지 않습니다 — 낯선 시장에서 말을 트는 7가지",
       "lang": "ko",
       "date": "2027-01-01",
@@ -483,6 +718,53 @@
       "image": "https://blog.atomyfabl.com/assets/013-common-objections-responses/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/89GcD1LHERE",
       "reading_minutes": 5
+    },
+    {
+      "title": "بپرسید و پس از آن سکوت را نشکنید — هفت مهارت پرسیدن و گوش دادن",
+      "lang": "fa",
+      "date": "2027-01-01",
+      "topic_id": "5-3",
+      "topic_title": "پرسیدن و گوش دادن",
+      "slug": "018-asking-questions-and-listening",
+      "url": "https://blog.atomyfabl.com/fa/018-asking-questions-and-listening/",
+      "summary": "با پرسش باز دلیل واقعی را بیابید و پس از پرسیدن سکوت را نشکنید؛ مثل پزشک نخست به‌اندازه کافی تشخیص دهید و سپس پیشنهاد دهید؛ گفت‌وگوی درونی را قطع کنید و با طرف بمانید؛ بدون متن از پیش نوشته صادقانه کنجکاو باشید؛ سه پرسش را به ترتیب بپرسید؛ نوع انگیزه و عادت‌های گفتاری را بخوانید — آنچه ۸ رهبر آموخته‌اند.",
+      "tags": [
+        "بازاریابی_شبکه‌ای",
+        "پرسیدن",
+        "گوش_دادن",
+        "گفت‌وگو",
+        "ارتباط",
+        "رهبری",
+        "شغل_جانبی",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/018-asking-questions-and-listening/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "هدف در لحظه نوشتن به دست نمی‌آید، با کار هر روز — هفت قاعده هدف‌گذاری",
+      "lang": "fa",
+      "date": "2027-01-01",
+      "topic_id": "3-1",
+      "topic_title": "هدف‌گذاری",
+      "slug": "017-setting-goals-that-stick",
+      "url": "https://blog.atomyfabl.com/fa/017-setting-goals-that-stick/",
+      "summary": "هدف را به شکل SMART بنویسید و به سه سطح کمینه، واقعی و رؤیا تقسیم کنید و حجم کار را با هدف رؤیایی تنظیم کنید؛ برای هر حوزه هدف، دلیل، اصل و برنامه را جدا بنویسید؛ هدف پنج‌ساله را به ۹۰ روز و کار روزانه بشکنید؛ اعداد لازم را وارونه حساب کنید؛ و هدف و فعالیت را هم‌تراز کنید — آنچه ۸ رهبر درباره هدف‌گذاری آموخته‌اند.",
+      "tags": [
+        "بازاریابی_شبکه‌ای",
+        "هدف‌گذاری",
+        "اهداف",
+        "SMART",
+        "۹۰_روز",
+        "عادت_روزانه",
+        "رهبری",
+        "شغل_جانبی",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/017-setting-goals-that-stick/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
     },
     {
       "title": "آنجا پیشنهاد نمی‌دهیم — هفت راه برای باز کردن گفت‌وگو در بازار سرد",
@@ -581,6 +863,53 @@
       "reading_minutes": 5
     },
     {
+      "title": "After You Ask, Keep the Silence: 7 Skills of Asking Questions and Listening",
+      "lang": "en",
+      "date": "2027-01-01",
+      "topic_id": "5-3",
+      "topic_title": "Asking Questions and Listening",
+      "slug": "018-asking-questions-and-listening",
+      "url": "https://blog.atomyfabl.com/en/018-asking-questions-and-listening/",
+      "summary": "Find the real reason with an open question and don't break the silence after asking; diagnose fully like a doctor before prescribing; stop the voice in your head and stay with the other person; be sincerely curious without a script; ask three questions in order; and read each person's motivation type — 8 leaders on asking questions and listening.",
+      "tags": [
+        "NetworkMarketing",
+        "AskingQuestions",
+        "Listening",
+        "Conversation",
+        "Communication",
+        "Leadership",
+        "SideHustle",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/018-asking-questions-and-listening/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Goals Are Not Reached the Moment You Write Them Down: 7 Rules for Setting Goals That Stick",
+      "lang": "en",
+      "date": "2027-01-01",
+      "topic_id": "3-1",
+      "topic_title": "Setting Goals That Stick",
+      "slug": "017-setting-goals-that-stick",
+      "url": "https://blog.atomyfabl.com/en/017-setting-goals-that-stick/",
+      "summary": "Write goals in SMART form and split them into minimum, realistic and dream levels; write a goal, reason, principle and plan for each area; break a five-year goal into 90 days and a daily action; work the numbers backwards; and balance the goal with the activity — 8 leaders on setting goals.",
+      "tags": [
+        "NetworkMarketing",
+        "GoalSetting",
+        "Goals",
+        "SMART",
+        "90Days",
+        "DailyHabits",
+        "Leadership",
+        "SideHustle",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/017-setting-goals-that-stick/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
       "title": "You Don't Pitch on the Spot: 7 Ways to Start a Conversation in the Cold Market",
       "lang": "en",
       "date": "2027-01-01",
@@ -673,6 +1002,53 @@
         "ATOMYfabl"
       ],
       "image": "https://blog.atomyfabl.com/assets/013-common-objections-responses/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Fragen und dann schweigen — 7 Fähigkeiten für Fragen und Zuhören",
+      "lang": "de",
+      "date": "2027-01-01",
+      "topic_id": "5-3",
+      "topic_title": "Fragen stellen und zuhören",
+      "slug": "018-asking-questions-and-listening",
+      "url": "https://blog.atomyfabl.com/de/018-asking-questions-and-listening/",
+      "summary": "Mit einer offenen Frage den wahren Grund finden und nach der Frage die Stille nicht brechen; wie ein Arzt erst genug fragen und dann vorschlagen; den inneren Monolog stoppen und beim anderen bleiben; ohne Skript aufrichtig neugierig sein; drei Fragen der Reihe nach stellen; Motivationstyp und Sprechgewohnheiten lesen — 8 Leiter über Fragen und Zuhören.",
+      "tags": [
+        "NetworkMarketing",
+        "Fragen",
+        "Zuhören",
+        "Gespräch",
+        "Kommunikation",
+        "Leadership",
+        "Nebenjob",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/018-asking-questions-and-listening/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Ziele werden nicht im Moment des Aufschreibens erreicht — 7 Regeln für Ziele, die halten",
+      "lang": "de",
+      "date": "2027-01-01",
+      "topic_id": "3-1",
+      "topic_title": "Ziele setzen",
+      "slug": "017-setting-goals-that-stick",
+      "url": "https://blog.atomyfabl.com/de/017-setting-goals-that-stick/",
+      "summary": "Ziele in SMART-Form schreiben und in Mindest-, Real- und Traumstufe teilen; pro Bereich Ziel, Grund, Prinzip und Plan getrennt notieren; ein Fünf-Jahres-Ziel in 90 Tage und eine tägliche Handlung zerlegen; die nötigen Zahlen rückwärts rechnen; Ziel und Aktivität ins Gleichgewicht bringen — 8 Leiter über das Setzen von Zielen.",
+      "tags": [
+        "NetworkMarketing",
+        "Zielsetzung",
+        "Ziele",
+        "SMART",
+        "90Tage",
+        "TäglicheGewohnheit",
+        "Leadership",
+        "Nebenjob",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/017-setting-goals-that-stick/img-1.webp",
       "youtube_shorts_url": "",
       "reading_minutes": 5
     },
@@ -773,6 +1149,53 @@
       "reading_minutes": 6
     },
     {
+      "title": "След като попитате, запазете тишината — 7 умения за въпроси и слушане",
+      "lang": "bg",
+      "date": "2027-01-01",
+      "topic_id": "5-3",
+      "topic_title": "Задаване на въпроси и слушане",
+      "slug": "018-asking-questions-and-listening",
+      "url": "https://blog.atomyfabl.com/bg/018-asking-questions-and-listening/",
+      "summary": "С отворен въпрос открийте истинската причина и не разваляйте тишината след въпроса; диагностицирайте достатъчно като лекар и тогава предписвайте; спрете вътрешния си глас и останете при другия; бъдете искрено любопитни без сценарий; задайте три въпроса един след друг; четете типа мотивация и речевите навици — уроците на 8 лидери.",
+      "tags": [
+        "МрежовМаркетинг",
+        "Въпроси",
+        "Слушане",
+        "Разговор",
+        "Общуване",
+        "Лидерство",
+        "ДопълнителнаРабота",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/018-asking-questions-and-listening/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Целите не се постигат в мига, в който ги запишете — 7 правила за поставяне на цели",
+      "lang": "bg",
+      "date": "2027-01-01",
+      "topic_id": "3-1",
+      "topic_title": "Поставяне на цели",
+      "slug": "017-setting-goals-that-stick",
+      "url": "https://blog.atomyfabl.com/bg/017-setting-goals-that-stick/",
+      "summary": "Целта се пише по SMART и се дели на три нива — минимално, реалистично и мечта; за всяка област цел, причина, принцип и план се пишат отделно; петгодишната цел се разбива на 90 дни и на дневно действие; числата се смятат назад; целта и дейността се балансират — уроците на 8 лидери за поставяне на цели.",
+      "tags": [
+        "МрежовМаркетинг",
+        "ПоставянеНаЦели",
+        "Цели",
+        "SMART",
+        "90Дни",
+        "ДневенНавик",
+        "Лидерство",
+        "ДопълнителнаРабота",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/017-setting-goals-that-stick/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
       "title": "На място не предлагаме — седем начина да започнете разговор на студения пазар",
       "lang": "bg",
       "date": "2027-01-01",
@@ -867,6 +1290,53 @@
       "image": "https://blog.atomyfabl.com/assets/013-common-objections-responses/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/BUxtrUTHKjo",
       "reading_minutes": 5
+    },
+    {
+      "title": "بعد أن تسأل، لا تكسر الصمت — سبع مهارات في السؤال والإنصات",
+      "lang": "ar",
+      "date": "2027-01-01",
+      "topic_id": "5-3",
+      "topic_title": "السؤال والإنصات",
+      "slug": "018-asking-questions-and-listening",
+      "url": "https://blog.atomyfabl.com/ar/018-asking-questions-and-listening/",
+      "summary": "اجد السبب الحقيقي بسؤال مفتوح ولا تكسر الصمت بعد السؤال؛ وشخّص كالطبيب بما يكفي ثم اصف الدواء؛ وأوقف حديث النفس وابقَ مع الآخر؛ وكن فضوليًا صادقًا بلا نص؛ واسأل ثلاثة أسئلة بالترتيب؛ واقرأ نوع الدافع وعادات الكلام — ما علّمه 8 قادة عن السؤال والإنصات.",
+      "tags": [
+        "التسويق_الشبكي",
+        "السؤال",
+        "الإنصات",
+        "الحوار",
+        "التواصل",
+        "القيادة",
+        "العمل_الإضافي",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/018-asking-questions-and-listening/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 3
+    },
+    {
+      "title": "الأهداف لا تتحقق لحظة كتابتها بل بفعل يومي — سبع قواعد لتحديد الأهداف",
+      "lang": "ar",
+      "date": "2027-01-01",
+      "topic_id": "3-1",
+      "topic_title": "تحديد الأهداف",
+      "slug": "017-setting-goals-that-stick",
+      "url": "https://blog.atomyfabl.com/ar/017-setting-goals-that-stick/",
+      "summary": "اكتب الهدف بصيغة SMART وقسّمه إلى ثلاثة مستويات: الحد الأدنى والواقعي والحلم؛ واكتب لكل مجال هدفًا وسببًا ومبدأً وخطة على حدة؛ وقسّم هدف الخمس سنوات إلى 90 يومًا وإلى فعل يومي؛ واحسب الأرقام بالعكس؛ ووازن بين الهدف والنشاط — ما علّمه 8 قادة عن تحديد الأهداف.",
+      "tags": [
+        "التسويق_الشبكي",
+        "تحديد_الأهداف",
+        "الأهداف",
+        "SMART",
+        "90_يومًا",
+        "عادة_يومية",
+        "القيادة",
+        "العمل_الإضافي",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/017-setting-goals-that-stick/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
     },
     {
       "title": "لا نعرض في المكان — سبع طرق لبدء الحديث في السوق البارد",
