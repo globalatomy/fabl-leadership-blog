@@ -68,7 +68,7 @@ Leaders say **influence rather than persuasion**: **have them say the reason the
 
 So they see people through **five motivation types** and speak the other person's language. They also read the person's personality colour and speech habits and **speak in the way that person is comfortable with**. The same sentence reaches one person as numbers and another as a story.
 
-![Summary diagram of asking questions and listening](diagram.webp)
+![Summary diagram of asking questions and listening](diagram-en.webp)
 
 ## ✅ 3 things to try today
 

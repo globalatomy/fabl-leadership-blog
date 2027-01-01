@@ -68,7 +68,7 @@ Liderler **iknadan çok etki** der: **karşısındakine isteme nedenini kendisi 
 
 Bu yüzden insanı **beş motivasyon tipiyle** görüp karşısındakinin diliyle konuşurlar. Ayrıca kişinin karakter rengini ve konuşma alışkanlığını okuyup **onun rahat ettiği biçimde** konuşurlar. Aynı cümle birine sayıyla, birine hikâyeyle ulaşır.
 
-![Soru sorma ve dinlemenin özet diyagramı](diagram.webp)
+![Soru sorma ve dinlemenin özet diyagramı](diagram-tr.webp)
 
 ## ✅ Bugün hemen yapabileceğiniz 3 şey
 

@@ -68,7 +68,7 @@ Son olarak hedef defterine yalnızca **her gün yapılacak iş** yazılmaz. **Ya
 
 Yarına bırakırsanız bir yıl sonra da aynı yerdesiniz. O gün nasıl hissedeceğinizi, ailenize ne söyleyeceğinizi üç madde yazarsanız sabah eliniz kalkar. Hazzın kadar acı da bir motivasyondur.
 
-![Hedef belirleme ilkelerinin özet diyagramı](diagram.webp)
+![Hedef belirleme ilkelerinin özet diyagramı](diagram-tr.webp)
 
 ## ✅ Bugün hemen yapabileceğiniz 3 şey
 

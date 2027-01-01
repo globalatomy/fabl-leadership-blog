@@ -68,7 +68,7 @@ Zuletzt kommt ins Zielheft nicht nur **was du täglich tust**. Schreib **die dre
 
 Auf morgen verschoben, stehst du ein Jahr später am selben Fleck. Schreib drei Dinge — wie dir dann zumute ist, was du deiner Familie sagen musst — und am Morgen hebt sich die Hand von selbst. Schmerz motiviert so sehr wie Lust.
 
-![Übersichtsdiagramm der Regeln fürs Ziele setzen](diagram.webp)
+![Übersichtsdiagramm der Regeln fürs Ziele setzen](diagram-de.webp)
 
 ## ✅ Drei Dinge, die Sie heute tun können
 

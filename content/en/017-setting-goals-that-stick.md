@@ -68,7 +68,7 @@ Finally, the goal notebook is not only for **what to do each day**. Write down *
 
 Put it off to tomorrow, and a year later you stand in the same spot. Write three things down — how you will feel then, what you will have to say to your family — and your hand moves in the morning. Pain motivates as much as pleasure.
 
-![Summary diagram of the goal-setting principles](diagram.webp)
+![Summary diagram of the goal-setting principles](diagram-en.webp)
 
 ## ✅ 3 things to try today
 

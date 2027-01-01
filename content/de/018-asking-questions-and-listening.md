@@ -68,7 +68,7 @@ Die Leiter sagen **Einfluss statt Überredung**: **Lass den anderen selbst sagen
 
 Darum sehen sie Menschen durch **fünf Motivationstypen** und sprechen die Sprache des anderen. Sie lesen auch Charakterfarbe und Sprechgewohnheiten und sprechen **so, wie es dem anderen angenehm ist**. Derselbe Satz erreicht den einen in Zahlen, den anderen in einer Geschichte.
 
-![Übersichtsdiagramm über Fragen und Zuhören](diagram.webp)
+![Übersichtsdiagramm über Fragen und Zuhören](diagram-de.webp)
 
 ## ✅ Drei Dinge, die Sie heute tun können
 
