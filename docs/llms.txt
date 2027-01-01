@@ -6,16 +6,16 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 
 ## Homepages
 
-- [한국어 (ko)](https://blog.atomyfabl.com/ko/) — 16 posts
-- [Türkçe (tr)](https://blog.atomyfabl.com/tr/) — 16 posts
-- [Български (bg)](https://blog.atomyfabl.com/bg/) — 16 posts
-- [Русский (ru)](https://blog.atomyfabl.com/ru/) — 16 posts
-- [Deutsch (de)](https://blog.atomyfabl.com/de/) — 16 posts
-- [العربية (ar)](https://blog.atomyfabl.com/ar/) — 16 posts
-- [ไทย (th)](https://blog.atomyfabl.com/th/) — 16 posts
-- [فارسی (fa)](https://blog.atomyfabl.com/fa/) — 16 posts
-- [Кыргызча (ky)](https://blog.atomyfabl.com/ky/) — 16 posts
-- [English (en)](https://blog.atomyfabl.com/en/) — 16 posts
+- [한국어 (ko)](https://blog.atomyfabl.com/ko/) — 18 posts
+- [Türkçe (tr)](https://blog.atomyfabl.com/tr/) — 18 posts
+- [Български (bg)](https://blog.atomyfabl.com/bg/) — 18 posts
+- [Русский (ru)](https://blog.atomyfabl.com/ru/) — 18 posts
+- [Deutsch (de)](https://blog.atomyfabl.com/de/) — 18 posts
+- [العربية (ar)](https://blog.atomyfabl.com/ar/) — 18 posts
+- [ไทย (th)](https://blog.atomyfabl.com/th/) — 18 posts
+- [فارسی (fa)](https://blog.atomyfabl.com/fa/) — 18 posts
+- [Кыргызча (ky)](https://blog.atomyfabl.com/ky/) — 18 posts
+- [English (en)](https://blog.atomyfabl.com/en/) — 18 posts
 
 ## About
 
@@ -50,6 +50,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [회사를 고를 때 1순위는 제품도 보상플랜도 아닙니다 — 회사와 스폰서 고르기 7가지](https://blog.atomyfabl.com/ko/014-choosing-company-and-sponsor/) — 2027-01-01
 - [배우기만 하지 말고 행동하세요 — 배우는 방식 7가지](https://blog.atomyfabl.com/ko/015-how-to-learn-and-grow/) — 2027-01-01
 - [그 자리에서 권하지 않습니다 — 낯선 시장에서 말을 트는 7가지](https://blog.atomyfabl.com/ko/016-cold-market-prospecting/) — 2027-01-01
+- [목표는 적는 순간이 아니라 매일의 행동으로 이뤄집니다 — 목표 세우기 7가지](https://blog.atomyfabl.com/ko/017-setting-goals-that-stick/) — 2027-01-01
+- [묻고 나면 침묵을 지킵니다 — 질문과 경청의 7가지 기술](https://blog.atomyfabl.com/ko/018-asking-questions-and-listening/) — 2027-01-01
 
 ### Türkçe (tr)
 
@@ -69,6 +71,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Şirket seçerken ilk sırada ürün de plan da değildir — şirket ve sponsor seçmenin 7 kuralı](https://blog.atomyfabl.com/tr/014-choosing-company-and-sponsor/) — 2027-01-01
 - [Sadece öğrenmeyin, harekete geçin — öğrenmenin 7 kuralı](https://blog.atomyfabl.com/tr/015-how-to-learn-and-grow/) — 2027-01-01
 - [Orada teklif etmiyoruz — soğuk pazarda sohbeti açmanın 7 yolu](https://blog.atomyfabl.com/tr/016-cold-market-prospecting/) — 2027-01-01
+- [Hedefler yazıldığı an değil, her gün atılan adımla tutulur — hedef belirlemenin 7 kuralı](https://blog.atomyfabl.com/tr/017-setting-goals-that-stick/) — 2027-01-01
+- [Soru sorduktan sonra sessizliği bozmayın — soru sormanın ve dinlemenin 7 becerisi](https://blog.atomyfabl.com/tr/018-asking-questions-and-listening/) — 2027-01-01
 
 ### Български (bg)
 
@@ -88,6 +92,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Когато избирате компания, първото не е нито продуктът, нито планът — седем правила за избор на компания и спонсор](https://blog.atomyfabl.com/bg/014-choosing-company-and-sponsor/) — 2027-01-01
 - [Не само учете — действайте: седем правила как да се учите](https://blog.atomyfabl.com/bg/015-how-to-learn-and-grow/) — 2027-01-01
 - [На място не предлагаме — седем начина да започнете разговор на студения пазар](https://blog.atomyfabl.com/bg/016-cold-market-prospecting/) — 2027-01-01
+- [Целите не се постигат в мига, в който ги запишете — 7 правила за поставяне на цели](https://blog.atomyfabl.com/bg/017-setting-goals-that-stick/) — 2027-01-01
+- [След като попитате, запазете тишината — 7 умения за въпроси и слушане](https://blog.atomyfabl.com/bg/018-asking-questions-and-listening/) — 2027-01-01
 
 ### Русский (ru)
 
@@ -107,6 +113,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Когда выбираете компанию, на первом месте не продукт и не план — семь правил выбора компании и спонсора](https://blog.atomyfabl.com/ru/014-choosing-company-and-sponsor/) — 2027-01-01
 - [Не только учитесь — действуйте: семь правил о том, как учиться](https://blog.atomyfabl.com/ru/015-how-to-learn-and-grow/) — 2027-01-01
 - [На месте не предлагаем — семь способов завязать разговор на холодном рынке](https://blog.atomyfabl.com/ru/016-cold-market-prospecting/) — 2027-01-01
+- [Цели достигаются не в момент записи, а каждым днём — 7 правил постановки целей](https://blog.atomyfabl.com/ru/017-setting-goals-that-stick/) — 2027-01-01
+- [Спросили — держите паузу: 7 навыков вопросов и умения слушать](https://blog.atomyfabl.com/ru/018-asking-questions-and-listening/) — 2027-01-01
 
 ### Deutsch (de)
 
@@ -126,6 +134,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Bei der Wahl der Firma stehen weder Produkt noch Plan an erster Stelle — sieben Regeln für Firma und Sponsor](https://blog.atomyfabl.com/de/014-choosing-company-and-sponsor/) — 2027-01-01
 - [Nicht nur lernen — handeln: sieben Regeln für die Art zu lernen](https://blog.atomyfabl.com/de/015-how-to-learn-and-grow/) — 2027-01-01
 - [Vor Ort wird nicht angeboten — sieben Wege, im kalten Markt ein Gespräch zu beginnen](https://blog.atomyfabl.com/de/016-cold-market-prospecting/) — 2027-01-01
+- [Ziele werden nicht im Moment des Aufschreibens erreicht — 7 Regeln für Ziele, die halten](https://blog.atomyfabl.com/de/017-setting-goals-that-stick/) — 2027-01-01
+- [Fragen und dann schweigen — 7 Fähigkeiten für Fragen und Zuhören](https://blog.atomyfabl.com/de/018-asking-questions-and-listening/) — 2027-01-01
 
 ### العربية (ar)
 
@@ -145,6 +155,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [حين تختار الشركة، المنتج والخطة ليسا في المقدمة — سبع قواعد لاختيار الشركة والراعي](https://blog.atomyfabl.com/ar/014-choosing-company-and-sponsor/) — 2027-01-01
 - [لا تكتفوا بالتعلّم — اتحركوا: سبع قواعد في طريقة التعلّم](https://blog.atomyfabl.com/ar/015-how-to-learn-and-grow/) — 2027-01-01
 - [لا نعرض في المكان — سبع طرق لبدء الحديث في السوق البارد](https://blog.atomyfabl.com/ar/016-cold-market-prospecting/) — 2027-01-01
+- [الأهداف لا تتحقق لحظة كتابتها بل بفعل يومي — سبع قواعد لتحديد الأهداف](https://blog.atomyfabl.com/ar/017-setting-goals-that-stick/) — 2027-01-01
+- [بعد أن تسأل، لا تكسر الصمت — سبع مهارات في السؤال والإنصات](https://blog.atomyfabl.com/ar/018-asking-questions-and-listening/) — 2027-01-01
 
 ### ไทย (th)
 
@@ -164,6 +176,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [ตอนเลือกบริษัท อันดับแรกไม่ใช่สินค้าหรือแผนรายได้ — 7 กฎการเลือกบริษัทและผู้สนับสนุน](https://blog.atomyfabl.com/th/014-choosing-company-and-sponsor/) — 2027-01-01
 - [อย่าเรียนรู้อย่างเดียว จงลงมือทำ — 7 กฎของวิธีการเรียนรู้](https://blog.atomyfabl.com/th/015-how-to-learn-and-grow/) — 2027-01-01
 - [ไม่ชวนที่ตรงนั้น — 7 วิธีเปิดบทสนทนาในตลาดคนแปลกหน้า](https://blog.atomyfabl.com/th/016-cold-market-prospecting/) — 2027-01-01
+- [เป้าหมายไม่ได้สำเร็จตอนเขียน แต่สำเร็จด้วยการลงมือทุกวัน — 7 กฎการตั้งเป้าหมาย](https://blog.atomyfabl.com/th/017-setting-goals-that-stick/) — 2027-01-01
+- [ถามแล้วอย่ารีบทำลายความเงียบ — 7 ทักษะการถามคำถามและการรับฟัง](https://blog.atomyfabl.com/th/018-asking-questions-and-listening/) — 2027-01-01
 
 ### فارسی (fa)
 
@@ -183,6 +197,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [وقتی شرکت را انتخاب می‌کنید، اول از همه محصول و پلن نیست — هفت قاعده برای انتخاب شرکت و حامی](https://blog.atomyfabl.com/fa/014-choosing-company-and-sponsor/) — 2027-01-01
 - [فقط یاد نگیرید — عمل کنید: هفت قاعده در شیوهٔ یادگیری](https://blog.atomyfabl.com/fa/015-how-to-learn-and-grow/) — 2027-01-01
 - [آنجا پیشنهاد نمی‌دهیم — هفت راه برای باز کردن گفت‌وگو در بازار سرد](https://blog.atomyfabl.com/fa/016-cold-market-prospecting/) — 2027-01-01
+- [هدف در لحظه نوشتن به دست نمی‌آید، با کار هر روز — هفت قاعده هدف‌گذاری](https://blog.atomyfabl.com/fa/017-setting-goals-that-stick/) — 2027-01-01
+- [بپرسید و پس از آن سکوت را نشکنید — هفت مهارت پرسیدن و گوش دادن](https://blog.atomyfabl.com/fa/018-asking-questions-and-listening/) — 2027-01-01
 
 ### Кыргызча (ky)
 
@@ -202,6 +218,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Компания тандоодо биринчи орунда продукт да, план да эмес — компания жана демөөрчү тандоонун 7 эрежеси](https://blog.atomyfabl.com/ky/014-choosing-company-and-sponsor/) — 2027-01-01
 - [Үйрөнүү менен гана чектелбе — иш кыл: үйрөнүү ыкмасынын 7 эрежеси](https://blog.atomyfabl.com/ky/015-how-to-learn-and-grow/) — 2027-01-01
 - [Ошол жерде сунуштабайбыз — муздак рынокто сүйлөшүүнү баштоонун 7 жолу](https://blog.atomyfabl.com/ky/016-cold-market-prospecting/) — 2027-01-01
+- [Максат жазылган учурда эмес, күн сайын аткарылган кадам менен орундалат — максат коюунун 7 эрежеси](https://blog.atomyfabl.com/ky/017-setting-goals-that-stick/) — 2027-01-01
+- [Сурап болгон соң, үнсүздүктү бөлбө — суроо берүү жана угуунун 7 көндүмү](https://blog.atomyfabl.com/ky/018-asking-questions-and-listening/) — 2027-01-01
 
 ### English (en)
 
@@ -221,6 +239,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [When You Choose a Company, Product and Plan Come Second: 7 Rules for Choosing a Company and a Sponsor](https://blog.atomyfabl.com/en/014-choosing-company-and-sponsor/) — 2027-01-01
 - [Don't Just Learn — Act: 7 Rules for How to Learn](https://blog.atomyfabl.com/en/015-how-to-learn-and-grow/) — 2027-01-01
 - [You Don't Pitch on the Spot: 7 Ways to Start a Conversation in the Cold Market](https://blog.atomyfabl.com/en/016-cold-market-prospecting/) — 2027-01-01
+- [Goals Are Not Reached the Moment You Write Them Down: 7 Rules for Setting Goals That Stick](https://blog.atomyfabl.com/en/017-setting-goals-that-stick/) — 2027-01-01
+- [After You Ask, Keep the Silence: 7 Skills of Asking Questions and Listening](https://blog.atomyfabl.com/en/018-asking-questions-and-listening/) — 2027-01-01
 
 ## Resources
 
