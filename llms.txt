@@ -6,16 +6,16 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 
 ## Homepages
 
-- [한국어 (ko)](https://blog.atomyfabl.com/ko/) — 20 posts
-- [Türkçe (tr)](https://blog.atomyfabl.com/tr/) — 20 posts
-- [Български (bg)](https://blog.atomyfabl.com/bg/) — 20 posts
-- [Русский (ru)](https://blog.atomyfabl.com/ru/) — 20 posts
-- [Deutsch (de)](https://blog.atomyfabl.com/de/) — 20 posts
-- [العربية (ar)](https://blog.atomyfabl.com/ar/) — 20 posts
-- [ไทย (th)](https://blog.atomyfabl.com/th/) — 20 posts
-- [فارسی (fa)](https://blog.atomyfabl.com/fa/) — 20 posts
-- [Кыргызча (ky)](https://blog.atomyfabl.com/ky/) — 20 posts
-- [English (en)](https://blog.atomyfabl.com/en/) — 20 posts
+- [한국어 (ko)](https://blog.atomyfabl.com/ko/) — 22 posts
+- [Türkçe (tr)](https://blog.atomyfabl.com/tr/) — 22 posts
+- [Български (bg)](https://blog.atomyfabl.com/bg/) — 22 posts
+- [Русский (ru)](https://blog.atomyfabl.com/ru/) — 22 posts
+- [Deutsch (de)](https://blog.atomyfabl.com/de/) — 22 posts
+- [العربية (ar)](https://blog.atomyfabl.com/ar/) — 22 posts
+- [ไทย (th)](https://blog.atomyfabl.com/th/) — 22 posts
+- [فارسی (fa)](https://blog.atomyfabl.com/fa/) — 22 posts
+- [Кыргызча (ky)](https://blog.atomyfabl.com/ky/) — 22 posts
+- [English (en)](https://blog.atomyfabl.com/en/) — 22 posts
 
 ## About
 
@@ -54,6 +54,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [묻고 나면 침묵을 지킵니다 — 질문과 경청의 7가지 기술](https://blog.atomyfabl.com/ko/018-asking-questions-and-listening/) — 2027-01-01
 - [통하는 것이 아니라 복제되는 것을 하세요 — 복제의 원리 7가지](https://blog.atomyfabl.com/ko/019-duplication-principles/) — 2027-01-01
 - [가입 직후 48시간이 승부처입니다 — 신규 사업자 빠른 출발 7가지](https://blog.atomyfabl.com/ko/020-fast-start-new-partners/) — 2027-01-01
+- [설득하지 말고 질문하고, 바로 요청하세요 — 클로징의 원칙 7가지](https://blog.atomyfabl.com/ko/021-closing-principles/) — 2027-01-02
+- [관리자가 되지 말고 끝까지 앞장서세요 — 앞장서기 7가지](https://blog.atomyfabl.com/ko/022-leading-by-example/) — 2027-01-02
 
 ### Türkçe (tr)
 
@@ -77,6 +79,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Soru sorduktan sonra sessizliği bozmayın — soru sormanın ve dinlemenin 7 becerisi](https://blog.atomyfabl.com/tr/018-asking-questions-and-listening/) — 2027-01-01
 - [İşe yarayan değil, çoğaltılabilen şeyi yapın — Çoğaltmanın 7 ilkesi](https://blog.atomyfabl.com/tr/019-duplication-principles/) — 2027-01-01
 - [Kayıttan sonraki ilk 48 saat belirleyicidir — Yeni ortaklar için hızlı başlangıcın 7 adımı](https://blog.atomyfabl.com/tr/020-fast-start-new-partners/) — 2027-01-01
+- [İkna etmeyin, sorun — ve hemen isteyin: Kapanışın 7 ilkesi](https://blog.atomyfabl.com/tr/021-closing-principles/) — 2027-01-02
+- [Yönetici olmayın, sonuna kadar önden gidin — Örnek olmanın 7 yolu](https://blog.atomyfabl.com/tr/022-leading-by-example/) — 2027-01-02
 
 ### Български (bg)
 
@@ -100,6 +104,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [След като попитате, запазете тишината — 7 умения за въпроси и слушане](https://blog.atomyfabl.com/bg/018-asking-questions-and-listening/) — 2027-01-01
 - [Правете това, което се възпроизвежда, а не онова, което просто работи — 7 принципа на дупликацията](https://blog.atomyfabl.com/bg/019-duplication-principles/) — 2027-01-01
 - [Първите 48 часа след записването решават — 7 стъпки за бърз старт на новия партньор](https://blog.atomyfabl.com/bg/020-fast-start-new-partners/) — 2027-01-01
+- [Не убеждавайте, а питайте — и поискайте веднага: 7 принципа на затварянето](https://blog.atomyfabl.com/bg/021-closing-principles/) — 2027-01-02
+- [Не ставайте мениджър, а водете отпред докрай — 7 начина да водите с пример](https://blog.atomyfabl.com/bg/022-leading-by-example/) — 2027-01-02
 
 ### Русский (ru)
 
@@ -123,6 +129,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Спросили — держите паузу: 7 навыков вопросов и умения слушать](https://blog.atomyfabl.com/ru/018-asking-questions-and-listening/) — 2027-01-01
 - [Делайте не то, что работает, а то, что дуплицируется — 7 принципов дупликации](https://blog.atomyfabl.com/ru/019-duplication-principles/) — 2027-01-01
 - [Первые 48 часов после регистрации решают — 7 шагов быстрого старта нового партнёра](https://blog.atomyfabl.com/ru/020-fast-start-new-partners/) — 2027-01-01
+- [Не убеждайте, а спрашивайте — и просите сразу: 7 принципов закрытия](https://blog.atomyfabl.com/ru/021-closing-principles/) — 2027-01-02
+- [Не становитесь менеджером — ведите за собой до конца: 7 способов вести личным примером](https://blog.atomyfabl.com/ru/022-leading-by-example/) — 2027-01-02
 
 ### Deutsch (de)
 
@@ -146,6 +154,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Fragen und dann schweigen — 7 Fähigkeiten für Fragen und Zuhören](https://blog.atomyfabl.com/de/018-asking-questions-and-listening/) — 2027-01-01
 - [Tu, was sich dupliziert, nicht nur, was funktioniert — 7 Prinzipien der Duplizierung](https://blog.atomyfabl.com/de/019-duplication-principles/) — 2027-01-01
 - [Die ersten 48 Stunden nach der Anmeldung entscheiden — 7 Schritte für einen schnellen Start neuer Partner](https://blog.atomyfabl.com/de/020-fast-start-new-partners/) — 2027-01-01
+- [Nicht überzeugen, sondern fragen — und sofort bitten: 7 Prinzipien des Abschlusses](https://blog.atomyfabl.com/de/021-closing-principles/) — 2027-01-02
+- [Werden Sie kein Manager — gehen Sie bis zum Schluss voran: 7 Wege, mit gutem Beispiel voranzugehen](https://blog.atomyfabl.com/de/022-leading-by-example/) — 2027-01-02
 
 ### العربية (ar)
 
@@ -169,6 +179,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [بعد أن تسأل، لا تكسر الصمت — سبع مهارات في السؤال والإنصات](https://blog.atomyfabl.com/ar/018-asking-questions-and-listening/) — 2027-01-01
 - [افعل ما يُستنسخ لا ما ينجح معك وحدك — سبعة مبادئ للاستنساخ](https://blog.atomyfabl.com/ar/019-duplication-principles/) — 2027-01-01
 - [أول 48 ساعة بعد التسجيل هي الفاصلة — سبع خطوات لانطلاقة سريعة للشريك الجديد](https://blog.atomyfabl.com/ar/020-fast-start-new-partners/) — 2027-01-01
+- [لا تُقنِع بل اسأل، ثم اطلب فورًا — سبعة مبادئ للإغلاق](https://blog.atomyfabl.com/ar/021-closing-principles/) — 2027-01-02
+- [لا تصبح مديرًا بل تقدَّم الصفوف حتى النهاية — سبعة دروس في القيادة بالقدوة](https://blog.atomyfabl.com/ar/022-leading-by-example/) — 2027-01-02
 
 ### ไทย (th)
 
@@ -192,6 +204,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [ถามแล้วอย่ารีบทำลายความเงียบ — 7 ทักษะการถามคำถามและการรับฟัง](https://blog.atomyfabl.com/th/018-asking-questions-and-listening/) — 2027-01-01
 - [ทำสิ่งที่ถ่ายทอดซ้ำได้ ไม่ใช่แค่สิ่งที่ได้ผลกับคุณคนเดียว — 7 หลักการของการทำซ้ำ](https://blog.atomyfabl.com/th/019-duplication-principles/) — 2027-01-01
 - [48 ชั่วโมงแรกหลังสมัครคือช่วงชี้ขาด — 7 ขั้นตอนเริ่มต้นเร็วสำหรับสมาชิกใหม่](https://blog.atomyfabl.com/th/020-fast-start-new-partners/) — 2027-01-01
+- [อย่าโน้มน้าว จงถาม แล้วขอทันที — 7 หลักการของการปิดการขาย](https://blog.atomyfabl.com/th/021-closing-principles/) — 2027-01-02
+- [อย่าเป็นผู้จัดการ จงนำหน้าจนถึงที่สุด — 7 วิธีของการนำหน้าด้วยตัวอย่าง](https://blog.atomyfabl.com/th/022-leading-by-example/) — 2027-01-02
 
 ### فارسی (fa)
 
@@ -215,6 +229,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [بپرسید و پس از آن سکوت را نشکنید — هفت مهارت پرسیدن و گوش دادن](https://blog.atomyfabl.com/fa/018-asking-questions-and-listening/) — 2027-01-01
 - [آنچه تکثیر می‌شود را انجام دهید، نه فقط آنچه برایتان کار می‌کند — ۷ اصل تکثیر](https://blog.atomyfabl.com/fa/019-duplication-principles/) — 2027-01-01
 - [۴۸ ساعت نخست پس از ثبت‌نام، نقطهٔ سرنوشت است — ۷ گام شروع سریع برای همکار جدید](https://blog.atomyfabl.com/fa/020-fast-start-new-partners/) — 2027-01-01
+- [متقاعد نکنید، بپرسید و همان دم درخواست کنید — ۷ اصل بستن معامله](https://blog.atomyfabl.com/fa/021-closing-principles/) — 2027-01-02
+- [مدیر نشوید، تا پایان پیشاپیش بروید — ۷ اصل پیشتازی با الگو بودن](https://blog.atomyfabl.com/fa/022-leading-by-example/) — 2027-01-02
 
 ### Кыргызча (ky)
 
@@ -238,6 +254,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Сурап болгон соң, үнсүздүктү бөлбө — суроо берүү жана угуунун 7 көндүмү](https://blog.atomyfabl.com/ky/018-asking-questions-and-listening/) — 2027-01-01
 - [Жүрүп жаткан нерсе эмес, көбөйтүлүп жаткан нерсе — көбөйтүүнүн 7 принциби](https://blog.atomyfabl.com/ky/019-duplication-principles/) — 2027-01-01
 - [Катталгандан кийинки алгачкы 48 саат чечүүчү — жаңы өнөктөштүн тез башташынын 7 кадамы](https://blog.atomyfabl.com/ky/020-fast-start-new-partners/) — 2027-01-01
+- [Көндүрбөңүз, сураңыз — жана дароо сураныңыз: жабуунун 7 принциби](https://blog.atomyfabl.com/ky/021-closing-principles/) — 2027-01-02
+- [Менеджер болбоңуз, акырына чейин алдыда жүрүңүз — үлгү болуунун 7 жолу](https://blog.atomyfabl.com/ky/022-leading-by-example/) — 2027-01-02
 
 ### English (en)
 
@@ -261,6 +279,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [After You Ask, Keep the Silence: 7 Skills of Asking Questions and Listening](https://blog.atomyfabl.com/en/018-asking-questions-and-listening/) — 2027-01-01
 - [Do What Duplicates, Not Just What Works: 7 Principles of Duplication](https://blog.atomyfabl.com/en/019-duplication-principles/) — 2027-01-01
 - [The First 48 Hours Decide: 7 Fast-Start Moves for New Partners](https://blog.atomyfabl.com/en/020-fast-start-new-partners/) — 2027-01-01
+- [Don't Persuade — Ask, Then Ask for the Decision: 7 Principles of Closing](https://blog.atomyfabl.com/en/021-closing-principles/) — 2027-01-02
+- [Don't Become a Manager — Keep Leading From the Front: 7 Ways to Lead by Example](https://blog.atomyfabl.com/en/022-leading-by-example/) — 2027-01-02
 
 ## Resources
 
