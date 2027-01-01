@@ -6,7 +6,7 @@ topic_title: "클로징의 원칙"
 slug: "021-closing-principles"
 summary: "클로징은 마지막이 아니라 첫 만남과 초대 첫마디부터 시작됩니다. 설득하지 말고 질문으로 상대가 스스로 확신하게 하고, 압박이 아닌 긴박감을 주고, 설명이 끝나면 더 설명하지 말고 즐겁게 바로 요청하세요. 예든 아니오든 결정을 빨리 받고, 말은 줄이고 제안 횟수를 늘리고, 사과하듯 묻지 말고 당당하게 요청하세요 — 11명의 리더가 가르친 클로징의 원칙을 정리했습니다."
 tags: [네트워크마케팅, 클로징, 질문, 소통, 영업, 리더십, 부업, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/IEJDQMtZf68"
 lang: ko
 ---
 

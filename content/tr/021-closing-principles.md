@@ -6,7 +6,7 @@ topic_title: "Kapanışın İlkeleri"
 slug: "021-closing-principles"
 summary: "Kapanış son cümlede değil, ilk karşılaşmada ve davetin ilk sözünde başlar. İkna etmeyin; sorularla karşınızdaki kendi kendine ikna olsun. Baskı değil aciliyet verin; aciliyet onun acısından ve hedefinden gelir. Anlatım bitince daha fazla anlatmayın, neşeyle hemen isteyin. Cevap evet de hayır da olsa kararı çabucak alın, belirsizce yanıtın zamanınızı almasına izin vermeyin; az konuşup sık teklif edin; özür diler gibi değil, kendinden emin isteyin — 11 liderin öğrettiği kapanış ilkeleri."
 tags: [AğPazarlama, Kapanış, Soru, İletişim, Satış, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/LI7ly0v8_EM"
 lang: tr
 ---
 

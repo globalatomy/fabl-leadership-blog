@@ -6,7 +6,7 @@ topic_title: "Örnek Olmak: Yönetici Olmamak"
 slug: "022-leading-by-example"
 summary: "Ekip büyüse ve kazanç gelse bile kendi kayıtlarınızı sıfıra indirmeyin; yönetici modu durgunluğun ilk nedenidir. Ekip liderin sözünü değil ayaklarını izler, önce kendi etkinliğinizi artırın; yüksek kademeye çıksanız da her gün konuşma, davet, takip ve hikâyeyi bırakmayın; sonuna kadar doğrudan üretin; her gece 'Ekip bugünkü beni izleseydi?' diye sorun — 9 liderin öğrettiği önden gitme dersleri."
 tags: [AğPazarlama, Liderlik, ÖndenGitmek, EkipYönetimi, Kayıt, Üretim, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/NcgWHiXcMOQ"
 lang: tr
 ---
 

@@ -6,7 +6,7 @@ topic_title: "Çoğaltma İlkeleri"
 slug: "019-duplication-principles"
 summary: "Yalnızca size işe yarayanı değil, çoğaltılabileni yapmak; yedi yaşındaki bir çocuğun bile yapabileceği kadar basit tutmak; önce ben çalışırım ve herkes aynı sistemi kullanır; öğretilmez, bulaşır; küçük görev ve teslim tarihleriyle gerçekten yapacak kişiyi hızla bulmak; davet → anlatım → kayıt → eğitim döngüsünü yinelemek; değerlendirmeyi kayıt sayısıyla değil derinlikle (çoğaltmayla) yapmak — 11 liderin öğrettiği çoğaltma ilkeleri."
 tags: [AğPazarlama, Çoğaltma, Sistem, EkipKurma, YeniİşOrtağı, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/zQ9MMovB4cc"
 lang: tr
 ---
 

@@ -6,7 +6,7 @@ topic_title: "앞장서기: 관리자가 되지 말 것"
 slug: "022-leading-by-example"
 summary: "팀이 커지고 수익이 생겨도 직접 모집을 0으로 만들지 않습니다. 관리 모드가 정체의 첫째 원인입니다. 팀은 리더의 말이 아니라 발을 따르므로 내 활동량을 먼저 올리고, 높은 직급에 올라도 대화·초대·후속·스토리를 매일 멈추지 않으며, 끝까지 직접 생산하고, 매일 밤 '팀이 오늘의 나를 따라 했다면?' 하고 묻습니다 — 9명의 리더가 가르친 앞장서기를 정리했습니다."
 tags: [네트워크마케팅, 리더십, 앞장서기, 팀운영, 모집, 생산, 부업, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/BZeRLjVfVRE"
 lang: ko
 ---
 

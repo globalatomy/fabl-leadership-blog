@@ -6,7 +6,7 @@ topic_title: "신규 사업자 빠른 출발"
 slug: "020-fast-start-new-partners"
 summary: "가입 직후 열기가 식기 전에 바로 첫 행동을 시키기, 24~48시간 안에 첫 목표와 첫 약속 정하기, 출발 순서 지켜 주기, 신입에게는 세 가지만 먼저 주기, 첫 30일과 첫 90일의 지도 그려 주기, 첫 수당과 첫 성과를 가장 빨리 받게 하고 바로 인정하기, 갓난아기처럼 안고 가르치되 스스로 낚게 하기 — 14명의 리더가 가르친 신규 사업자 빠른 출발을 정리했습니다."
 tags: [네트워크마케팅, 신규사업자, 빠른출발, 온보딩, 팀빌딩, 리더십, 부업, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/VFvT1z7Axc0"
 lang: ko
 ---
 

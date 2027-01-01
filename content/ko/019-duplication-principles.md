@@ -6,7 +6,7 @@ topic_title: "복제의 원리"
 slug: "019-duplication-principles"
 summary: "영업 실력이 아니라 복제되는 것을 하기, 일곱 살도 할 만큼 단순한 표준 시스템, 내가 먼저 일하고 모두가 같은 시스템 쓰기, 가르치지 말고 옮게 하기, 작은 과제와 마감으로 할 사람을 빨리 찾기, 초대→설명→등록→교육의 반복, 모집 수가 아닌 깊이로 평가하기 — 11명의 리더가 가르친 복제의 원리를 정리했습니다."
 tags: [네트워크마케팅, 복제, 시스템, 팀빌딩, 신규사업자, 리더십, 부업, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/FEMH0Y54oaM"
 lang: ko
 ---
 

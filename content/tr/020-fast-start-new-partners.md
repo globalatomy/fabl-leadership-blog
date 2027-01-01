@@ -6,7 +6,7 @@ topic_title: "Yeni Ortaklara Hızlı Başlangıç"
 slug: "020-fast-start-new-partners"
 summary: "Kayıttan hemen sonra, heyecan tazeyken ilk randevuyu alıp ilk eylemi yaptırmak; 24–48 saat içinde ilk hedefi ve ilk randevuyu belirlemek; bir başlangıç sırası izlemek; yeni gelene önce yalnızca üç şey vermek; ilk 30 ve 90 günün haritasını çizmek; ilk primi ve ilk sonucu en erken aldırıp hemen takdir etmek; yeni doğan gibi kucakta öğretip cevabı kendi kancalamasına bırakmak — 14 liderin öğrettiği yeni ortak hızlı başlangıcı."
 tags: [AğPazarlama, YeniOrtak, HızlıBaşlangıç, Oryantasyon, EkipKurma, Liderlik, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/bp4Qjyw_Zbo"
 lang: tr
 ---
 
