@@ -2,8 +2,54 @@
   "site": "Fabl Leadership Academy",
   "base_url": "https://blog.atomyfabl.com",
   "generated": "2027-01-02",
-  "count": 220,
+  "count": 240,
   "posts": [
+    {
+      "title": "Meşgul Olmak Verimli Olmak Değildir — Zaman Yönetimi ve Odaklanmanın 7 Dersi",
+      "lang": "tr",
+      "date": "2027-01-02",
+      "topic_id": "3-3",
+      "topic_title": "Zaman Yönetimi ve Odaklanma",
+      "slug": "024-time-management-and-focus",
+      "url": "https://blog.atomyfabl.com/tr/024-time-management-and-focus/",
+      "summary": "Meşgul olmak verimli olmak değildir. Zamanınızın %80'ini kazanç getiren etkinliğe ayırın ve takvimi patronunuz yapın. 7 gün boyunca 30 dakikalık dilimlerle kayıt tutup zamanın nereden sızdığını görün; çoklu görevi bırakın, bildirimleri kapatın ve bir seferde tek işi 15 dakikada bitirin. Yapmayacağınız işleri belirleyin, aile sözlerini ve hayatın önemli randevularını takvime önce koyun — 10 liderin öğrettiği zaman yönetimi ve odaklanma.",
+      "tags": [
+        "AğPazarlama",
+        "ZamanYönetimi",
+        "Odaklanma",
+        "Verimlilik",
+        "Alışkanlık",
+        "Takvim",
+        "Ekİş",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/024-time-management-and-focus/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Kazancınızın Tavanı İnancınızın Büyüklüğüdür — İnancı Büyütmenin 7 Yolu",
+      "lang": "tr",
+      "date": "2027-01-02",
+      "topic_id": "2-1",
+      "topic_title": "İnancı Büyütmek",
+      "slug": "023-building-four-beliefs",
+      "url": "https://blog.atomyfabl.com/tr/023-building-four-beliefs/",
+      "summary": "Kazancınızın tavanı inancınızın büyüklüğüdür. Şirket, ürün, iş ve kendiniz hakkındaki dört inancı gözden geçirin; şüpheden umuda, oradan inanca ve kesinliğe uzanan basamakları çıkın. Yüzeyde görünen tıkanma, kendinize inanmamanızdan gelir; davranışınızı istediğiniz değil, olacağını beklediğiniz şey belirler. Kendinize verdiğiniz küçük sözleri tutun ve sizi bağlayan ipin bir hayal ürünü olabileceğini unutmayın — 8 liderin öğrettiği inancı büyütmeyi derledik.",
+      "tags": [
+        "AğPazarlama",
+        "İnanç",
+        "Zihniyet",
+        "Kendineİnanç",
+        "Kesinlik",
+        "Alışkanlık",
+        "Ekİş",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/023-building-four-beliefs/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
     {
       "title": "Yönetici olmayın, sonuna kadar önden gidin — Örnek olmanın 7 yolu",
       "lang": "tr",
@@ -49,6 +95,52 @@
       "image": "https://blog.atomyfabl.com/assets/021-closing-principles/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/LI7ly0v8_EM",
       "reading_minutes": 5
+    },
+    {
+      "title": "ยุ่งไม่เท่ากับทำงานได้ผล — 7 บทเรียนการจัดการเวลาและการโฟกัส",
+      "lang": "th",
+      "date": "2027-01-02",
+      "topic_id": "3-3",
+      "topic_title": "การจัดการเวลาและการโฟกัส",
+      "slug": "024-time-management-and-focus",
+      "url": "https://blog.atomyfabl.com/th/024-time-management-and-focus/",
+      "summary": "ยุ่งไม่เท่ากับทำงานได้ผล ใช้เวลา 80% กับกิจกรรมที่สร้างรายได้ และยกปฏิทินขึ้นเป็นเจ้านายของตัวเอง บันทึกทุก 30 นาทีเป็นเวลา 7 วันเพื่อดูว่าเวลารั่วไหลตรงไหน เลิกทำหลายอย่างพร้อมกัน ปิดการแจ้งเตือน และทำหนึ่งอย่างให้จบใน 15 นาที ตัดสินใจว่าจะไม่อะไร และใส่สัญญากับครอบครัวกับกิจกรรมสำคัญของชีวิตลงในปฏิทินก่อน — สิ่งที่ผู้นำ 10 คนสอนเกี่ยวกับการจัดการเวลาและการโฟกัส",
+      "tags": [
+        "การตลาดเครือข่าย",
+        "การจัดการเวลา",
+        "การโฟกัส",
+        "ประสิทธิภาพ",
+        "นิสัย",
+        "ปฏิทิน",
+        "งานเสริม",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/024-time-management-and-focus/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "เพดานรายได้ของคุณคือขนาดของความเชื่อ — 7 วิธีสร้างความเชื่อให้โต",
+      "lang": "th",
+      "date": "2027-01-02",
+      "topic_id": "2-1",
+      "topic_title": "การสร้างความเชื่อ",
+      "slug": "023-building-four-beliefs",
+      "url": "https://blog.atomyfabl.com/th/023-building-four-beliefs/",
+      "summary": "เพดานรายได้ของคุณคือขนาดของความเชื่อ ตรวจดูความเชื่อสี่ด้าน — บริษัท ผลิตภัณฑ์ ธุรกิจ และตัวคุณเอง — แล้วไต่บันไดจากความสงสัยผ่านความหวังไปสู่ความแน่ใจ อุปสรรคที่เห็นจากภายนอกมาจากการไม่เชื่อในตัวเอง และสิ่งที่กำหนดการกระทำของคุณไม่ใช่สิ่งที่คุณอยากได้แต่คือสิ่งที่คุณคาดว่าจะเกิดขึ้น รักษาคำสัญญาเล็ก ๆ กับตัวเอง และจำไว้ว่าเชือกที่มัดคุณไว้อาจเป็นแค่จินตนาการ — สิ่งที่ผู้นำ 8 คนสอนเกี่ยวกับการสร้างความเชื่อ",
+      "tags": [
+        "การตลาดเครือข่าย",
+        "ความเชื่อ",
+        "กรอบความคิด",
+        "ความเชื่อในตัวเอง",
+        "ความแน่ใจ",
+        "นิสัย",
+        "งานเสริม",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/023-building-four-beliefs/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
     },
     {
       "title": "อย่าเป็นผู้จัดการ จงนำหน้าจนถึงที่สุด — 7 วิธีของการนำหน้าด้วยตัวอย่าง",
@@ -97,6 +189,52 @@
       "reading_minutes": 5
     },
     {
+      "title": "Занятость — это не продуктивность: 7 уроков управления временем и концентрации",
+      "lang": "ru",
+      "date": "2027-01-02",
+      "topic_id": "3-3",
+      "topic_title": "Управление временем и концентрация",
+      "slug": "024-time-management-and-focus",
+      "url": "https://blog.atomyfabl.com/ru/024-time-management-and-focus/",
+      "summary": "Занятость — это не продуктивность. Отдайте 80% времени деятельности, которая приносит доход, и сделайте календарь своим начальником. Семь дней ведите запись блоками по 30 минут, чтобы увидеть, куда утекает время; бросьте многозадачность, выключите уведомления и доводите одно дело до конца за 15 минут. Решите, чего вы делать не будете, и поставьте семейные обязательства и важные события жизни в календарь первыми — что 10 лидеров учат об управлении временем и концентрации.",
+      "tags": [
+        "СетевойМаркетинг",
+        "УправлениеВременем",
+        "Концентрация",
+        "Продуктивность",
+        "Привычки",
+        "Календарь",
+        "Подработка",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/024-time-management-and-focus/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Потолок вашего дохода — это размер вашей веры: 7 способов её вырастить",
+      "lang": "ru",
+      "date": "2027-01-02",
+      "topic_id": "2-1",
+      "topic_title": "Воспитание веры",
+      "slug": "023-building-four-beliefs",
+      "url": "https://blog.atomyfabl.com/ru/023-building-four-beliefs/",
+      "summary": "Потолок вашего дохода — это размер вашей веры. Проверьте четыре убеждения — в компании, продукте, бизнесе и в себе — и поднимитесь по ступеням от сомнения через надежду к убеждённости. Блок, заметный снаружи, идёт от неверия в себя; поступки определяет не то, чего вы желаете, а то, что ожидаете. Держите маленькие обещания перед собой и помните, что верёвка, которая вас держит, может быть выдуманной — что 8 лидеров учат о воспитании веры.",
+      "tags": [
+        "СетевойМаркетинг",
+        "Вера",
+        "Мышление",
+        "ВераВСебя",
+        "Убеждённость",
+        "Привычки",
+        "Подработка",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/023-building-four-beliefs/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
       "title": "Не становитесь менеджером — ведите за собой до конца: 7 способов вести личным примером",
       "lang": "ru",
       "date": "2027-01-02",
@@ -141,6 +279,52 @@
       "image": "https://blog.atomyfabl.com/assets/021-closing-principles/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/WG8Gnd80FP4",
       "reading_minutes": 5
+    },
+    {
+      "title": "Алып-жүрүү жана тынымсыздык натыйжалуулук эмес — убакытты башкаруу жана топтолуу боюнча 7 сабак",
+      "lang": "ky",
+      "date": "2027-01-02",
+      "topic_id": "3-3",
+      "topic_title": "Убакытты башкаруу жана топтолуу",
+      "slug": "024-time-management-and-focus",
+      "url": "https://blog.atomyfabl.com/ky/024-time-management-and-focus/",
+      "summary": "Алып-жүрүү жана тынымсыздык натыйжалуулук эмес. Убактыңыздын 80%ын киреше алып келген иш-аракетке жумшап, календарды өзүңүздүн башчыңыз кылыңыз. Жети күн 30 мүнөттүк блоктор менен жазып, убакыт кайдан агып жатканын көрүңүз; көп ишти катар аткарууну таштап, билдирүүлөрдү өчүрүп, бир ишти 15 мүнөттө бүтүрүңүз. Эмнени жасабай турганыңызды чечип, үй-бүлөлүк убадаларды жана жашоонун маанилүү окуяларын календарга биринчи коюңуз — 10 лидер убакытты башкаруу жана топтолуу жөнүндө эмне үйрөтөт.",
+      "tags": [
+        "ТармактыкМаркетинг",
+        "УбакыттыБашкаруу",
+        "Топтолуу",
+        "Натыйжалуулук",
+        "Адат",
+        "Календарь",
+        "КошумчаИш",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/024-time-management-and-focus/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 5
+    },
+    {
+      "title": "Кирешеңиздин чеги — ишенимиңиздин өлчөмү: ишенимди өстүрүүнүн 7 жолу",
+      "lang": "ky",
+      "date": "2027-01-02",
+      "topic_id": "2-1",
+      "topic_title": "Ишенимди өстүрүү",
+      "slug": "023-building-four-beliefs",
+      "url": "https://blog.atomyfabl.com/ky/023-building-four-beliefs/",
+      "summary": "Кирешеңиздин чеги — ишенимиңиздин өлчөмү. Төрт ишенимди — компанияга, продуктга, ишке жана өзүңүзгө — текшерип, күмөндөн үмүт аркылуу ишенимге, андан ары бекем ишенимге чейинки тепкичтерди басыңыз. Сырттан көрүнгөн тоскоол өзүңүзгө ишенбөөдөн келет; аракетиңизди каалооңуз эмес, күтүүңүз аныктайт. Өзүңүзгө берген кичине убадаларды аткарыңыз жана сизди байлаган аркан кыял болушу мүмкүн экенин унутпаңыз — 8 лидер ишенимди өстүрүү жөнүндө эмне үйрөтөт.",
+      "tags": [
+        "ТармактыкМаркетинг",
+        "Ишеним",
+        "ОйЖүгүртүү",
+        "ӨзүңөИшенүү",
+        "БекемИшеним",
+        "Адат",
+        "КошумчаИш",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/023-building-four-beliefs/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
     },
     {
       "title": "Менеджер болбоңуз, акырына чейин алдыда жүрүңүз — үлгү болуунун 7 жолу",
@@ -189,6 +373,52 @@
       "reading_minutes": 5
     },
     {
+      "title": "바쁜 것과 생산적인 것은 다릅니다 — 시간 관리와 집중 7가지",
+      "lang": "ko",
+      "date": "2027-01-02",
+      "topic_id": "3-3",
+      "topic_title": "시간 관리와 집중",
+      "slug": "024-time-management-and-focus",
+      "url": "https://blog.atomyfabl.com/ko/024-time-management-and-focus/",
+      "summary": "바쁜 것과 생산적인 것은 다릅니다. 시간의 80%를 수익 활동에 쓰고 달력을 상사로 삼으세요. 7일 동안 30분 단위로 기록하면 새는 시간이 눈에 보이고, 멀티태스킹을 멈추고 알림을 끄고 한 번에 하나를 15분씩 끝내면 집중이 돌아옵니다. 할 일만큼 하지 않을 일을 정하고, 가족 약속과 중요한 삶의 일정을 먼저 달력에 넣으세요 — 10명의 리더가 가르친 시간 관리와 집중을 정리했습니다.",
+      "tags": [
+        "네트워크마케팅",
+        "시간관리",
+        "집중력",
+        "생산성",
+        "습관",
+        "달력",
+        "부업",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/024-time-management-and-focus/img-1.webp",
+      "youtube_shorts_url": "https://youtube.com/shorts/_3brA76wzLU",
+      "reading_minutes": 4
+    },
+    {
+      "title": "수입의 천장은 믿음의 크기입니다 — 믿음 키우기 7가지",
+      "lang": "ko",
+      "date": "2027-01-02",
+      "topic_id": "2-1",
+      "topic_title": "믿음 키우기",
+      "slug": "023-building-four-beliefs",
+      "url": "https://blog.atomyfabl.com/ko/023-building-four-beliefs/",
+      "summary": "수입의 천장은 믿음의 크기입니다. 회사·제품·업·나 자신에 대한 네 가지 믿음을 점검하고, 의심에서 희망을 거쳐 확신으로 단계를 올리세요. 겉으로 드러난 막힘은 결국 나를 못 믿는 마음에서 오고, 바라는 것이 아니라 될 것이라 기대하는 것이 행동을 정합니다. 말한 일을 지키며 자기 믿음을 쌓고, 나를 묶은 끈이 상상일 수 있음을 기억하세요 — 8명의 리더가 가르친 믿음 키우기를 정리했습니다.",
+      "tags": [
+        "네트워크마케팅",
+        "믿음",
+        "마인드셋",
+        "자기믿음",
+        "확신",
+        "습관",
+        "부업",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/023-building-four-beliefs/img-1.webp",
+      "youtube_shorts_url": "https://youtube.com/shorts/Iq-NUUDkm1g",
+      "reading_minutes": 4
+    },
+    {
       "title": "관리자가 되지 말고 끝까지 앞장서세요 — 앞장서기 7가지",
       "lang": "ko",
       "date": "2027-01-02",
@@ -232,6 +462,52 @@
       ],
       "image": "https://blog.atomyfabl.com/assets/021-closing-principles/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/IEJDQMtZf68",
+      "reading_minutes": 4
+    },
+    {
+      "title": "پرمشغله بودن با بهره‌ور بودن یکی نیست — ۷ درس مدیریت زمان و تمرکز",
+      "lang": "fa",
+      "date": "2027-01-02",
+      "topic_id": "3-3",
+      "topic_title": "مدیریت زمان و تمرکز",
+      "slug": "024-time-management-and-focus",
+      "url": "https://blog.atomyfabl.com/fa/024-time-management-and-focus/",
+      "summary": "پرمشغله بودن با بهره‌ور بودن یکی نیست. ۸۰٪ زمانتان را به فعالیت درآمدزا بدهید و تقویم را رئیس خود کنید. هفت روز در بلوک‌های ۳۰ دقیقه‌ای ثبت کنید تا ببینید زمان از کجا می‌ریزد؛ چندکاره‌ای را کنار بگذارید، اعلان‌ها را خاموش کنید و یک کار را در ۱۵ دقیقه به پایان برسانید. تعیین کنید چه کاری را انجام نمی‌دهید و قرارهای خانواده و رویدادهای مهم زندگی را نخست در تقویم بگذارید — آنچه ۱۰ رهبر دربارهٔ مدیریت زمان و تمرکز می‌آموزند.",
+      "tags": [
+        "بازاریابی_شبکه‌ای",
+        "مدیریت_زمان",
+        "تمرکز",
+        "بهره‌وری",
+        "عادت",
+        "تقویم",
+        "شغل_جانبی",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/024-time-management-and-focus/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "سقف درآمد شما به اندازهٔ باور شماست — ۷ راه برای پرورش باور",
+      "lang": "fa",
+      "date": "2027-01-02",
+      "topic_id": "2-1",
+      "topic_title": "پرورش باور",
+      "slug": "023-building-four-beliefs",
+      "url": "https://blog.atomyfabl.com/fa/023-building-four-beliefs/",
+      "summary": "سقف درآمد شما به اندازهٔ باور شماست. چهار باور — به شرکت، محصول، کار و خودتان — را بررسی کنید و پله‌ها را از شک تا امید و از امید تا باور و سپس یقین بالا بروید. گره‌ای که از بیرون دیده می‌شود از بی‌اعتمادی به خودتان می‌آید؛ و آنچه کردار شما را تعیین می‌کند نه آرزوی شما، بلکه انتظار شماست. وعده‌های کوچک به خودتان را نگه دارید و یادتان باشد ریسمانی که شما را بسته ممکن است خیالی باشد — آنچه ۸ رهبر دربارهٔ پرورش باور می‌آموزند.",
+      "tags": [
+        "بازاریابی_شبکه‌ای",
+        "باور",
+        "ذهنیت",
+        "اعتماد_به_نفس",
+        "یقین",
+        "عادت",
+        "شغل_جانبی",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/023-building-four-beliefs/img-1.webp",
+      "youtube_shorts_url": "",
       "reading_minutes": 4
     },
     {
@@ -281,6 +557,52 @@
       "reading_minutes": 5
     },
     {
+      "title": "Busy Is Not the Same as Productive: 7 Lessons on Time Management and Focus",
+      "lang": "en",
+      "date": "2027-01-02",
+      "topic_id": "3-3",
+      "topic_title": "Time Management and Focus",
+      "slug": "024-time-management-and-focus",
+      "url": "https://blog.atomyfabl.com/en/024-time-management-and-focus/",
+      "summary": "Busy is not the same as productive. Spend 80% of your time on income-producing activity and make the calendar your boss. Log every 30 minutes for seven days to see where time leaks, stop multitasking, turn off notifications and finish one thing at a time in 15-minute blocks. Decide what you will not do and put family commitments and the important things in life into the calendar first — what 10 leaders taught about time management and focus.",
+      "tags": [
+        "NetworkMarketing",
+        "TimeManagement",
+        "Focus",
+        "Productivity",
+        "Habits",
+        "Calendar",
+        "SideHustle",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/024-time-management-and-focus/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Your Income Ceiling Is the Size of Your Belief: 7 Ways to Build Belief",
+      "lang": "en",
+      "date": "2027-01-02",
+      "topic_id": "2-1",
+      "topic_title": "Building Belief",
+      "slug": "023-building-four-beliefs",
+      "url": "https://blog.atomyfabl.com/en/023-building-four-beliefs/",
+      "summary": "Your income ceiling is the size of your belief. Check the four beliefs — in the company, the product, the business and yourself — and climb the steps from doubt through hope to conviction. The blocks you see on the surface come from not believing in yourself; what you expect, not what you wish for, decides your action. Keep small promises to yourself and remember that the rope tying you down may be imaginary — what 8 leaders taught about building belief.",
+      "tags": [
+        "NetworkMarketing",
+        "Belief",
+        "Mindset",
+        "SelfBelief",
+        "Conviction",
+        "Habits",
+        "SideHustle",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/023-building-four-beliefs/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
       "title": "Don't Become a Manager — Keep Leading From the Front: 7 Ways to Lead by Example",
       "lang": "en",
       "date": "2027-01-02",
@@ -325,6 +647,52 @@
       "image": "https://blog.atomyfabl.com/assets/021-closing-principles/img-1.webp",
       "youtube_shorts_url": "",
       "reading_minutes": 5
+    },
+    {
+      "title": "Beschäftigt ist nicht produktiv — 7 Lektionen über Zeitmanagement und Fokus",
+      "lang": "de",
+      "date": "2027-01-02",
+      "topic_id": "3-3",
+      "topic_title": "Zeitmanagement und Fokus",
+      "slug": "024-time-management-and-focus",
+      "url": "https://blog.atomyfabl.com/de/024-time-management-and-focus/",
+      "summary": "Beschäftigt ist nicht produktiv. Gib 80 % deiner Zeit der Tätigkeit, die Einkommen bringt, und mach den Kalender zu deinem Chef. Führe sieben Tage lang in 30-Minuten-Blöcken Buch, um zu sehen, wohin die Zeit leckt; hör mit Multitasking auf, schalte Benachrichtigungen aus und beende eine Sache in 15-Minuten-Blöcken. Entscheide, was du nicht tust, und setze Familienzusagen und die wichtigen Termine des Lebens zuerst in den Kalender — was 10 Leiter über Zeitmanagement und Fokus lehren.",
+      "tags": [
+        "NetworkMarketing",
+        "Zeitmanagement",
+        "Fokus",
+        "Produktivität",
+        "Gewohnheiten",
+        "Kalender",
+        "Nebenjob",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/024-time-management-and-focus/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Die Decke deines Einkommens ist die Größe deines Glaubens — 7 Wege, Glauben aufzubauen",
+      "lang": "de",
+      "date": "2027-01-02",
+      "topic_id": "2-1",
+      "topic_title": "Glauben aufbauen",
+      "slug": "023-building-four-beliefs",
+      "url": "https://blog.atomyfabl.com/de/023-building-four-beliefs/",
+      "summary": "Die Decke deines Einkommens ist die Größe deines Glaubens. Prüfe die vier Überzeugungen — in das Unternehmen, das Produkt, das Geschäft und in dich selbst — und steige die Stufen von Zweifel über Hoffnung bis zur Gewissheit hinauf. Der Block, der außen sichtbar ist, kommt daher, dass du dir selbst nicht glaubst; dein Handeln bestimmt nicht das, was du dir wünschst, sondern das, was du erwartest. Halte kleine Versprechen an dich selbst und bedenke, dass das Seil, das dich festhält, eingebildet sein kann — was 8 Leiter über den Aufbau von Glauben lehren.",
+      "tags": [
+        "NetworkMarketing",
+        "Glaube",
+        "Mindset",
+        "Selbstvertrauen",
+        "Gewissheit",
+        "Gewohnheiten",
+        "Nebenjob",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/023-building-four-beliefs/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
     },
     {
       "title": "Werden Sie kein Manager — gehen Sie bis zum Schluss voran: 7 Wege, mit gutem Beispiel voranzugehen",
@@ -373,6 +741,52 @@
       "reading_minutes": 5
     },
     {
+      "title": "Заетостта не е продуктивност — 7 урока за управление на времето и концентрация",
+      "lang": "bg",
+      "date": "2027-01-02",
+      "topic_id": "3-3",
+      "topic_title": "Управление на времето и концентрация",
+      "slug": "024-time-management-and-focus",
+      "url": "https://blog.atomyfabl.com/bg/024-time-management-and-focus/",
+      "summary": "Заетостта не е продуктивност. Отделете 80% от времето си за дейност, която носи доход, и направете календара свой шеф. В продължение на 7 дни води записки на 30-минутни блокове, за да видиш къде се изтича времето; спри многозадачността, изключи известията и завършвай едно нещо на 15-минутни блокове. Реши какво няма да правиш и постави семейните ангажименти и важните събития в живота първо в календара — какво учат 10 лидери за управлението на времето и концентрацията.",
+      "tags": [
+        "МрежовМаркетинг",
+        "УправлениеНаВремето",
+        "Концентрация",
+        "Продуктивност",
+        "Навици",
+        "Календар",
+        "ДопълнителнаРабота",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/024-time-management-and-focus/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
+      "title": "Таванът на дохода ви е размерът на вярата ви — 7 начина да изградите вяра",
+      "lang": "bg",
+      "date": "2027-01-02",
+      "topic_id": "2-1",
+      "topic_title": "Изграждане на вяра",
+      "slug": "023-building-four-beliefs",
+      "url": "https://blog.atomyfabl.com/bg/023-building-four-beliefs/",
+      "summary": "Таванът на дохода ви е размерът на вярата ви. Прегледайте четирите вярвания — в компанията, продукта, бизнеса и в себе си — и се изкачете по стъпалата от съмнение през надежда до убеденост. Блокадата, която се вижда отвън, идва от неверието в себе си; поведението ви определя не това, което желаете, а това, което очаквате да се случи. Дръжте малките обещания към себе си и помнете, че въжето, което ви връзва, може да е въображаемо — какво учат 8 лидери за изграждането на вяра.",
+      "tags": [
+        "МрежовМаркетинг",
+        "Вяра",
+        "МисловнаНагласа",
+        "ВяраВСебеСи",
+        "Убеденост",
+        "Навици",
+        "ДопълнителнаРабота",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/023-building-four-beliefs/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 4
+    },
+    {
       "title": "Не ставайте мениджър, а водете отпред докрай — 7 начина да водите с пример",
       "lang": "bg",
       "date": "2027-01-02",
@@ -417,6 +831,52 @@
       "image": "https://blog.atomyfabl.com/assets/021-closing-principles/img-1.webp",
       "youtube_shorts_url": "https://youtube.com/shorts/0GVvyy6woLM",
       "reading_minutes": 5
+    },
+    {
+      "title": "الانشغال ليس إنتاجية — سبعة دروس في إدارة الوقت والتركيز",
+      "lang": "ar",
+      "date": "2027-01-02",
+      "topic_id": "3-3",
+      "topic_title": "إدارة الوقت والتركيز",
+      "slug": "024-time-management-and-focus",
+      "url": "https://blog.atomyfabl.com/ar/024-time-management-and-focus/",
+      "summary": "الانشغال ليس إنتاجية. خصّص 80% من وقتك للنشاط الذي يدرّ الدخل واجعل التقويم رئيسك. سجّل سبعة أيام بفواصل 30 دقيقة لترى أين يتسرّب الوقت؛ اترك تعدد المهام وأطفئ الإشعارات وأنهِ شيئًا واحدًا في 15 دقيقة. قرّر ما لن تفعله، وضع التزامات الأسرة وأحداث الحياة المهمة في التقويم أولًا — ما علّمه 10 قادة عن إدارة الوقت والتركيز.",
+      "tags": [
+        "التسويق_الشبكي",
+        "إدارة_الوقت",
+        "التركيز",
+        "الإنتاجية",
+        "العادات",
+        "التقويم",
+        "العمل_الإضافي",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/024-time-management-and-focus/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 3
+    },
+    {
+      "title": "سقف دخلك هو حجم إيمانك — سبعة دروس في بناء الإيمان",
+      "lang": "ar",
+      "date": "2027-01-02",
+      "topic_id": "2-1",
+      "topic_title": "بناء الإيمان",
+      "slug": "023-building-four-beliefs",
+      "url": "https://blog.atomyfabl.com/ar/023-building-four-beliefs/",
+      "summary": "سقف دخلك هو حجم إيمانك. راجع الإيمان الأربعة — بالشركة والمنتج والعمل وبِنفسك — واصعد درجات السلّم من الشك إلى الأمل إلى الإيمان ثم إلى اليقين. العائق الذي يظهر في الخارج يأتي من عدم إيمانك بنفسك؛ وسلوكك لا يحدّده ما تتمناه بل ما تتوقعه. أوفِ بوعودك الصغيرة لنفسك، وتذكّر أن الحبل الذي يقيّدك قد يكون خيالًا — ما علّمه 8 قادة عن بناء الإيمان.",
+      "tags": [
+        "التسويق_الشبكي",
+        "الإيمان",
+        "العقلية",
+        "الثقة_بالنفس",
+        "اليقين",
+        "العادات",
+        "العمل_الإضافي",
+        "ATOMYfabl"
+      ],
+      "image": "https://blog.atomyfabl.com/assets/023-building-four-beliefs/img-1.webp",
+      "youtube_shorts_url": "",
+      "reading_minutes": 3
     },
     {
       "title": "لا تصبح مديرًا بل تقدَّم الصفوف حتى النهاية — سبعة دروس في القيادة بالقدوة",
