@@ -6,7 +6,7 @@ topic_title: "Zaman Yönetimi ve Odaklanma"
 slug: "024-time-management-and-focus"
 summary: "Meşgul olmak verimli olmak değildir. Zamanınızın %80'ini kazanç getiren etkinliğe ayırın ve takvimi patronunuz yapın. 7 gün boyunca 30 dakikalık dilimlerle kayıt tutup zamanın nereden sızdığını görün; çoklu görevi bırakın, bildirimleri kapatın ve bir seferde tek işi 15 dakikada bitirin. Yapmayacağınız işleri belirleyin, aile sözlerini ve hayatın önemli randevularını takvime önce koyun — 10 liderin öğrettiği zaman yönetimi ve odaklanma."
 tags: [AğPazarlama, ZamanYönetimi, Odaklanma, Verimlilik, Alışkanlık, Takvim, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/Gm0aWw8O2VU"
 lang: tr
 ---
 

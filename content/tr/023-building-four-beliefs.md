@@ -6,7 +6,7 @@ topic_title: "İnancı Büyütmek"
 slug: "023-building-four-beliefs"
 summary: "Kazancınızın tavanı inancınızın büyüklüğüdür. Şirket, ürün, iş ve kendiniz hakkındaki dört inancı gözden geçirin; şüpheden umuda, oradan inanca ve kesinliğe uzanan basamakları çıkın. Yüzeyde görünen tıkanma, kendinize inanmamanızdan gelir; davranışınızı istediğiniz değil, olacağını beklediğiniz şey belirler. Kendinize verdiğiniz küçük sözleri tutun ve sizi bağlayan ipin bir hayal ürünü olabileceğini unutmayın — 8 liderin öğrettiği inancı büyütmeyi derledik."
 tags: [AğPazarlama, İnanç, Zihniyet, Kendineİnanç, Kesinlik, Alışkanlık, Ekİş, ATOMYfabl]
-youtube_shorts_url: ""
+youtube_shorts_url: "https://youtube.com/shorts/JEqwPqljd6U"
 lang: tr
 ---
 
