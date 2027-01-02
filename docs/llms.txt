@@ -6,16 +6,16 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 
 ## Homepages
 
-- [한국어 (ko)](https://blog.atomyfabl.com/ko/) — 22 posts
-- [Türkçe (tr)](https://blog.atomyfabl.com/tr/) — 22 posts
-- [Български (bg)](https://blog.atomyfabl.com/bg/) — 22 posts
-- [Русский (ru)](https://blog.atomyfabl.com/ru/) — 22 posts
-- [Deutsch (de)](https://blog.atomyfabl.com/de/) — 22 posts
-- [العربية (ar)](https://blog.atomyfabl.com/ar/) — 22 posts
-- [ไทย (th)](https://blog.atomyfabl.com/th/) — 22 posts
-- [فارسی (fa)](https://blog.atomyfabl.com/fa/) — 22 posts
-- [Кыргызча (ky)](https://blog.atomyfabl.com/ky/) — 22 posts
-- [English (en)](https://blog.atomyfabl.com/en/) — 22 posts
+- [한국어 (ko)](https://blog.atomyfabl.com/ko/) — 24 posts
+- [Türkçe (tr)](https://blog.atomyfabl.com/tr/) — 24 posts
+- [Български (bg)](https://blog.atomyfabl.com/bg/) — 24 posts
+- [Русский (ru)](https://blog.atomyfabl.com/ru/) — 24 posts
+- [Deutsch (de)](https://blog.atomyfabl.com/de/) — 24 posts
+- [العربية (ar)](https://blog.atomyfabl.com/ar/) — 24 posts
+- [ไทย (th)](https://blog.atomyfabl.com/th/) — 24 posts
+- [فارسی (fa)](https://blog.atomyfabl.com/fa/) — 24 posts
+- [Кыргызча (ky)](https://blog.atomyfabl.com/ky/) — 24 posts
+- [English (en)](https://blog.atomyfabl.com/en/) — 24 posts
 
 ## About
 
@@ -56,6 +56,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [가입 직후 48시간이 승부처입니다 — 신규 사업자 빠른 출발 7가지](https://blog.atomyfabl.com/ko/020-fast-start-new-partners/) — 2027-01-01
 - [설득하지 말고 질문하고, 바로 요청하세요 — 클로징의 원칙 7가지](https://blog.atomyfabl.com/ko/021-closing-principles/) — 2027-01-02
 - [관리자가 되지 말고 끝까지 앞장서세요 — 앞장서기 7가지](https://blog.atomyfabl.com/ko/022-leading-by-example/) — 2027-01-02
+- [수입의 천장은 믿음의 크기입니다 — 믿음 키우기 7가지](https://blog.atomyfabl.com/ko/023-building-four-beliefs/) — 2027-01-02
+- [바쁜 것과 생산적인 것은 다릅니다 — 시간 관리와 집중 7가지](https://blog.atomyfabl.com/ko/024-time-management-and-focus/) — 2027-01-02
 
 ### Türkçe (tr)
 
@@ -81,6 +83,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Kayıttan sonraki ilk 48 saat belirleyicidir — Yeni ortaklar için hızlı başlangıcın 7 adımı](https://blog.atomyfabl.com/tr/020-fast-start-new-partners/) — 2027-01-01
 - [İkna etmeyin, sorun — ve hemen isteyin: Kapanışın 7 ilkesi](https://blog.atomyfabl.com/tr/021-closing-principles/) — 2027-01-02
 - [Yönetici olmayın, sonuna kadar önden gidin — Örnek olmanın 7 yolu](https://blog.atomyfabl.com/tr/022-leading-by-example/) — 2027-01-02
+- [Kazancınızın Tavanı İnancınızın Büyüklüğüdür — İnancı Büyütmenin 7 Yolu](https://blog.atomyfabl.com/tr/023-building-four-beliefs/) — 2027-01-02
+- [Meşgul Olmak Verimli Olmak Değildir — Zaman Yönetimi ve Odaklanmanın 7 Dersi](https://blog.atomyfabl.com/tr/024-time-management-and-focus/) — 2027-01-02
 
 ### Български (bg)
 
@@ -106,6 +110,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Първите 48 часа след записването решават — 7 стъпки за бърз старт на новия партньор](https://blog.atomyfabl.com/bg/020-fast-start-new-partners/) — 2027-01-01
 - [Не убеждавайте, а питайте — и поискайте веднага: 7 принципа на затварянето](https://blog.atomyfabl.com/bg/021-closing-principles/) — 2027-01-02
 - [Не ставайте мениджър, а водете отпред докрай — 7 начина да водите с пример](https://blog.atomyfabl.com/bg/022-leading-by-example/) — 2027-01-02
+- [Таванът на дохода ви е размерът на вярата ви — 7 начина да изградите вяра](https://blog.atomyfabl.com/bg/023-building-four-beliefs/) — 2027-01-02
+- [Заетостта не е продуктивност — 7 урока за управление на времето и концентрация](https://blog.atomyfabl.com/bg/024-time-management-and-focus/) — 2027-01-02
 
 ### Русский (ru)
 
@@ -131,6 +137,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Первые 48 часов после регистрации решают — 7 шагов быстрого старта нового партнёра](https://blog.atomyfabl.com/ru/020-fast-start-new-partners/) — 2027-01-01
 - [Не убеждайте, а спрашивайте — и просите сразу: 7 принципов закрытия](https://blog.atomyfabl.com/ru/021-closing-principles/) — 2027-01-02
 - [Не становитесь менеджером — ведите за собой до конца: 7 способов вести личным примером](https://blog.atomyfabl.com/ru/022-leading-by-example/) — 2027-01-02
+- [Потолок вашего дохода — это размер вашей веры: 7 способов её вырастить](https://blog.atomyfabl.com/ru/023-building-four-beliefs/) — 2027-01-02
+- [Занятость — это не продуктивность: 7 уроков управления временем и концентрации](https://blog.atomyfabl.com/ru/024-time-management-and-focus/) — 2027-01-02
 
 ### Deutsch (de)
 
@@ -156,6 +164,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Die ersten 48 Stunden nach der Anmeldung entscheiden — 7 Schritte für einen schnellen Start neuer Partner](https://blog.atomyfabl.com/de/020-fast-start-new-partners/) — 2027-01-01
 - [Nicht überzeugen, sondern fragen — und sofort bitten: 7 Prinzipien des Abschlusses](https://blog.atomyfabl.com/de/021-closing-principles/) — 2027-01-02
 - [Werden Sie kein Manager — gehen Sie bis zum Schluss voran: 7 Wege, mit gutem Beispiel voranzugehen](https://blog.atomyfabl.com/de/022-leading-by-example/) — 2027-01-02
+- [Die Decke deines Einkommens ist die Größe deines Glaubens — 7 Wege, Glauben aufzubauen](https://blog.atomyfabl.com/de/023-building-four-beliefs/) — 2027-01-02
+- [Beschäftigt ist nicht produktiv — 7 Lektionen über Zeitmanagement und Fokus](https://blog.atomyfabl.com/de/024-time-management-and-focus/) — 2027-01-02
 
 ### العربية (ar)
 
@@ -181,6 +191,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [أول 48 ساعة بعد التسجيل هي الفاصلة — سبع خطوات لانطلاقة سريعة للشريك الجديد](https://blog.atomyfabl.com/ar/020-fast-start-new-partners/) — 2027-01-01
 - [لا تُقنِع بل اسأل، ثم اطلب فورًا — سبعة مبادئ للإغلاق](https://blog.atomyfabl.com/ar/021-closing-principles/) — 2027-01-02
 - [لا تصبح مديرًا بل تقدَّم الصفوف حتى النهاية — سبعة دروس في القيادة بالقدوة](https://blog.atomyfabl.com/ar/022-leading-by-example/) — 2027-01-02
+- [سقف دخلك هو حجم إيمانك — سبعة دروس في بناء الإيمان](https://blog.atomyfabl.com/ar/023-building-four-beliefs/) — 2027-01-02
+- [الانشغال ليس إنتاجية — سبعة دروس في إدارة الوقت والتركيز](https://blog.atomyfabl.com/ar/024-time-management-and-focus/) — 2027-01-02
 
 ### ไทย (th)
 
@@ -206,6 +218,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [48 ชั่วโมงแรกหลังสมัครคือช่วงชี้ขาด — 7 ขั้นตอนเริ่มต้นเร็วสำหรับสมาชิกใหม่](https://blog.atomyfabl.com/th/020-fast-start-new-partners/) — 2027-01-01
 - [อย่าโน้มน้าว จงถาม แล้วขอทันที — 7 หลักการของการปิดการขาย](https://blog.atomyfabl.com/th/021-closing-principles/) — 2027-01-02
 - [อย่าเป็นผู้จัดการ จงนำหน้าจนถึงที่สุด — 7 วิธีของการนำหน้าด้วยตัวอย่าง](https://blog.atomyfabl.com/th/022-leading-by-example/) — 2027-01-02
+- [เพดานรายได้ของคุณคือขนาดของความเชื่อ — 7 วิธีสร้างความเชื่อให้โต](https://blog.atomyfabl.com/th/023-building-four-beliefs/) — 2027-01-02
+- [ยุ่งไม่เท่ากับทำงานได้ผล — 7 บทเรียนการจัดการเวลาและการโฟกัส](https://blog.atomyfabl.com/th/024-time-management-and-focus/) — 2027-01-02
 
 ### فارسی (fa)
 
@@ -231,6 +245,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [۴۸ ساعت نخست پس از ثبت‌نام، نقطهٔ سرنوشت است — ۷ گام شروع سریع برای همکار جدید](https://blog.atomyfabl.com/fa/020-fast-start-new-partners/) — 2027-01-01
 - [متقاعد نکنید، بپرسید و همان دم درخواست کنید — ۷ اصل بستن معامله](https://blog.atomyfabl.com/fa/021-closing-principles/) — 2027-01-02
 - [مدیر نشوید، تا پایان پیشاپیش بروید — ۷ اصل پیشتازی با الگو بودن](https://blog.atomyfabl.com/fa/022-leading-by-example/) — 2027-01-02
+- [سقف درآمد شما به اندازهٔ باور شماست — ۷ راه برای پرورش باور](https://blog.atomyfabl.com/fa/023-building-four-beliefs/) — 2027-01-02
+- [پرمشغله بودن با بهره‌ور بودن یکی نیست — ۷ درس مدیریت زمان و تمرکز](https://blog.atomyfabl.com/fa/024-time-management-and-focus/) — 2027-01-02
 
 ### Кыргызча (ky)
 
@@ -256,6 +272,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [Катталгандан кийинки алгачкы 48 саат чечүүчү — жаңы өнөктөштүн тез башташынын 7 кадамы](https://blog.atomyfabl.com/ky/020-fast-start-new-partners/) — 2027-01-01
 - [Көндүрбөңүз, сураңыз — жана дароо сураныңыз: жабуунун 7 принциби](https://blog.atomyfabl.com/ky/021-closing-principles/) — 2027-01-02
 - [Менеджер болбоңуз, акырына чейин алдыда жүрүңүз — үлгү болуунун 7 жолу](https://blog.atomyfabl.com/ky/022-leading-by-example/) — 2027-01-02
+- [Кирешеңиздин чеги — ишенимиңиздин өлчөмү: ишенимди өстүрүүнүн 7 жолу](https://blog.atomyfabl.com/ky/023-building-four-beliefs/) — 2027-01-02
+- [Алып-жүрүү жана тынымсыздык натыйжалуулук эмес — убакытты башкаруу жана топтолуу боюнча 7 сабак](https://blog.atomyfabl.com/ky/024-time-management-and-focus/) — 2027-01-02
 
 ### English (en)
 
@@ -281,6 +299,8 @@ FABL Leadership Academy가 운영하며, 애터미 본사의 공식 사이트가
 - [The First 48 Hours Decide: 7 Fast-Start Moves for New Partners](https://blog.atomyfabl.com/en/020-fast-start-new-partners/) — 2027-01-01
 - [Don't Persuade — Ask, Then Ask for the Decision: 7 Principles of Closing](https://blog.atomyfabl.com/en/021-closing-principles/) — 2027-01-02
 - [Don't Become a Manager — Keep Leading From the Front: 7 Ways to Lead by Example](https://blog.atomyfabl.com/en/022-leading-by-example/) — 2027-01-02
+- [Your Income Ceiling Is the Size of Your Belief: 7 Ways to Build Belief](https://blog.atomyfabl.com/en/023-building-four-beliefs/) — 2027-01-02
+- [Busy Is Not the Same as Productive: 7 Lessons on Time Management and Focus](https://blog.atomyfabl.com/en/024-time-management-and-focus/) — 2027-01-02
 
 ## Resources
 
